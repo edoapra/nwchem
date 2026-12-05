@@ -74,6 +74,7 @@ done
 TOOLDIR=`pwd`
 TOOLGIT=`which git`
 CONFIG=$NWCHEM_TOP/src/config/makefile.h
+GA_BRANCH=feature/pr-win2
 if test "x$DEV_GA" != x
 then
     GA_BRANCH=5.9.2
