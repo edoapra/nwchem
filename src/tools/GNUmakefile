@@ -627,6 +627,7 @@ ifdef USE_GASVN
  USE_GAGITHUB=
 endif
 USE_GA_RELEASE=1
+GA_BRANCH=feature/pr-win2
 ifdef GA_BRANCH
  USE_GA_RELEASE=
 endif
