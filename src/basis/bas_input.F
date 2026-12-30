@@ -60,6 +60,7 @@ c::local
       character*256 mydir
       character*1000 errmsg
       logical status, ospherical, osegment, oprint, oupcase
+      logical force_cartsph
       logical o_add_ecpname, o_add_soname
       logical oHas_Star
       logical oIs_ecp, oIs_so, oIs_rel
@@ -100,6 +101,7 @@ c
       test = ' '
       standard = ' '
       ospherical = .false. ! Default is cartesian
+      force_cartsph=.false.! true when user set cartesian or spherical
       osegment   = .true.  ! Default is to force segmentation
       oprint     = .true.  ! Default is to print the basis on input
       o_add_ecpname = .false. ! Default is to not associate an ecp name
@@ -130,11 +132,13 @@ c
 c     spherical
 c
  100     ospherical = .true.
+         force_cartsph=.true.
          goto 10
 c
 c     cartesian
 c     
  200     ospherical = .false.
+         force_cartsph=.true.
          goto 10
 c
 c     segment
@@ -290,7 +294,8 @@ c
      &      call errquit
      &      (' bas_set_spherical failed ',911, BASIS_ERR)
       
-      call bas_input_body(basis, osegment, oIs_rel, oHas_Star)
+      call bas_input_body(basis, osegment, oIs_rel, oHas_Star,
+     O     force_cartsph)
 c
 c
 c     Now have processed the entire basis directive.  Print out
@@ -337,7 +342,8 @@ c
 c
       end
 *.....................................................................
-      subroutine bas_input_body(basis, osegment, oIs_rel, oHas_Star)
+      subroutine bas_input_body(basis, osegment, oIs_rel, oHas_Star,
+     O     force_cartsph)
       implicit none
 #include "errquit.fh"
 #include "bas.fh"
@@ -354,6 +360,7 @@ c
 c::passed
       integer basis             ! [input]
       logical osegment          ! [input]
+      logical force_cartsph     ! [input]
       logical oHas_Star         ! [output] true if basis input contains star-tags
 c
 c     Read the body of a basis directive that describes the
@@ -414,7 +421,8 @@ c
       if(user_library_name(
      /     (inp_strlen(user_library_name)-14):
      /     inp_strlen(user_library_name)).eq.
-     /     '/libraries.bse/') then
+     /     '/libraries.bse/'.and.
+     .(.not.force_cartsph)) then
          star_details=.true.
       endif
       oIs_ecp = Is_ECP_in(basis)
