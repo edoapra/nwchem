@@ -12,7 +12,7 @@ c $Id$
 c
 c   basis [<name>] [library [<standard set>] [file <filename>] \
 c         [spherical|cartesian] [segment||nosegment] [print|noprint]\
-c         [ecpset ecp_name] [soset so_name] [rel] [bse] [uppercase]
+c         [ecpset ecp_name] [soset so_name] [rel] [bse] [oldlib] [uppercase]
 c
 c     tag library [tag in library] <standard set> [file <filename>]
 c     tag <shell type>
@@ -53,7 +53,7 @@ c::passed
       integer rtdb              ! [input] handle to database
 c::local
       integer nopt
-      parameter (nopt = 14)
+      parameter (nopt = 15)
       character*10 opts(nopt)
       character*255 test, name, filename, standard
       character*255 ecpname, soname
@@ -70,7 +70,7 @@ c::local
       data opts /
      &    'spherical', 'cartesian', 'segment', 'nosegment', 'library',
      &    'file',      'print',     'noprint', 'ecpset',    'soset',
-     &    'version', 'rel','bse', 'uppercase'/
+     &    'version', 'rel','bse', 'uppercase', 'oldlib'/
 c
       ecpname = '                                                '
       soname = '                                                '
@@ -124,7 +124,7 @@ c
          endif
 c
          goto (100, 200, 300, 400, 500, 600, 700, 800, 900, 1000,
-     &         1100,1200,1300,1400) ind
+     &         1100,1200,1300,1400,1500) ind
          goto 10000
 c
 c     spherical
@@ -220,6 +220,12 @@ c uppercase bs_tags
 c
 01400    continue
          oupcase=.true.
+         goto 10
+c
+c use libraries
+c
+01500    continue
+         mydir='libraries'
          goto 10
 c
       endif
@@ -1320,7 +1326,7 @@ c
      $     //"/basis/"//libname(1:inp_strlen(libname))//"/"
       else
       compiled_name=compiled_name(1:inp_strlen(compiled_name))
-     $     //"/basis/libraries/"
+     $     //"/basis/libraries.bse/"
       endif
 *
 * order of precedence for choosing name
