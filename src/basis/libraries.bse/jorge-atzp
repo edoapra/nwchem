@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-ATZP version number 1
 # Description: ATZP: Augmented triple zeta valence quality plus polarization
 # Role: orbital
@@ -33,31 +33,35 @@
 #  References for the basis set
 # 
 #  H,Li-Ar
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          fantin2007a
 # 
+#  He,Ca,Sr,Ba
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
+#          ferreira2020a
+# 
 #  K,Sc-Kr
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          camiletti2009a
 # 
 #  Rb,Y-Xe
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          martins2013a
 # 
 #  Cs,La,Hf-Rn
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          martins2015a
 # 
 #  Ce-Lu
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          oliveira2019a
 # 
 #  Fr-Ac
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          campos2017a
 # 
 #  Th-Lr
-#      TODO
+#      ATZP: All-electron augmented triple-zeta valence quality plus polarization functions
 #          oliveira2018a
 # 
 # 
@@ -86,6 +90,14 @@
 #             dipole (hyper)polarizability
 #     J. Mol. Struc-THEOCHEM 810, 103-111 (2007)
 #     10.1016/j.theochem.2007.02.003
+# 
+# ferreira2020a
+#     Ferreira, I. B., Campos, C. T., Jorge, F. E.
+#     All-electron basis sets augmented with diffuse functions for He, Ca,
+#             Sr, Ba, and lanthanides: application in calculations of atomic
+#             and molecular properties
+#     J. Mol. Model. 26, 95 (2020)
+#     10.1007/s00894-020-04365-w
 # 
 # martins2013a
 #     Martins, L. S. C., de Souza, F. A. L., Ceolin, G. A., Jorge, F. E., de
@@ -142,6 +154,29 @@ H    D
       1.07506000             1.0000000
 H    D
       0.22610830             1.0000000
+end
+basis "He_jorge-ATZP" SPHERICAL 
+#basis SET: (6s,3p,2d) -> [4s,3p,2d]
+He    S
+     99.46133990             0.0265561
+     14.95075240             0.1928164
+      3.35324515             0.7806275
+He    S
+      0.89096786             1.0000000
+He    S
+      0.24892564             1.0000000
+He    S
+      0.04930000             1.0000000
+He    P
+      3.28221999             1.0000000
+He    P
+      0.79172300             1.0000000
+He    P
+      0.18445000             1.0000000
+He    D
+      1.88911999             1.0000000
+He    D
+      0.04029970             1.0000000
 end
 basis "Li_jorge-ATZP" SPHERICAL 
 #basis SET: (11s,6p,3d,2f) -> [6s,3p,3d,2f]
@@ -953,6 +988,67 @@ K    F
       0.45136500             1.0000000
 K    F
       0.05068700             1.0000000
+end
+basis "Ca_jorge-ATZP" SPHERICAL 
+#basis SET: (17s,14p,3d,2f) -> [10s,7p,3d,2f]
+Ca    S
+ 502156.43635907             0.0001864
+  77161.57170187             0.0013813
+  18494.26336570             0.0065822
+   5704.10665829             0.0240595
+   1983.41527239             0.0828156
+    709.03282348             0.2667645
+    260.34379921             0.7012548
+Ca    S
+    100.13007953            -1.0000000
+Ca    S
+     39.92937639            -1.0000000
+Ca    S
+     12.24168235             1.0000000
+Ca    S
+      5.63748060             0.7250317
+      2.61572246             0.2967466
+Ca    S
+      0.91333470            -1.0000000
+Ca    S
+      0.37450407            -1.0000000
+Ca    S
+      0.06817094             1.0000000
+Ca    S
+      0.02739488             1.0000000
+Ca    S
+      0.01370999             1.0000000
+Ca    P
+   3357.47196305             0.0003367
+    824.07694278             0.0026750
+    283.71829232             0.0130102
+    111.35681721             0.0521147
+     45.58875729             0.1695694
+     19.24822394             0.3837893
+      8.34838921             0.5193456
+Ca    P
+      3.71552342            -1.0000000
+Ca    P
+      1.49386800             1.0000000
+Ca    P
+      0.61370116             0.7599749
+      0.24079998             0.2899168
+Ca    P
+      0.06600000             1.0000000
+Ca    P
+      0.02350000             1.0000000
+Ca    P
+      0.01050000             1.0000000
+Ca    D
+      3.46940000             1.0000000
+Ca    D
+      0.15552959             1.0000000
+Ca    D
+      0.02098408             1.0000000
+Ca    F
+      0.12801489             1.0000000
+Ca    F
+      0.04650575             1.0000000
 end
 basis "Sc_jorge-ATZP" SPHERICAL 
 #basis SET: (17s,14p,7d,3f,2g) -> [10s,7p,4d,3f,2g]
@@ -2180,6 +2276,81 @@ Rb    F
       0.07757084             1.0000000
 Rb    F
       0.02998537             1.0000000
+end
+basis "Sr_jorge-ATZP" SPHERICAL 
+#basis SET: (21s,17p,8d,2f) -> [10s,8p,4d,2f]
+Sr    S
+3972749.15755940             0.0000985
+ 629387.57724649             0.0006768
+ 160641.02639354             0.0029714
+  54133.10173970             0.0091125
+  20774.61892731             0.0297443
+   8169.67344831             0.0868799
+   3215.36713876             0.2754877
+   1277.89996123             0.6758715
+Sr    S
+    523.07632825             1.0000000
+Sr    S
+    224.01514393             0.6891262
+    100.40338075             0.3362718
+Sr    S
+     40.94062522            -0.3844710
+     18.64615505            -0.6415697
+Sr    S
+      7.34438874             0.1407759
+      3.58734019             0.8701849
+Sr    S
+      1.58103436             0.7497568
+      0.78721657            -1.6385248
+Sr    S
+      0.32024672            -1.0000000
+Sr    S
+      0.05461593             1.0000000
+Sr    S
+      0.02312861             1.0000000
+Sr    S
+      0.01220000             1.0000000
+Sr    P
+  19632.45735341             0.0001513
+   4833.71011221             0.0012135
+   1687.67584161             0.0057996
+    702.59077710             0.0217667
+    306.61200940             0.0763822
+    133.93861887             0.2203224
+     59.30687021             0.4198799
+     26.89582575             0.4059047
+Sr    P
+     11.89604963            -1.0000000
+Sr    P
+      5.51818016            -0.6282658
+      2.57075714            -0.4132194
+Sr    P
+      1.05030044             1.0000000
+Sr    P
+      0.45231823             0.7721466
+      0.18184915             0.2737090
+Sr    P
+      0.06011733             1.0000000
+Sr    P
+      0.02185866             1.0000000
+Sr    P
+      0.00580000             1.0000000
+Sr    D
+    139.23181355             0.0205098
+     40.56354360             0.1266829
+     14.47143525             0.3582849
+      5.40148217             0.4967848
+      1.93070186             0.2633920
+Sr    D
+      0.41534997             1.0000000
+Sr    D
+      0.08607999             1.0000000
+Sr    D
+      0.02327933             1.0000000
+Sr    F
+      1.71100000             1.0000000
+Sr    F
+      0.75552596             1.0000000
 end
 basis "Y_jorge-ATZP" SPHERICAL 
 #basis SET: (20s,15p,10d,3f,2g) -> [9s,6p,5d,3f,2g]
@@ -3564,6 +3735,81 @@ Cs    F
       0.39996897             1.0000000
 Cs    F
       0.03598603             1.0000000
+end
+basis "Ba_jorge-ATZP" SPHERICAL 
+#basis SET: (22s,15p,10d,2f) -> [10s,6p,5d,2f]
+Ba    S
+5797830.32678798             0.0001226
+1088393.77122588             0.0007949
+ 298761.80677128             0.0025466
+ 100731.89151773             0.0120634
+  39775.36379788             0.0196472
+  16409.02265078             0.1040878
+   6579.56729583             0.1911462
+   2639.75459711             0.7469394
+Ba    S
+   1094.66531499             0.3646755
+    475.07936956             0.5007973
+    215.07241189             0.1902195
+Ba    S
+     92.11758948            -0.3873808
+     42.60756439            -0.6377750
+Ba    S
+     16.54631374            -0.3767838
+      8.58333396            -1.0733439
+      3.27778961             0.6205581
+Ba    S
+      1.64608927            -1.0000000
+Ba    S
+      0.46557457             1.0000000
+Ba    S
+      0.22145077            -1.0000000
+Ba    S
+      0.10173946             1.0000000
+Ba    S
+      0.04703494             1.0000000
+Ba    S
+      0.01289700             1.0000000
+Ba    P
+  33549.47367323             0.0002295
+   8019.50536487             0.0019891
+   2589.92395919             0.0114730
+    958.37933250             0.0510442
+    385.66477709             0.1692039
+    165.33726204             0.3661541
+     74.46176635             0.4130751
+     33.92223712             0.1616469
+Ba    P
+     16.03674489             0.9533186
+      7.77158475             0.0543339
+Ba    P
+      3.45379503             0.5471218
+      1.57437591             0.4986107
+Ba    P
+      0.51054475             1.0000000
+Ba    P
+      0.19282855             1.0000000
+Ba    P
+      0.02254170             1.0000000
+Ba    D
+    484.87903604             0.0123963
+    144.21059711             0.0896979
+     53.51027239             0.3071094
+     21.62275917             0.5028568
+      9.13420584             0.2972634
+Ba    D
+      3.49900998             0.7144636
+      1.28038700             0.3741057
+Ba    D
+      1.37398816             1.0000000
+Ba    D
+      0.32827125             1.0000000
+Ba    D
+      0.14913562             1.0000000
+Ba    F
+      0.08212788             1.0000000
+Ba    F
+      0.03590005             1.0000000
 end
 basis "La_jorge-ATZP" SPHERICAL 
 #basis SET: (21s,14p,10d,3f,2g) -> [9s,5p,5d,3f,2g]

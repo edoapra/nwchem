@@ -1,0 +1,93 @@
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
+# PsX-QZ version number 1
+# Description: Even-tempered PsX-QZ positronic basis
+# Role: orbital
+# 
+#  If you downloaded data from the basis set
+#  exchange or used the basis set exchange python library, please cite:
+# 
+# pritchard2019a
+#     Pritchard, Benjamin P., Altarawy, Doaa, Didier, Brett, Gibsom, Tara
+#             D., Windus, Theresa L.
+#     A New Basis Set Exchange: An Open, Up-to-date Resource for the
+#             Molecular Sciences Community
+#     J. Chem. Inf. Model. 59, 4814-4820 (2019)
+#     10.1021/acs.jcim.9b00725
+# 
+# feller1996a
+#     Feller, David
+#     The role of databases in support of computational chemistry
+#             calculations
+#     J. Comput. Chem. 17, 1571-1586 (1996)
+#     10.1002/(SICI)1096-987X(199610)17:13<1571::AID-JCC9>3.0.CO;2-P
+# 
+# schuchardt2007a
+#     Schuchardt, Karen L., Didier, Brett T., Elsethagen, Todd, Sun, Lisong,
+#             Gurumoorthi, Vidhya, Chase, Jared, Li, Jun, Windus, Theresa L.
+#     Basis Set Exchange: A Community Database for Computational Sciences
+#     J. Chem. Inf. Model. 47, 1045-1052 (2007)
+#     10.1021/ci600510j
+# 
+# 
+#  References for the basis set
+# 
+#  H
+#      Even-tempered PsX-QZ positronic basis
+#          moncada2020a
+# 
+# 
+# 
+# moncada2020a
+#     Moncada, Félix, Pedraza-González, Laura, Charry, Jorge, Varella,
+#             Márcio T. do N., Reyes, Andrés
+#      Covalent bonds in positron dihalides
+#     Chem. Sci. 11, 44-52 (2020)
+#     10.1039/C9SC04433G
+# 
+# # 
+basis "H_PsX-QZ" SPHERICAL 
+#basis SET: (7s,5p,4d,3f,2g) -> [7s,5p,4d,3f,2g]
+H    S
+      3.245754558e+00        1.0
+H    S
+      1.339007656e+00        1.0
+H    S
+      5.523958976e-01        1.0
+H    S
+      2.278860964e-01        1.0
+H    S
+      9.401241600e-02        1.0
+H    S
+      3.878400000e-02        1.0
+H    S
+      1.600000000e-02        1.0
+H    P
+      1.078256885e+00        1.0
+H    P
+      4.781626983e-01        1.0
+H    P
+      2.120455425e-01        1.0
+H    P
+      9.403350000e-02        1.0
+H    P
+      4.170000000e-02        1.0
+H    D
+      8.943240180e-01        1.0
+H    D
+      4.021241088e-01        1.0
+H    D
+      1.808112000e-01        1.0
+H    D
+      8.130000000e-02        1.0
+H    F
+      6.847484688e-01        1.0
+H    F
+      2.838924000e-01        1.0
+H    F
+      1.177000000e-01        1.0
+H    G
+      3.846909000e-01        1.0
+H    G
+      1.419000000e-01        1.0
+end

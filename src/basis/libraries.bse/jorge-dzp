@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-DZP version number 1
 # Description: DZP: Double zeta valence quality plus polarization
 # Role: orbital
@@ -33,35 +33,35 @@
 #  References for the basis set
 # 
 #  H-Ar
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          neto2005a
 # 
 #  K-Kr
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          camiletti2008a
 # 
 #  Rb-Xe
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          barros2010a
 # 
 #  Cs-La,Hf-Ir,Au-Rn
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          neto2013a
 # 
 #  Ce-Lu
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          jorge2016a
 # 
 #  Pt
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          berreado2010a
 # 
 #  Fr-Ac
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          campos2017a
 # 
 #  Th-Lr
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions
 #          martins2016a
 # 
 # 

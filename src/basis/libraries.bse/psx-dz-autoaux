@@ -1,0 +1,56 @@
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
+# PsX-DZ version number 1 AutoAux 
+# Role: JK Fitting 
+# Stoychev GL, Auer AA, Neese F. 
+# Automatic Generation of Auxiliary Basis Sets.
+# J Chem Theory Comput. 2017 Feb 14;13(2):554-562.
+# doi: 10.1021/acs.jctc.6b01041.
+# 
+basis "H_PsX-DZ-autoaux" SPHERICAL 
+#basis SET: (8s,6p,5d,3f) -> [8s,6p,5d,3f]
+H    S
+      2.326436e+00           1.0
+H    S
+      1.292465e+00           1.0
+H    S
+      7.180358e-01           1.0
+H    S
+      3.989088e-01           1.0
+H    S
+      2.216160e-01           1.0
+H    S
+      1.231200e-01           1.0
+H    S
+      6.840000e-02           1.0
+H    S
+      3.800000e-02           1.0
+H    P
+      2.499200e+00           1.0
+H    P
+      1.249600e+00           1.0
+H    P
+      6.248000e-01           1.0
+H    P
+      3.124000e-01           1.0
+H    P
+      1.562000e-01           1.0
+H    P
+      7.810000e-02           1.0
+H    D
+      2.768906e+00           1.0
+H    D
+      1.258594e+00           1.0
+H    D
+      5.720880e-01           1.0
+H    D
+      2.600400e-01           1.0
+H    D
+      1.182000e-01           1.0
+H    F
+      8.499040e-01           1.0
+H    F
+      3.863200e-01           1.0
+H    F
+      1.756000e-01           1.0
+end

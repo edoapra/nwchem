@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-TZP-DKH version number 1
 # Description: TZP-DKH: Triple zeta valence quality plus polarization (DKH)
 # Role: orbital
@@ -33,27 +33,27 @@
 #  References for the basis set
 # 
 #  H-Kr
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          jorge2009a
 # 
 #  Rb-Xe
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          campos2013a
 # 
 #  Cs-La,Hf-Rn
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          martins2015a
 # 
 #  Ce-Lu
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          oliveira2019a
 # 
 #  Fr-Ac
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          campos2017a
 # 
 #  Th-Lr
-#      TODO
+#      TZP-DKH, all-electron triple-zeta valence quality plus polarization (DKH)
 #          oliveira2018a
 # 
 # 

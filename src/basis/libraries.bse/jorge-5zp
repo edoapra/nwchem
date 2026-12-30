@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-5ZP version number 1
 # Description: 5ZP: 5 zeta valence quality plus polarization
 # Role: orbital
@@ -33,7 +33,7 @@
 #  References for the basis set
 # 
 #  H-Ar
-#      TODO
+#      5ZP: All-electron 5-zeta valence quality plus polarization functions
 #          jorge2006a
 # 
 # 

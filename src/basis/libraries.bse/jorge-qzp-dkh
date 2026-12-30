@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-QZP-DKH version number 1
 # Description: QZP-DKH: Quadruple zeta valence quality plus polarization (DKH)
 # Role: orbital
@@ -33,11 +33,11 @@
 #  References for the basis set
 # 
 #  H-Ar
-#      TODO
+#      QZP-DKH: All-electron quadruple-zeta valence quality plus polarization functions (DKH)
 #          jorge2009a
 # 
 #  K-Xe
-#      TODO
+#      QZP-DKH: All-electron quadruple-zeta valence quality plus polarization functions (DKH)
 #          ceolin2013a
 # 
 # 
