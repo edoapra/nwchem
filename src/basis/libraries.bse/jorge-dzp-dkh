@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-DZP-DKH version number 1
 # Description: DZP-DKH: Double zeta valence quality plus polarization (DKH)
 # Role: orbital
@@ -33,31 +33,31 @@
 #  References for the basis set
 # 
 #  H-Kr
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          jorge2009a
 # 
 #  Rb-Xe
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          barros2010a
 # 
 #  Cs-La,Hf-Ir,Au-Rn
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          neto2013a
 # 
 #  Ce-Lu
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          jorge2016a
 # 
 #  Pt
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          berreado2010a
 # 
 #  Fr-Ac
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          campos2017a
 # 
 #  Th-Lr
-#      TODO
+#      DZP: All-electron double-zeta valence quality plus polarization functions (DKH)
 #          martins2016a
 # 
 # 

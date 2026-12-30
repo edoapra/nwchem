@@ -1,5 +1,5 @@
-# BSE Version 0.11.dev17+g4fabcd53
-# Data downloaded on 2024-11-21T16:45
+# BSE Version 0.12
+# Data downloaded on 2026-12-30T11:57
 # jorge-TZP version number 1
 # Description: TZP: Triple zeta valence quality plus polarization
 # Role: orbital
@@ -33,31 +33,31 @@
 #  References for the basis set
 # 
 #  H-Ar
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          barbieri2006a
 # 
 #  K-Kr
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          machado2009a
 # 
 #  Rb-Xe
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          campos2013a
 # 
 #  Cs-La,Hf-Rn
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          martins2015a
 # 
 #  Ce-Lu
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          oliveira2019a
 # 
 #  Fr-Ac
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          campos2017a
 # 
 #  Th-Lr
-#      TODO
+#      TZP, all-electron triple-zeta valence quality plus polarization
 #          oliveira2018a
 # 
 # 
