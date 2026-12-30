@@ -11,7 +11,7 @@ basis spherical
  * library cc-pvtz
 end
 
-basis "cd basis"
+basis "cd basis"  oldlib
 O  library "Ahlrichs Coulomb Fitting"
 H  library "Ahlrichs Coulomb Fitting"
 end

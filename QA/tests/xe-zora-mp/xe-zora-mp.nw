@@ -6,7 +6,7 @@ geometry noautoz units au
   Xe 0 0 0
 end
 
-basis spherical
+basis spherical oldlib
  xe library "DZVP (DFT Orbital)"
 end
 

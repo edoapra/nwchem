@@ -6,7 +6,7 @@ geometry noautoz units angstrom
  I   0.00000000     0.00000000     0.02355241
 end
 
-basis spherical
+basis spherical oldlib
 * library "DZVP (DFT Orbital)"
 end
 

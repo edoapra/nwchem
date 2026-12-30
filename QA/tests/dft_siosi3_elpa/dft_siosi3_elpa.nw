@@ -38,11 +38,11 @@ H -7.795607 1.205101 3.957357
 H -9.424475 -1.395251 0.207369 
 end
 
-basis "ao basis" spherical
+basis "ao basis" spherical oldlib
 *  library "DZVP2 (DFT Orbital)"
 end
 
-basis "cd basis" spherical
+basis "cd basis" spherical oldlib
 *  library "DGauss A2 DFT Coulomb Fitting"
 end
 

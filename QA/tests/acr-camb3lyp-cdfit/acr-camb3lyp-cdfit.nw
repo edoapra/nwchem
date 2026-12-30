@@ -16,7 +16,7 @@ basis spherical
  * library "cc-pVTZ"
 end
 
-basis "cd basis"
+basis "cd basis"  oldlib
 *  library "DGauss A2 DFT Coulomb Fitting"
 end
 

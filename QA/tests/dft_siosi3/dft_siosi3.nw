@@ -46,13 +46,13 @@ dft
   tolerances acccoul 10
 end
  
-basis "ao basis" cartesian print segment
+basis "ao basis" cartesian print segment oldlib
 H  library "DZVP2 (DFT Orbital)"
 O  library "DZVP (DFT Orbital)"
 Si library "DZVP (DFT Orbital)"
 end
 
-basis "cd basis" cartesian print segment
+basis "cd basis" cartesian print segment oldlib
 H  library "DGauss A2 DFT Coulomb Fitting"
 O  library "DGauss A1 DFT Coulomb Fitting"
 Si library "DGauss A1 DFT Coulomb Fitting"

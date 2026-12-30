@@ -9,13 +9,13 @@ he 0.   0.58 0.
 symmetry c2v
 end
 
-basis "ao basis"
+basis "ao basis" oldlib
 he library "DZVP (DFT Orbital)"
 he p
  0.183 1.
 end
 
-basis "cd basis"
+basis "cd basis" oldlib
 he library DGauss_A2_DFT_Coulomb_Fitting
 end
 
