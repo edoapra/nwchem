@@ -12,7 +12,7 @@ c $Id$
 c
 c   basis [<name>] [library [<standard set>] [file <filename>] \
 c         [spherical|cartesian] [segment||nosegment] [print|noprint]\
-c         [ecpset ecp_name] [soset so_name] [rel] [bse] [uppercase]
+c         [ecpset ecp_name] [soset so_name] [rel] [bse] [oldlib] [uppercase]
 c
 c     tag library [tag in library] <standard set> [file <filename>]
 c     tag <shell type>
@@ -53,25 +53,26 @@ c::passed
       integer rtdb              ! [input] handle to database
 c::local
       integer nopt
-      parameter (nopt = 14)
+      parameter (nopt = 15)
       character*10 opts(nopt)
       character*255 test, name, filename, standard
       character*255 ecpname, soname
       character*256 mydir
       character*1000 errmsg
-      logical status, ospherical, osegment, oprint, oupcase
+      logical status, ospherical, osegment, oprint, oupcase, oldlib
       logical force_cartsph
       logical o_add_ecpname, o_add_soname
       logical oHas_Star
       logical oIs_ecp, oIs_so, oIs_rel
       integer ind, basis
       logical bas_add_ucnt_init, bas_set_spherical, bas_add_ucnt_tidy,
-     B     bas_set_upcase
-      external bas_add_ucnt_init, bas_set_spherical,bas_set_upcase
+     B     bas_set_upcase, bas_set_old
+      external bas_add_ucnt_init, bas_set_spherical,bas_set_upcase,
+     B     bas_set_old
       data opts /
      &    'spherical', 'cartesian', 'segment', 'nosegment', 'library',
      &    'file',      'print',     'noprint', 'ecpset',    'soset',
-     &    'version', 'rel','bse', 'uppercase'/
+     &    'version', 'rel','bse', 'uppercase', 'oldlib'/
 c
       ecpname = '                                                '
       soname = '                                                '
@@ -108,7 +109,8 @@ c
       o_add_soname = .false.  ! Default is to not associate a so name
       oIs_rel = .false.    ! Default is nonrelativistic
       oHas_Star = .false.  ! Default, not using star-tags 
-      oupcase = .false. ! Default is do not upper case ouput
+      oupcase = .false.         ! Default is do not upper case ouput
+      oldlib = .false.
 c
  10   if (inp_a(test)) then
 c
@@ -126,7 +128,7 @@ c
          endif
 c
          goto (100, 200, 300, 400, 500, 600, 700, 800, 900, 1000,
-     &         1100,1200,1300,1400) ind
+     &         1100,1200,1300,1400,1500) ind
          goto 10000
 c
 c     spherical
@@ -226,6 +228,13 @@ c
          oupcase=.true.
          goto 10
 c
+c oldlib: use libraries
+c
+01500    continue
+         oldlib=.true.
+         mydir='libraries'
+         goto 10
+c
       endif
 c
 c initialize the default library name based on rules in bas_library_file
@@ -284,12 +293,15 @@ c
       if (.not. bas_set_spherical(basis, ospherical))
      &      call errquit
      &      (' bas_set_spherical failed ',911, BASIS_ERR)
+      if (.not. bas_set_old(basis, oldlib))
+     &      call errquit
+     &      (' bas_set_old failed ',911, BASIS_ERR)
       if (.not. bas_set_upcase(basis, oupcase))
      &      call errquit
      &      (' bas_set_spherical failed ',911, BASIS_ERR)
       
       call bas_input_body(basis, osegment, oIs_rel, oHas_Star,
-     O     force_cartsph)
+     O     force_cartsph, oldlib)
 c
 c
 c     Now have processed the entire basis directive.  Print out
@@ -337,7 +349,7 @@ c
       end
 *.....................................................................
       subroutine bas_input_body(basis, osegment, oIs_rel, oHas_Star,
-     O     force_cartsph)
+     O     force_cartsph, oldlib)
       implicit none
 #include "errquit.fh"
 #include "bas.fh"
@@ -355,6 +367,7 @@ c::passed
       integer basis             ! [input]
       logical osegment          ! [input]
       logical force_cartsph     ! [input]
+      logical oldlib     ! [input]
       logical oHas_Star         ! [output] true if basis input contains star-tags
 c
 c     Read the body of a basis directive that describes the
@@ -638,8 +651,9 @@ c
       endif
 c
       if (standard .ne. ' ') then
+cdbg         write(6,*) ' 000: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag, tag_in_lib, standard,
-     $        filename, oshell_is_rel, star_details)
+     $        filename, oshell_is_rel, star_details, oldlib)
          goto 10
       endif
 c
@@ -930,7 +944,7 @@ c
       end
 *.....................................................................
       subroutine bas_tag_lib(basis, osegment, tag, tag_in_lib, 
-     $     standard, filename, oshell_is_rel,read_sphere)
+     $     standard, filename, oshell_is_rel,read_sphere, oldlib)
       implicit none
 #include "errquit.fh"
 #include "bas.fh"
@@ -950,6 +964,7 @@ c
       character*(*) filename    !< [Input] name of library file
       logical oshell_is_rel     !< [Input] flag for relativistic shell(s)
       logical read_sphere       !< [Input] flag for reading spherical from library
+      logical oldlib
 c
       character*5 id_string
       character*14 id_str_ecp
@@ -1029,6 +1044,14 @@ c 1. user defined file -> do not do anything, just read file
 c 2. default path or user defined path -> append a file, check if it exists
 c
       filestring = filename
+      lenn = inp_strlen(filestring)
+      if(oldlib.and.filestring(lenn-4:lenn).eq.'.bse/') then
+cdbg         write(6,*) ' oldlib set '
+cdbg         write(6,*) ' old lib file',filestring
+         filestring=filestring(1:lenn-5)//'/'
+cdbg         write(6,*) ' new lib file',filestring
+         filename=filestring
+      endif
       lenn = inp_strlen(filename)
 #ifdef WIN32
       if (filestring(lenn:lenn) .eq. '\') then
@@ -1073,8 +1096,10 @@ c
 c
 c     Open the library file and try to locate the basis
 c
-      if (filename .eq. ' ') filename = 'library'
+cdbg      if (filename .eq. ' ') filename = 'library'
+cdbg      write(6,*) 'open: using filestring ',filestring
       open(33, file=filestring, status='old', err=1000)
+cdbg      write(6,*) 'opened: using filestring ',filestring
 
       call inp_save_state()     ! Save state for unit 5.
 
@@ -1162,8 +1187,11 @@ c     since they do assign spherical when the other elements are cartesian
 c
       if (.not.inp_compare(.false., 'h', string(1:1))) then
 #endif
-      if(read_sphere) then
+      if(read_sphere.and.(.not.oldlib)) then
+cdbg      write(6,*) ' read_sphere TRUE & fn',trim(filename)
+cdbg      write(6,*) ' read_sphere TRUE & oldlib',oldlib
          if (inp_compare(.false., 'spherical', field)) then
+cdbg      write(6,*) ' read_sphere TRUE setting spherical T'
             if (.not. bas_set_spherical(basis, .true.))
      &           call errquit
      &           (' bas_set_spherical failed ',911, BASIS_ERR)
@@ -1328,7 +1356,7 @@ c
      $     //"/basis/"//libname(1:inp_strlen(libname))//"/"
       else
       compiled_name=compiled_name(1:inp_strlen(compiled_name))
-     $     //"/basis/libraries/"
+     $     //"/basis/libraries.bse/"
       endif
 *
 * order of precedence for choosing name
@@ -1520,7 +1548,7 @@ c     append .bse
      &      bs_trans(basis)(1:len_bs_trans(basis))//'"'
       endif
 *
-* add spherical or cartesean tag
+* add spherical or cartesian tag
 *
       mylen = inp_strlen(myline)
       if (bas_spherical(basis)) then
@@ -1624,7 +1652,7 @@ c     append .bse
       end
 
       subroutine bas_loadlibrary(basis,rtdb,geom,
-     .        ntypes, tag, name, librname)
+     .        ntypes, tag, name, librname, oldlib)
       implicit none
 c     can be called only process zero
 #include "global.fh"
@@ -1640,6 +1668,7 @@ c     can be called only process zero
       character*16 tag(*)
       character*(*) name
       character*(*) librname
+      logical oldlib
 c
       logical osegment
       character*16 tag_in_lib
@@ -1667,9 +1696,11 @@ c     force spherical basis
 
 c     loop over atom types
       do i=1,ntypes
+cdbg         write(6,*) ' 111: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag(i), tag(i),
      $        librname,
-     $        user_library_name, oshell_is_rel, star_details)
+     $        user_library_name, oshell_is_rel, star_details,
+     $        oldlib)
       enddo
       if (.not. bas_print(basis))
      $     call errquit('bas_input: print failed', 0, BASIS_ERR)
