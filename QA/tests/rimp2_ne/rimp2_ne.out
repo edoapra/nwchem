@@ -1,4 +1,4 @@
- argument  1 = rimp2_ne.nw
+ argument  1 = /Users/edo/nwchem/nwchem_bsedefault/QA/tests/rimp2_ne/rimp2_ne.nw
 
 
 
@@ -47,15 +47,15 @@ task rimp2
                                          
 
 
-              Northwest Computational Chemistry Package (NWChem) 6.0
-              ------------------------------------------------------
+             Northwest Computational Chemistry Package (NWChem) 7.3.1
+             --------------------------------------------------------
 
 
                     Environmental Molecular Sciences Laboratory
                        Pacific Northwest National Laboratory
                                 Richland, WA 99352
 
-                              Copyright (c) 1994-2010
+                              Copyright (c) 1994-2025
                        Pacific Northwest National Laboratory
                             Battelle Memorial Institute
 
@@ -80,29 +80,32 @@ task rimp2
            Job information
            ---------------
 
-    hostname      = arcen
-    program       = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/../bin/LINUX64/nwchem
-    date          = Mon Oct 25 15:21:23 2010
+    hostname        = WF11681
+    program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
+    date            = Thu Dec 31 16:05:49 2026
 
-    compiled      = Mon_Oct_25_14:31:37_2010
-    source        = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev
-    nwchem branch = Development
-    input         = rimp2_ne.nw
-    prefix        = ne2.
-    data base     = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.db
-    status        = startup
-    nproc         =        4
-    time left     =     -1s
+    compiled        = Thu_Dec_31_16:01:52_2026
+    source          = /Users/edo/nwchem/nwchem_bsedefault
+    nwchem branch   = 7.3.1
+    nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
+    ga revision     = 5.9.2
+    use scalapack   = T
+    input           = /Users/edo/nwchem/nwchem_bsedefault/QA/tests/rimp2_ne/rimp2_ne.nw
+    prefix          = ne2.
+    data base       = ./ne2.db
+    status          = startup
+    nproc           =        4
+    time left       =     -1s
 
 
 
            Memory information
            ------------------
 
-    heap     =   16384001 doubles =    125.0 Mbytes
-    stack    =   16384001 doubles =    125.0 Mbytes
-    global   =   32768000 doubles =    250.0 Mbytes (distinct from heap & stack)
-    total    =   65536002 doubles =    500.0 Mbytes
+    heap     =     26214396 doubles =      200.0 Mbytes
+    stack    =     26214401 doubles =      200.0 Mbytes
+    global   =     52428800 doubles =      400.0 Mbytes (distinct from heap & stack)
+    total    =    104857597 doubles =      800.0 Mbytes
     verify   = yes
     hardfail = no 
 
@@ -110,8 +113,8 @@ task rimp2
            Directory information
            ---------------------
 
-  0 permanent = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir
-  0 scratch   = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir
+  0 permanent = .
+  0 scratch   = .
 
 
 
@@ -187,9 +190,6 @@ task rimp2
  Ne                    0.00000000     0.00000000    -1.35000000
  Ne                    0.00000000     0.00000000     1.35000000
 
-  library name resolved from: .nwchemrc
-  library file name is: </home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/../src/basis/libraries/>
-  
                                  NWChem SCF Module
                                  -----------------
 
@@ -199,60 +199,67 @@ task rimp2
 
 
   ao basis        = "ao basis"
-  functions       =    70
+  functions       =    60
   atoms           =     2
   closed shells   =    10
   open shells     =     0
   charge          =   0.00
   wavefunction    = RHF 
   input vectors   = atomic
-  output vectors  = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
+  output vectors  = ./ne2.movecs
   use symmetry    = T
   symmetry adapt  = T
 
 
- Summary of "ao basis" -> "ao basis" (cartesian)
+ Summary of "ao basis" -> "ao basis" (spherical)
  ------------------------------------------------------------------------------
        Tag                 Description            Shells   Functions and Types
  ---------------- ------------------------------  ------  ---------------------
- Ne                         cc-pVTZ                 10       35   4s3p2d1f
+ Ne                         cc-pVTZ                 10       30   4s3p2d1f
 
 
       Symmetry analysis of basis
       --------------------------
 
-        a1g        13
+        a1g        10
         a1u         0
         a2g         0
-        a2u        13
+        a2u        10
         b1g         3
         b1u         3
         b2g         3
         b2u         3
-        eg         16
-        eu         16
+        eg         14
+        eu         14
 
 
- Forming initial guess at       0.1s
+ Forming initial guess at       0.0s
 
 
       Superposition of Atomic Density Guess
       -------------------------------------
 
- Sum of atomic energies:        -257.06371022
+ Sum of atomic energies:        -257.06372248
 
       Non-variational initial energy
       ------------------------------
 
  Total energy =    -257.064183
  1-e energy   =    -404.395999
- 2-e energy   =     127.732658
- HOMO         =      -0.833073
- LUMO         =       0.770571
+ 2-e energy   =     127.732659
+ HOMO         =      -0.833060
+ LUMO         =       0.961071
 
 
       Symmetry analysis of molecular orbitals - initial
       -------------------------------------------------
+
+
+ !! scf_movecs_sym_adapt:   12 vectors were symmetry contaminated
+
+  Symmetry fudging
+
+ !! scf_movecs_sym_adapt:   10 vectors were symmetry contaminated
 
   Numbering of irreducible representations: 
 
@@ -261,13 +268,13 @@ task rimp2
 
   Orbital symmetries:
 
-     1 a1g         2 a2u         3 a1g         4 a2u         5 a1g     
+     1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
 
- Starting SCF solution at       0.2s
+ Starting SCF solution at       0.0s
 
 
 
@@ -279,14 +286,15 @@ task rimp2
  Final Fock-matrix accuracy:          1.000E-07
  ----------------------------------------------
 
+ Local filesystem for scratch_dir
 
- Integral file          = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.aoints.0
+ Integral file          = ./ne2.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  20851
+ Max. records in memory =      4        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
- #quartets = 9.926D+03 #integrals = 2.444D+05 #direct =  0.0% #cached =100.0%
+ #quartets = 9.882D+03 #integrals = 1.084D+05 #direct =  0.0% #cached =100.0%
 
 
 File balance: exchanges=     0  moved=     0  time=   0.0
@@ -294,19 +302,19 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1     -257.0637757470  8.71D-03  3.24D-03      0.2
-                 2     -257.0637786364  1.53D-05  4.28D-06      0.3
+                 1     -257.0634543290  4.34D-03  2.40D-03      0.1
+                 2     -257.0634554777  6.99D-06  3.90D-06      0.1
 
 
        Final RHF  results 
        ------------------ 
 
-         Total SCF energy =   -257.063778636411
-      One-electron energy =   -404.389600163116
-      Two-electron energy =    127.726664156346
+         Total SCF energy =   -257.063455477684
+      One-electron energy =   -404.397425103791
+      Two-electron energy =    127.734812255748
  Nuclear repulsion energy =     19.599157370359
 
-        Time for solution =      0.2s
+        Time for solution =      0.0s
 
 
 
@@ -322,202 +330,196 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
              Final eigenvalues
              -----------------
 
               1      
-    1  -32.7697
-    2  -32.7697
-    3   -1.9285
-    4   -1.9263
-    5   -0.8549
-    6   -0.8470
-    7   -0.8470
-    8   -0.8443
-    9   -0.8443
-   10   -0.8364
-   11    0.7701
-   12    0.9067
-   13    0.9624
-   14    0.9981
-   15    0.9981
-   16    1.0595
-   17    1.0595
-   18    1.2656
-   19    2.8132
-   20    2.8137
+    1  -32.7690
+    2  -32.7689
+    3   -1.9281
+    4   -1.9259
+    5   -0.8545
+    6   -0.8466
+    7   -0.8466
+    8   -0.8440
+    9   -0.8440
+   10   -0.8361
+   11    0.9609
+   12    1.0715
+   13    1.0715
+   14    1.1273
+   15    1.1273
+   16    1.2253
+   17    1.3952
+   18    1.5140
+   19    2.8140
+   20    2.8140
 
                        ROHF Final Molecular Orbital Analysis
                        -------------------------------------
 
- Vector    2  Occ=2.000000D+00  E=-3.276971D+01  Symmetry=a1g
-              MO Center= -1.2D-21, -1.2D-19,  3.5D-16, r^2= 1.8D+00
+ Vector    2  Occ=2.000000D+00  E=-3.276895D+01  Symmetry=a1g
+              MO Center=  5.9D-56,  2.3D-55,  9.0D-16, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    36      0.686359  2 Ne s                  1      0.686359  1 Ne s          
+     1      0.689935  1 Ne s                 31      0.689935  2 Ne s          
 
- Vector    3  Occ=2.000000D+00  E=-1.928535D+00  Symmetry=a1g
-              MO Center= -7.3D-38, -7.0D-36, -5.4D-17, r^2= 2.1D+00
+ Vector    3  Occ=2.000000D+00  E=-1.928145D+00  Symmetry=a1g
+              MO Center= -1.0D-36,  8.8D-36,  3.1D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     2      0.413076  1 Ne s                 37      0.413076  2 Ne s          
-    39      0.258483  2 Ne s                  4      0.258483  1 Ne s          
+     3      0.414935  1 Ne s                 33      0.414935  2 Ne s          
+     4      0.258624  1 Ne s                 34      0.258624  2 Ne s          
 
- Vector    4  Occ=2.000000D+00  E=-1.926287D+00  Symmetry=a2u
-              MO Center= -1.7D-16, -1.9D-16, -1.3D-15, r^2= 2.1D+00
+ Vector    4  Occ=2.000000D+00  E=-1.925894D+00  Symmetry=a2u
+              MO Center= -3.0D-18,  9.7D-18,  2.7D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     2      0.413268  1 Ne s                 37     -0.413268  2 Ne s          
-     4      0.255459  1 Ne s                 39     -0.255459  2 Ne s          
+     3      0.416618  1 Ne s                 33     -0.416618  2 Ne s          
+     4      0.257674  1 Ne s                 34     -0.257674  2 Ne s          
 
- Vector    5  Occ=2.000000D+00  E=-8.548851D-01  Symmetry=a1g
-              MO Center= -5.1D-21, -7.2D-22,  1.4D-15, r^2= 2.1D+00
+ Vector    5  Occ=2.000000D+00  E=-8.545381D-01  Symmetry=a1g
+              MO Center= -3.0D-36, -5.0D-36, -5.5D-17, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      0.334821  1 Ne pz                45     -0.334821  2 Ne pz         
-     7      0.284078  1 Ne pz                42     -0.284078  2 Ne pz         
-    48     -0.236686  2 Ne pz                13      0.236686  1 Ne pz         
+    10      0.339401  1 Ne pz                40     -0.339401  2 Ne pz         
+     7      0.283540  1 Ne pz                37     -0.283540  2 Ne pz         
+    13      0.235444  1 Ne pz                43     -0.235444  2 Ne pz         
 
- Vector    6  Occ=2.000000D+00  E=-8.469796D-01  Symmetry=eu
-              MO Center=  2.2D-20,  3.8D-21,  6.0D-17, r^2= 2.2D+00
+ Vector    6  Occ=2.000000D+00  E=-8.466423D-01  Symmetry=eu
+              MO Center= -1.8D-18, -1.3D-18, -1.4D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      0.332009  1 Ne px                43      0.332009  2 Ne px         
-    40      0.282445  2 Ne px                 5      0.282445  1 Ne px         
-    11      0.234076  1 Ne px                46      0.234076  2 Ne px         
+     8      0.334521  1 Ne px                38      0.334521  2 Ne px         
+     5      0.279442  1 Ne px                35      0.279442  2 Ne px         
+    11      0.230611  1 Ne px                41      0.230611  2 Ne px         
 
- Vector    7  Occ=2.000000D+00  E=-8.469796D-01  Symmetry=eu
-              MO Center= -9.0D-17,  3.3D-16,  2.7D-12, r^2= 2.2D+00
+ Vector    7  Occ=2.000000D+00  E=-8.466423D-01  Symmetry=eu
+              MO Center= -1.3D-31,  1.4D-32, -1.2D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    44      0.332009  2 Ne py                 9      0.332009  1 Ne py         
-    41      0.282445  2 Ne py                 6      0.282445  1 Ne py         
-    47      0.234076  2 Ne py                12      0.234076  1 Ne py         
+     9      0.334521  1 Ne py                39      0.334521  2 Ne py         
+     6      0.279442  1 Ne py                36      0.279442  2 Ne py         
+    12      0.230611  1 Ne py                42      0.230611  2 Ne py         
 
- Vector    8  Occ=2.000000D+00  E=-8.443352D-01  Symmetry=eg
-              MO Center=  1.4D-16,  2.1D-16, -1.7D-13, r^2= 2.2D+00
+ Vector    8  Occ=2.000000D+00  E=-8.440103D-01  Symmetry=eg
+              MO Center=  7.3D-17, -2.1D-17, -3.5D-18, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     9      0.282616  1 Ne py                44     -0.282616  2 Ne py         
-     6      0.238483  1 Ne py                41     -0.238483  2 Ne py         
-    12      0.195684  1 Ne py                47     -0.195684  2 Ne py         
-    43     -0.189427  2 Ne px                 8      0.189427  1 Ne px         
-    40     -0.159847  2 Ne px                 5      0.159847  1 Ne px         
+     8      0.327865  1 Ne px                38     -0.327865  2 Ne px         
+     5      0.273175  1 Ne px                35     -0.273175  2 Ne px         
+    11      0.223484  1 Ne px                41     -0.223484  2 Ne px         
 
- Vector    9  Occ=2.000000D+00  E=-8.443352D-01  Symmetry=eg
-              MO Center=  2.9D-17, -2.0D-17, -2.5D-12, r^2= 2.2D+00
+ Vector    9  Occ=2.000000D+00  E=-8.440103D-01  Symmetry=eg
+              MO Center=  2.2D-18, -7.1D-18,  2.3D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      0.282616  1 Ne px                43     -0.282616  2 Ne px         
-     5      0.238483  1 Ne px                40     -0.238483  2 Ne px         
-    11      0.195684  1 Ne px                46     -0.195684  2 Ne px         
-     9     -0.189427  1 Ne py                44      0.189427  2 Ne py         
-     6     -0.159847  1 Ne py                41      0.159847  2 Ne py         
+     9      0.327865  1 Ne py                39     -0.327865  2 Ne py         
+     6      0.273175  1 Ne py                36     -0.273175  2 Ne py         
+    12      0.223484  1 Ne py                42     -0.223484  2 Ne py         
 
- Vector   10  Occ=2.000000D+00  E=-8.363829D-01  Symmetry=a2u
-              MO Center= -2.0D-22,  1.3D-22,  2.7D-16, r^2= 2.2D+00
+ Vector   10  Occ=2.000000D+00  E=-8.361181D-01  Symmetry=a2u
+              MO Center=  1.0D-19,  3.2D-20, -1.8D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      0.343183  1 Ne pz                45      0.343183  2 Ne pz         
-     7      0.289451  1 Ne pz                42      0.289451  2 Ne pz         
-    48      0.235513  2 Ne pz                13      0.235513  1 Ne pz         
+    10      0.347087  1 Ne pz                40      0.347087  2 Ne pz         
+     7      0.288966  1 Ne pz                37      0.288966  2 Ne pz         
+    13      0.234390  1 Ne pz                43      0.234390  2 Ne pz         
 
- Vector   11  Occ=0.000000D+00  E= 7.700783D-01  Symmetry=a1g
-              MO Center=  4.9D-17, -2.8D-16,  1.7D-16, r^2= 1.5D+00
+ Vector   11  Occ=0.000000D+00  E= 9.609464D-01  Symmetry=a1g
+              MO Center= -9.0D-19,  9.5D-18,  2.7D-17, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    39      1.673919  2 Ne s                  4      1.673919  1 Ne s          
-    23     -0.527169  1 Ne dyy               20     -0.527169  1 Ne dxx        
-    55     -0.527169  2 Ne dxx               58     -0.527169  2 Ne dyy        
-    25     -0.507837  1 Ne dzz               60     -0.507837  2 Ne dzz        
-    45      0.470748  2 Ne pz                10     -0.470748  1 Ne pz         
+    13      0.762929  1 Ne pz                43     -0.762929  2 Ne pz         
+    10     -0.480552  1 Ne pz                40      0.480552  2 Ne pz         
+     4      0.191007  1 Ne s                 34      0.191007  2 Ne s          
+     3     -0.176325  1 Ne s                 33     -0.176325  2 Ne s          
+     7     -0.173511  1 Ne pz                37      0.173511  2 Ne pz         
 
- Vector   12  Occ=0.000000D+00  E= 9.067318D-01  Symmetry=a2u
-              MO Center= -8.5D-22,  5.7D-22,  1.8D-15, r^2= 4.1D+00
+ Vector   12  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center= -8.7D-16,  1.9D-15, -5.2D-14, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    39     -1.893590  2 Ne s                  4      1.893590  1 Ne s          
-    60      0.571760  2 Ne dzz               25     -0.571760  1 Ne dzz        
-    58      0.568794  2 Ne dyy               55      0.568794  2 Ne dxx        
-    23     -0.568794  1 Ne dyy               20     -0.568794  1 Ne dxx        
-    38      0.500887  2 Ne s                  3     -0.500887  1 Ne s          
+    12      0.767686  1 Ne py                42      0.767686  2 Ne py         
+     9     -0.460287  1 Ne py                39     -0.460287  2 Ne py         
+    11     -0.313503  1 Ne px                41     -0.313503  2 Ne px         
+     8      0.187969  1 Ne px                38      0.187969  2 Ne px         
+     6     -0.165573  1 Ne py                36     -0.165573  2 Ne py         
 
- Vector   13  Occ=0.000000D+00  E= 9.624232D-01  Symmetry=a1g
-              MO Center=  9.0D-16, -1.7D-17, -7.4D-15, r^2= 4.4D+00
+ Vector   13  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center=  1.0D-15,  4.1D-16, -7.6D-15, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    39      1.134859  2 Ne s                  4      1.134859  1 Ne s          
-    10      0.748443  1 Ne pz                45     -0.748443  2 Ne pz         
-    13     -0.744005  1 Ne pz                48      0.744005  2 Ne pz         
-    60     -0.349211  2 Ne dzz               25     -0.349211  1 Ne dzz        
-    55     -0.336085  2 Ne dxx               58     -0.336085  2 Ne dyy        
+    11      0.767686  1 Ne px                41      0.767686  2 Ne px         
+     8     -0.460287  1 Ne px                38     -0.460287  2 Ne px         
+    12      0.313503  1 Ne py                42      0.313503  2 Ne py         
+     9     -0.187969  1 Ne py                39     -0.187969  2 Ne py         
+     5     -0.165573  1 Ne px                35     -0.165573  2 Ne px         
 
- Vector   14  Occ=0.000000D+00  E= 9.981131D-01  Symmetry=eu
-              MO Center= -8.8D-16, -9.9D-17,  4.2D-16, r^2= 3.0D+00
+ Vector   14  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center= -5.3D-18,  1.1D-18, -2.2D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    46      0.910626  2 Ne px                11      0.910626  1 Ne px         
-    43     -0.905096  2 Ne px                 8     -0.905096  1 Ne px         
-    66      0.205843  2 Ne fxzz              31      0.205843  1 Ne fxzz       
-    61      0.205415  2 Ne fxxx              26      0.205415  1 Ne fxxx       
-    29      0.205415  1 Ne fxyy              64      0.205415  2 Ne fxyy       
+    11      0.828711  1 Ne px                41     -0.828711  2 Ne px         
+     8     -0.487342  1 Ne px                38      0.487342  2 Ne px         
+     5     -0.178081  1 Ne px                35      0.178081  2 Ne px         
+    12     -0.168104  1 Ne py                42      0.168104  2 Ne py         
 
- Vector   15  Occ=0.000000D+00  E= 9.981131D-01  Symmetry=eu
-              MO Center= -5.7D-18,  5.0D-17, -3.5D-16, r^2= 3.0D+00
+ Vector   15  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center=  1.9D-16,  4.3D-16,  8.1D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.910626  1 Ne py                47      0.910626  2 Ne py         
-    44     -0.905096  2 Ne py                 9     -0.905096  1 Ne py         
-    69      0.205843  2 Ne fyzz              34      0.205843  1 Ne fyzz       
-    67      0.205415  2 Ne fyyy              32      0.205415  1 Ne fyyy       
-    27      0.205415  1 Ne fxxy              62      0.205415  2 Ne fxxy       
+    12      0.828711  1 Ne py                42     -0.828711  2 Ne py         
+     9     -0.487342  1 Ne py                39      0.487342  2 Ne py         
+     6     -0.178081  1 Ne py                36      0.178081  2 Ne py         
+    11      0.168104  1 Ne px                41     -0.168104  2 Ne px         
 
- Vector   16  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center= -2.4D-20, -3.5D-18,  2.6D-16, r^2= 3.1D+00
+ Vector   16  Occ=0.000000D+00  E= 1.225259D+00  Symmetry=a2u
+              MO Center= -9.8D-17, -4.9D-16,  3.5D-16, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    47      0.933685  2 Ne py                12     -0.933685  1 Ne py         
-     9      0.899983  1 Ne py                44     -0.899983  2 Ne py         
-    32     -0.200387  1 Ne fyyy              67      0.200387  2 Ne fyyy       
-    27     -0.200387  1 Ne fxxy              62      0.200387  2 Ne fxxy       
-    34     -0.199938  1 Ne fyzz              69      0.199938  2 Ne fyzz       
+    13      0.818767  1 Ne pz                43      0.818767  2 Ne pz         
+    10     -0.462332  1 Ne pz                40     -0.462332  2 Ne pz         
+     4     -0.440595  1 Ne s                 34      0.440595  2 Ne s          
+     3      0.386031  1 Ne s                 33     -0.386031  2 Ne s          
+     7     -0.169374  1 Ne pz                37     -0.169374  2 Ne pz         
 
- Vector   17  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center=  3.1D-16, -1.7D-16, -4.2D-16, r^2= 3.1D+00
+ Vector   17  Occ=0.000000D+00  E= 1.395199D+00  Symmetry=a1g
+              MO Center= -4.2D-16, -2.2D-15, -3.8D-16, r^2= 3.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      0.933685  1 Ne px                46     -0.933685  2 Ne px         
-     8     -0.899983  1 Ne px                43      0.899983  2 Ne px         
-    26      0.200387  1 Ne fxxx              61     -0.200387  2 Ne fxxx       
-    29      0.200387  1 Ne fxyy              64     -0.200387  2 Ne fxyy       
-    31      0.199938  1 Ne fxzz              66     -0.199938  2 Ne fxzz       
+     4      1.144855  1 Ne s                 34      1.144855  2 Ne s          
+     3     -0.970213  1 Ne s                 33     -0.970213  2 Ne s          
+     1     -0.355074  1 Ne s                 31     -0.355074  2 Ne s          
+    13     -0.169156  1 Ne pz                43      0.169156  2 Ne pz         
+     2     -0.167838  1 Ne s                 32     -0.167838  2 Ne s          
 
- Vector   18  Occ=0.000000D+00  E= 1.265582D+00  Symmetry=a2u
-              MO Center= -2.5D-16,  1.8D-18,  6.7D-15, r^2= 2.3D+00
+ Vector   18  Occ=0.000000D+00  E= 1.513979D+00  Symmetry=a2u
+              MO Center= -4.4D-17, -1.4D-16, -1.8D-16, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    48      0.940985  2 Ne pz                13      0.940985  1 Ne pz         
-     4      0.833304  1 Ne s                 39     -0.833304  2 Ne s          
-    45     -0.822675  2 Ne pz                10     -0.822675  1 Ne pz         
-    25     -0.253847  1 Ne dzz               60      0.253847  2 Ne dzz        
-     3     -0.212874  1 Ne s                 38      0.212874  2 Ne s          
+     4      1.094279  1 Ne s                 34     -1.094279  2 Ne s          
+     3     -0.910456  1 Ne s                 33      0.910456  2 Ne s          
+    13      0.384960  1 Ne pz                43      0.384960  2 Ne pz         
+     1     -0.330037  1 Ne s                 31      0.330037  2 Ne s          
+    10     -0.198848  1 Ne pz                40     -0.198848  2 Ne pz         
 
- Vector   19  Occ=0.000000D+00  E= 2.813215D+00  Symmetry=a1g
-              MO Center= -2.1D-18,  1.3D-17,  3.8D-17, r^2= 2.3D+00
+ Vector   19  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center=  7.4D-15,  5.4D-15,  8.3D-12, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    25      0.689565  1 Ne dzz               60      0.689565  2 Ne dzz        
-    58     -0.373867  2 Ne dyy               55     -0.373867  2 Ne dxx        
-    20     -0.373867  1 Ne dxx               23     -0.373867  1 Ne dyy        
+    22      0.644591  1 Ne d  1              52     -0.644591  2 Ne d  1       
+    20     -0.296737  1 Ne d -1              50      0.296737  2 Ne d -1       
 
- Vector   20  Occ=0.000000D+00  E= 2.813671D+00  Symmetry=eu
-              MO Center= -2.6D-14, -9.4D-15,  1.8D-12, r^2= 2.3D+00
+ Vector   20  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center= -6.9D-15,  2.2D-14,  2.9D-11, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    57      1.224329  2 Ne dxz               22     -1.224329  1 Ne dxz        
+    20      0.644591  1 Ne d -1              50     -0.644591  2 Ne d -1       
+    22      0.296737  1 Ne d  1              52     -0.296737  2 Ne d  1       
 
 
  center of mass
@@ -535,8 +537,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
     Atom       Charge   Shell Charges
  -----------   ------   -------------------------------------------------------
-    1 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
-    2 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
+    1 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
+    2 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
 
        Multipole analysis of the density wrt the origin
        ------------------------------------------------
@@ -545,31 +547,28 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         ----         -------
      0   0 0 0      0.000000      0.000000     20.000000
 
-     1   1 0 0      0.000000      0.000000      0.000000
+     1   1 0 0     -0.000000      0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000
      1   0 0 1      0.000000      0.000000      0.000000
 
-     2   2 0 0     -6.181820      0.000000      0.000000
+     2   2 0 0     -6.175778      0.000000      0.000000
      2   1 1 0      0.000000      0.000000      0.000000
      2   1 0 1      0.000000      0.000000      0.000000
-     2   0 2 0     -6.181820      0.000000      0.000000
+     2   0 2 0     -6.175778      0.000000      0.000000
      2   0 1 1      0.000000      0.000000      0.000000
-     2   0 0 2     -6.177903      0.000000    130.165294
+     2   0 0 2     -6.173421      0.000000    130.165294
 
 
- Parallel integral file used       8 records with       0 large values
+ Parallel integral file used       5 records with       0 large values
 
 
- Task  times  cpu:        0.3s     wall:        0.4s
+ Task  times  cpu:        0.1s     wall:        0.1s
 
 
                                 NWChem Input Module
                                 -------------------
 
 
-  library name resolved from: .nwchemrc
-  library file name is: </home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/../src/basis/libraries/>
-  
                                  NWChem SCF Module
                                  -----------------
 
@@ -579,41 +578,41 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
   ao basis        = "ao basis"
-  functions       =    70
+  functions       =    60
   atoms           =     2
   closed shells   =    10
   open shells     =     0
   charge          =   0.00
   wavefunction    = RHF 
-  input vectors   = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
-  output vectors  = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
+  input vectors   = ./ne2.movecs
+  output vectors  = ./ne2.movecs
   use symmetry    = T
   symmetry adapt  = T
 
 
- Summary of "ao basis" -> "ao basis" (cartesian)
+ Summary of "ao basis" -> "ao basis" (spherical)
  ------------------------------------------------------------------------------
        Tag                 Description            Shells   Functions and Types
  ---------------- ------------------------------  ------  ---------------------
- Ne                         cc-pVTZ                 10       35   4s3p2d1f
+ Ne                         cc-pVTZ                 10       30   4s3p2d1f
 
 
       Symmetry analysis of basis
       --------------------------
 
-        a1g        13
+        a1g        10
         a1u         0
         a2g         0
-        a2u        13
+        a2u        10
         b1g         3
         b1u         3
         b2g         3
         b2u         3
-        eg         16
-        eu         16
+        eg         14
+        eu         14
 
 
- Forming initial guess at       0.4s
+ Forming initial guess at       0.1s
 
 
  Loading old vectors from job with title :
@@ -633,11 +632,11 @@ ne dimer test for 3c integral bug
 
      1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
 
- Starting SCF solution at       0.4s
+ Starting SCF solution at       0.1s
 
 
 
@@ -649,14 +648,15 @@ ne dimer test for 3c integral bug
  Final Fock-matrix accuracy:          1.000E-08
  ----------------------------------------------
 
+ Local filesystem for scratch_dir
 
- Integral file          = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.aoints.0
+ Integral file          = ./ne2.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  20851
+ Max. records in memory =      4        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
- #quartets = 9.926D+03 #integrals = 2.444D+05 #direct =  0.0% #cached =100.0%
+ #quartets = 9.882D+03 #integrals = 1.084D+05 #direct =  0.0% #cached =100.0%
 
 
 File balance: exchanges=     0  moved=     0  time=   0.0
@@ -664,19 +664,19 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1     -257.0637786860  1.36D-05  4.40D-06      0.5
-                 2     -257.0637786860  9.22D-09  3.18D-09      0.5
+                 1     -257.0634555242  6.94D-06  3.95D-06      0.2
+                 2     -257.0634555242  3.11D-08  8.80D-09      0.2
 
 
        Final RHF  results 
        ------------------ 
 
-         Total SCF energy =   -257.063778685958
-      One-electron energy =   -404.389604978765
-      Two-electron energy =    127.726668922447
+         Total SCF energy =   -257.063455524216
+      One-electron energy =   -404.397426611882
+      Two-electron energy =    127.734813717306
  Nuclear repulsion energy =     19.599157370359
 
-        Time for solution =      0.2s
+        Time for solution =      0.0s
 
 
 
@@ -692,198 +692,192 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
              Final eigenvalues
              -----------------
 
               1      
-    1  -32.7697
-    2  -32.7697
-    3   -1.9285
-    4   -1.9263
-    5   -0.8549
-    6   -0.8470
-    7   -0.8470
-    8   -0.8443
-    9   -0.8443
-   10   -0.8364
-   11    0.7701
-   12    0.9067
-   13    0.9624
-   14    0.9981
-   15    0.9981
-   16    1.0595
-   17    1.0595
-   18    1.2656
-   19    2.8132
-   20    2.8137
+    1  -32.7690
+    2  -32.7689
+    3   -1.9281
+    4   -1.9259
+    5   -0.8545
+    6   -0.8466
+    7   -0.8466
+    8   -0.8440
+    9   -0.8440
+   10   -0.8361
+   11    0.9609
+   12    1.0715
+   13    1.0715
+   14    1.1273
+   15    1.1273
+   16    1.2253
+   17    1.3952
+   18    1.5140
+   19    2.8140
+   20    2.8140
 
                        ROHF Final Molecular Orbital Analysis
                        -------------------------------------
 
- Vector    2  Occ=2.000000D+00  E=-3.276971D+01  Symmetry=a1g
-              MO Center= -1.2D-21, -1.2D-19,  6.4D-16, r^2= 1.8D+00
+ Vector    2  Occ=2.000000D+00  E=-3.276895D+01  Symmetry=a1g
+              MO Center= -5.9D-41,  9.5D-41,  4.4D-16, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    36      0.686359  2 Ne s                  1      0.686359  1 Ne s          
+     1      0.689935  1 Ne s                 31      0.689935  2 Ne s          
 
- Vector    3  Occ=2.000000D+00  E=-1.928535D+00  Symmetry=a1g
-              MO Center= -4.3D-23,  2.5D-22, -2.1D-16, r^2= 2.1D+00
+ Vector    3  Occ=2.000000D+00  E=-1.928145D+00  Symmetry=a1g
+              MO Center= -3.0D-39,  4.0D-38, -1.1D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     2      0.413077  1 Ne s                 37      0.413077  2 Ne s          
-    39      0.258482  2 Ne s                  4      0.258482  1 Ne s          
+     3      0.414935  1 Ne s                 33      0.414935  2 Ne s          
+     4      0.258624  1 Ne s                 34      0.258624  2 Ne s          
 
- Vector    4  Occ=2.000000D+00  E=-1.926287D+00  Symmetry=a2u
-              MO Center=  6.3D-38, -3.3D-37,  2.2D-16, r^2= 2.1D+00
+ Vector    4  Occ=2.000000D+00  E=-1.925894D+00  Symmetry=a2u
+              MO Center= -9.8D-38,  3.0D-37,  2.7D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    37      0.413268  2 Ne s                  2     -0.413268  1 Ne s          
-     4     -0.255459  1 Ne s                 39      0.255459  2 Ne s          
+     3      0.416617  1 Ne s                 33     -0.416617  2 Ne s          
+     4      0.257674  1 Ne s                 34     -0.257674  2 Ne s          
 
- Vector    5  Occ=2.000000D+00  E=-8.548848D-01  Symmetry=a1g
-              MO Center= -5.1D-21, -7.2D-22,  3.1D-17, r^2= 2.1D+00
+ Vector    5  Occ=2.000000D+00  E=-8.545383D-01  Symmetry=a1g
+              MO Center=  1.9D-21, -2.9D-20, -1.1D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      0.334821  1 Ne pz                45     -0.334821  2 Ne pz         
-     7      0.284078  1 Ne pz                42     -0.284078  2 Ne pz         
-    48     -0.236686  2 Ne pz                13      0.236686  1 Ne pz         
+    10      0.339401  1 Ne pz                40     -0.339401  2 Ne pz         
+     7      0.283540  1 Ne pz                37     -0.283540  2 Ne pz         
+    13      0.235443  1 Ne pz                43     -0.235443  2 Ne pz         
 
- Vector    6  Occ=2.000000D+00  E=-8.469794D-01  Symmetry=eu
-              MO Center= -9.0D-17,  3.3D-16,  2.7D-12, r^2= 2.2D+00
+ Vector    6  Occ=2.000000D+00  E=-8.466421D-01  Symmetry=eu
+              MO Center=  2.1D-32, -1.0D-31,  1.8D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    44      0.332009  2 Ne py                 9      0.332009  1 Ne py         
-    41      0.282445  2 Ne py                 6      0.282445  1 Ne py         
-    47      0.234076  2 Ne py                12      0.234076  1 Ne py         
+     9      0.334521  1 Ne py                39      0.334521  2 Ne py         
+     6      0.279442  1 Ne py                36      0.279442  2 Ne py         
+    12      0.230611  1 Ne py                42      0.230611  2 Ne py         
 
- Vector    7  Occ=2.000000D+00  E=-8.469794D-01  Symmetry=eu
-              MO Center= -2.1D-19, -7.2D-20, -3.3D-19, r^2= 2.2D+00
+ Vector    7  Occ=2.000000D+00  E=-8.466421D-01  Symmetry=eu
+              MO Center= -1.8D-18, -1.3D-18,  3.7D-17, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      0.332009  1 Ne px                43      0.332009  2 Ne px         
-    40      0.282445  2 Ne px                 5      0.282445  1 Ne px         
-    11      0.234076  1 Ne px                46      0.234076  2 Ne px         
+     8      0.334521  1 Ne px                38      0.334521  2 Ne px         
+     5      0.279442  1 Ne px                35      0.279442  2 Ne px         
+    11      0.230611  1 Ne px                41      0.230611  2 Ne px         
 
- Vector    8  Occ=2.000000D+00  E=-8.443350D-01  Symmetry=eg
-              MO Center=  3.3D-22,  6.5D-23,  6.4D-14, r^2= 2.2D+00
+ Vector    8  Occ=2.000000D+00  E=-8.440102D-01  Symmetry=eg
+              MO Center= -1.9D-26, -6.2D-27,  1.4D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      0.333786  1 Ne px                43     -0.333786  2 Ne px         
-     5      0.281661  1 Ne px                40     -0.281661  2 Ne px         
-    11      0.231114  1 Ne px                46     -0.231114  2 Ne px         
+     8      0.327865  1 Ne px                38     -0.327865  2 Ne px         
+     5      0.273175  1 Ne px                35     -0.273175  2 Ne px         
+    11      0.223485  1 Ne px                41     -0.223485  2 Ne px         
 
- Vector    9  Occ=2.000000D+00  E=-8.443350D-01  Symmetry=eg
-              MO Center= -3.4D-22,  1.7D-21, -2.8D-12, r^2= 2.2D+00
+ Vector    9  Occ=2.000000D+00  E=-8.440102D-01  Symmetry=eg
+              MO Center= -3.7D-24, -2.6D-23,  1.9D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     9      0.333786  1 Ne py                44     -0.333786  2 Ne py         
-     6      0.281661  1 Ne py                41     -0.281661  2 Ne py         
-    12      0.231114  1 Ne py                47     -0.231114  2 Ne py         
+     9      0.327865  1 Ne py                39     -0.327865  2 Ne py         
+     6      0.273175  1 Ne py                36     -0.273175  2 Ne py         
+    12      0.223485  1 Ne py                42     -0.223485  2 Ne py         
 
- Vector   10  Occ=2.000000D+00  E=-8.363825D-01  Symmetry=a2u
-              MO Center= -2.7D-27, -4.0D-27,  1.4D-16, r^2= 2.2D+00
+ Vector   10  Occ=2.000000D+00  E=-8.361182D-01  Symmetry=a2u
+              MO Center=  1.4D-23, -5.2D-23, -6.7D-17, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      0.343183  1 Ne pz                45      0.343183  2 Ne pz         
-    42      0.289451  2 Ne pz                 7      0.289451  1 Ne pz         
-    48      0.235513  2 Ne pz                13      0.235513  1 Ne pz         
+    10      0.347087  1 Ne pz                40      0.347087  2 Ne pz         
+     7      0.288966  1 Ne pz                37      0.288966  2 Ne pz         
+    13      0.234390  1 Ne pz                43      0.234390  2 Ne pz         
 
- Vector   11  Occ=0.000000D+00  E= 7.700786D-01  Symmetry=a1g
-              MO Center=  4.9D-17, -2.8D-16, -3.3D-16, r^2= 1.5D+00
+ Vector   11  Occ=0.000000D+00  E= 9.609463D-01  Symmetry=a1g
+              MO Center=  6.9D-25,  1.5D-25,  1.2D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      1.673917  1 Ne s                 39      1.673917  2 Ne s          
-    23     -0.527168  1 Ne dyy               20     -0.527168  1 Ne dxx        
-    55     -0.527168  2 Ne dxx               58     -0.527168  2 Ne dyy        
-    25     -0.507836  1 Ne dzz               60     -0.507836  2 Ne dzz        
-    45      0.470750  2 Ne pz                10     -0.470750  1 Ne pz         
+    13      0.762930  1 Ne pz                43     -0.762930  2 Ne pz         
+    10     -0.480552  1 Ne pz                40      0.480552  2 Ne pz         
+     4      0.191007  1 Ne s                 34      0.191007  2 Ne s          
+     3     -0.176325  1 Ne s                 33     -0.176325  2 Ne s          
+     7     -0.173510  1 Ne pz                37      0.173510  2 Ne pz         
 
- Vector   12  Occ=0.000000D+00  E= 9.067313D-01  Symmetry=a2u
-              MO Center= -1.2D-30,  4.3D-29, -1.2D-16, r^2= 4.1D+00
+ Vector   12  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center= -6.6D-25,  2.5D-24, -7.2D-17, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      1.893591  1 Ne s                 39     -1.893591  2 Ne s          
-    25     -0.571761  1 Ne dzz               60      0.571761  2 Ne dzz        
-    23     -0.568795  1 Ne dyy               20     -0.568795  1 Ne dxx        
-    58      0.568795  2 Ne dyy               55      0.568795  2 Ne dxx        
-     3     -0.500887  1 Ne s                 38      0.500887  2 Ne s          
+    12      0.800658  1 Ne py                42      0.800658  2 Ne py         
+     9     -0.480056  1 Ne py                39     -0.480056  2 Ne py         
+    11     -0.215808  1 Ne px                41     -0.215808  2 Ne px         
+     6     -0.172685  1 Ne py                36     -0.172685  2 Ne py         
 
- Vector   13  Occ=0.000000D+00  E= 9.624233D-01  Symmetry=a1g
-              MO Center=  1.1D-17, -6.6D-17, -1.7D-15, r^2= 4.4D+00
+ Vector   13  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center=  8.6D-16,  2.3D-16,  3.3D-15, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      1.134860  1 Ne s                 39      1.134860  2 Ne s          
-    10      0.748443  1 Ne pz                45     -0.748443  2 Ne pz         
-    13     -0.744005  1 Ne pz                48      0.744005  2 Ne pz         
-    25     -0.349211  1 Ne dzz               60     -0.349211  2 Ne dzz        
-    23     -0.336085  1 Ne dyy               20     -0.336085  1 Ne dxx        
+    11      0.800658  1 Ne px                41      0.800658  2 Ne px         
+     8     -0.480056  1 Ne px                38     -0.480056  2 Ne px         
+    12      0.215808  1 Ne py                42      0.215808  2 Ne py         
+     5     -0.172685  1 Ne px                35     -0.172685  2 Ne px         
 
- Vector   14  Occ=0.000000D+00  E= 9.981132D-01  Symmetry=eu
-              MO Center= -3.9D-21,  1.1D-20,  1.2D-16, r^2= 3.0D+00
+ Vector   14  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center=  4.3D-17, -4.5D-19, -3.1D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.916359  1 Ne py                47      0.916359  2 Ne py         
-    44     -0.910794  2 Ne py                 9     -0.910794  1 Ne py         
-    69      0.207139  2 Ne fyzz              34      0.207139  1 Ne fyzz       
-    62      0.206709  2 Ne fxxy              27      0.206709  1 Ne fxxy       
-    67      0.206709  2 Ne fyyy              32      0.206709  1 Ne fyyy       
+    11      0.837695  1 Ne px                41     -0.837695  2 Ne px         
+     8     -0.492625  1 Ne px                38      0.492625  2 Ne px         
+     5     -0.180012  1 Ne px                35      0.180012  2 Ne px         
 
- Vector   15  Occ=0.000000D+00  E= 9.981132D-01  Symmetry=eu
-              MO Center=  5.3D-21, -6.4D-23,  7.1D-17, r^2= 3.0D+00
+ Vector   15  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center=  1.5D-16,  4.6D-16,  2.7D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      0.916359  1 Ne px                46      0.916359  2 Ne px         
-    43     -0.910794  2 Ne px                 8     -0.910794  1 Ne px         
-    66      0.207139  2 Ne fxzz              31      0.207139  1 Ne fxzz       
-    64      0.206709  2 Ne fxyy              29      0.206709  1 Ne fxyy       
-    26      0.206709  1 Ne fxxx              61      0.206709  2 Ne fxxx       
+    12      0.837695  1 Ne py                42     -0.837695  2 Ne py         
+     9     -0.492625  1 Ne py                39      0.492625  2 Ne py         
+     6     -0.180012  1 Ne py                36      0.180012  2 Ne py         
 
- Vector   16  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center=  1.0D-28, -8.3D-31, -3.8D-16, r^2= 3.1D+00
+ Vector   16  Occ=0.000000D+00  E= 1.225259D+00  Symmetry=a2u
+              MO Center= -9.9D-17, -4.9D-16,  2.6D-16, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    46     -0.933677  2 Ne px                11      0.933677  1 Ne px         
-    43      0.899975  2 Ne px                 8     -0.899975  1 Ne px         
-    26      0.200385  1 Ne fxxx              61     -0.200385  2 Ne fxxx       
-    29      0.200385  1 Ne fxyy              64     -0.200385  2 Ne fxyy       
-    31      0.199936  1 Ne fxzz              66     -0.199936  2 Ne fxzz       
+    13      0.818767  1 Ne pz                43      0.818767  2 Ne pz         
+    10     -0.462332  1 Ne pz                40     -0.462332  2 Ne pz         
+     4     -0.440596  1 Ne s                 34      0.440596  2 Ne s          
+     3      0.386031  1 Ne s                 33     -0.386031  2 Ne s          
+     7     -0.169374  1 Ne pz                37     -0.169374  2 Ne pz         
 
- Vector   17  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center=  8.9D-31,  1.1D-28,  2.0D-16, r^2= 3.1D+00
+ Vector   17  Occ=0.000000D+00  E= 1.395199D+00  Symmetry=a1g
+              MO Center= -9.4D-16, -2.5D-16, -2.2D-16, r^2= 3.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    47      0.933677  2 Ne py                12     -0.933677  1 Ne py         
-     9      0.899975  1 Ne py                44     -0.899975  2 Ne py         
-    32     -0.200385  1 Ne fyyy              67      0.200385  2 Ne fyyy       
-    62      0.200385  2 Ne fxxy              27     -0.200385  1 Ne fxxy       
-    34     -0.199936  1 Ne fyzz              69      0.199936  2 Ne fyzz       
+     4      1.144855  1 Ne s                 34      1.144855  2 Ne s          
+     3     -0.970213  1 Ne s                 33     -0.970213  2 Ne s          
+     1     -0.355074  1 Ne s                 31     -0.355074  2 Ne s          
+    13     -0.169156  1 Ne pz                43      0.169156  2 Ne pz         
+     2     -0.167838  1 Ne s                 32     -0.167838  2 Ne s          
 
- Vector   18  Occ=0.000000D+00  E= 1.265582D+00  Symmetry=a2u
-              MO Center=  5.5D-32, -1.1D-28, -3.4D-16, r^2= 2.3D+00
+ Vector   18  Occ=0.000000D+00  E= 1.513979D+00  Symmetry=a2u
+              MO Center= -2.7D-17, -1.3D-16, -3.4D-17, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    13      0.940985  1 Ne pz                48      0.940985  2 Ne pz         
-    39     -0.833303  2 Ne s                  4      0.833303  1 Ne s          
-    45     -0.822675  2 Ne pz                10     -0.822675  1 Ne pz         
-    60      0.253847  2 Ne dzz               25     -0.253847  1 Ne dzz        
-    38      0.212874  2 Ne s                  3     -0.212874  1 Ne s          
+     4      1.094279  1 Ne s                 34     -1.094279  2 Ne s          
+     3     -0.910456  1 Ne s                 33      0.910456  2 Ne s          
+    13      0.384960  1 Ne pz                43      0.384960  2 Ne pz         
+     1     -0.330037  1 Ne s                 31      0.330037  2 Ne s          
+    10     -0.198848  1 Ne pz                40     -0.198848  2 Ne pz         
 
- Vector   19  Occ=0.000000D+00  E= 2.813215D+00  Symmetry=a1g
-              MO Center= -2.1D-18,  1.3D-17, -5.0D-17, r^2= 2.3D+00
+ Vector   19  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center= -5.7D-15,  2.0D-14,  1.8D-11, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    25      0.689565  1 Ne dzz               60      0.689565  2 Ne dzz        
-    20     -0.373868  1 Ne dxx               55     -0.373868  2 Ne dxx        
-    58     -0.373868  2 Ne dyy               23     -0.373868  1 Ne dyy        
+    20      0.523526  1 Ne d -1              50     -0.523526  2 Ne d -1       
+    22      0.479031  1 Ne d  1              52     -0.479031  2 Ne d  1       
 
- Vector   20  Occ=0.000000D+00  E= 2.813671D+00  Symmetry=eu
-              MO Center= -8.9D-16,  1.8D-15,  7.5D-14, r^2= 2.3D+00
+ Vector   20  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center=  6.2D-15,  7.5D-15,  1.9D-11, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    59      1.228749  2 Ne dyz               24     -1.228749  1 Ne dyz        
+    22     -0.523526  1 Ne d  1              52      0.523526  2 Ne d  1       
+    20      0.479031  1 Ne d -1              50     -0.479031  2 Ne d -1       
 
 
  center of mass
@@ -901,29 +895,29 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
     Atom       Charge   Shell Charges
  -----------   ------   -------------------------------------------------------
-    1 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
-    2 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
+    1 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
+    2 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
 
        Multipole analysis of the density wrt the origin
        ------------------------------------------------
 
      L   x y z        total         open         nuclear
      -   - - -        -----         ----         -------
-     0   0 0 0      0.000000      0.000000     20.000000
+     0   0 0 0     -0.000000      0.000000     20.000000
 
      1   1 0 0      0.000000      0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000
      1   0 0 1      0.000000      0.000000      0.000000
 
-     2   2 0 0     -6.181818      0.000000      0.000000
+     2   2 0 0     -6.175779      0.000000      0.000000
      2   1 1 0      0.000000      0.000000      0.000000
      2   1 0 1      0.000000      0.000000      0.000000
-     2   0 2 0     -6.181818      0.000000      0.000000
-     2   0 1 1      0.000000      0.000000      0.000000
-     2   0 0 2     -6.177896      0.000000    130.165294
+     2   0 2 0     -6.175779      0.000000      0.000000
+     2   0 1 1     -0.000000      0.000000      0.000000
+     2   0 0 2     -6.173417      0.000000    130.165294
 
 
- Parallel integral file used       8 records with       0 large values
+ Parallel integral file used       5 records with       0 large values
 
                                NWChem RI-MP2 Module
                                --------------------
@@ -932,17 +926,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
  SCF Reference Information:
-            File: '/home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs'
+            File: './ne2.movecs'
            Title: 'ne dimer test for 3c integral bug'
-    Size (AOxMO):     70 x     70
+    Size (AOxMO):     60 x     60
        Total Occ:              20.00
  RI-MP2 Calculation Information:
-          Nr. of AO basis functions:         70
-     Nr. of fitting basis functions:         30
+          Nr. of AO basis functions:         60
+     Nr. of fitting basis functions:         28
                Nr. of MO spin cases:          1
-        Nr. of MOs to be correlated:         70
+        Nr. of MOs to be correlated:         60
      Nr. of occupied MOs correlated:         10
-      Nr. of virtual MOs correlated:         60
+      Nr. of virtual MOs correlated:         50
 
           RI integral approximation: 'V'
     Threshold for Schwarz screening:  1.000E-09
@@ -951,49 +945,49 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     Type of storage for MO integrals 'EAF library'
 
  Transformation block size   10, requiring     1 integral passes.
- XForm_3cInts: Completed     1:   10 pass.             @Mon Oct 25 15:21:24 2010
+ XForm_3cInts: Completed     1:   10 pass.             @Thu Dec 31 16:05:49 2026
  Energy evaluation using block sizes    10   10
- RIMP2_V_E2: Approx. ints. done (    1:   10,    1:   10) @Mon Oct 25 15:21:24 2010
- RIMP2_V_E2: Copy to B done (    1:   10,    1:   10)  @Mon Oct 25 15:21:24 2010
- RIMP2_V_E2: Denominators done (    1:   10,    1:   10) @Mon Oct 25 15:21:24 2010
- RIMP2_V_E2: Completed block (    1:   10,    1:   10) @Mon Oct 25 15:21:24 2010
+ RIMP2_V_E2: Approx. ints. done (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Copy to B done (    1:   10,    1:   10)  @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Denominators done (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Completed block (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
 
 
           -------------------------------------------
-          SCF energy                -257.063778685958
-          Correlation energy          -0.597783723514
-          Total MP2 energy          -257.661562409473
+          SCF energy                -257.063455524216
+          Correlation energy          -0.554614115651
+          Total MP2 energy          -257.618069639867
           -------------------------------------------
 
  -----------------------
  Performance information
  -----------------------
 
- Timer overhead =  3.00D-07 seconds/call
+ Timer overhead =  1.56D-07 seconds/call
 
                Nr. of calls         CPU time (s)                 Wall time (s)                GFlops
              ---------------    -------------------     ------------------------------   -------------------
 Name         Min   Avg   Max    Min     Avg     Max     Min     Avg     Max   Mx/calls   Min     Max     Sum
-Overall       1     1     1   0.26    0.28    0.29     0.35    0.35    0.35    0.35      0.0     0.0     0.0   
-3c integr     1     1     1   7.00E-3 1.95E-2 2.70E-2  2.64E-2 2.64E-2 2.64E-2 2.64E-2   0.0     0.0     0.0   
-Energy        1     1     1   6.00E-3 6.25E-3 7.00E-3  8.00E-3 8.00E-3 8.00E-3 8.00E-3   0.0     0.0     0.0   
-3c integr     0     0     1    0.0    1.20E-2 2.40E-2   0.0    1.18E-2 2.39E-2 2.39E-2   0.0     0.0     0.0   
-First 2/3     0     1     3    0.0    7.50E-4 2.00E-3   0.0    5.97E-4 1.20E-3 3.99E-4   0.0     0.0     0.0   
-Final 1/3     1     1     1    0.0     0.0     0.0     6.59E-4 6.59E-4 6.60E-4 6.60E-4   0.0     0.0     0.0   
-Write 3c      1     1     1    0.0     0.0     0.0     9.53E-7 1.08E-4 2.20E-4 2.20E-4   0.0     0.0     0.0   
-Read 3c i     1     1     1    0.0     0.0     0.0     9.54E-7 5.20E-5 1.07E-4 1.07E-4   0.0     0.0     0.0   
-Fitting b     1     1     1   1.00E-3 1.50E-3 2.00E-3  1.81E-3 1.81E-3 1.81E-3 1.81E-3   0.0     0.0     0.0   
-Schwarz i     1     1     1   5.00E-3 7.25E-3 8.00E-3  8.00E-3 8.02E-3 8.04E-3 8.04E-3   0.0     0.0     0.0   
-Form 4ci      1     1     1   3.00E-3 3.75E-3 4.00E-3  3.61E-3 3.61E-3 3.61E-3 3.61E-3   0.0     0.0     0.0   
-Form A &      1     1     1   1.00E-3 1.75E-3 2.00E-3  1.72E-3 1.72E-3 1.72E-3 1.72E-3   0.0     0.0     0.0   
-Denominat     1     1     1    0.0     0.0     0.0     8.28E-4 8.28E-4 8.28E-4 8.28E-4   0.0     0.0     0.0   
-Pair Ener     1     1     1    0.0     0.0     0.0     9.06E-6 4.89E-4 8.73E-4 8.73E-4   0.0     0.0     0.0   
+Overall       1     1     1   0.12    0.12    0.12     0.12    0.12    0.12    0.12      0.0     0.0     0.0   
+3c integr     1     1     1   3.96E-3 3.96E-3 3.96E-3  3.96E-3 3.96E-3 3.96E-3 3.96E-3   0.0     0.0     0.0   
+Energy        1     1     1   1.99E-2 1.99E-2 1.99E-2  1.99E-2 1.99E-2 1.99E-2 1.99E-2   0.0     0.0     0.0   
+3c integr     0     0     1    0.0    1.70E-3 3.40E-3   0.0    1.70E-3 3.40E-3 3.40E-3   0.0     0.0     0.0   
+First 2/3     0     1     3    0.0    3.42E-5 7.10E-5   0.0    3.43E-5 7.10E-5 2.37E-5   0.0     0.0     0.0   
+Final 1/3     1     1     1   1.61E-4 1.62E-4 1.62E-4  1.61E-4 1.61E-4 1.62E-4 1.62E-4   0.0     0.0     0.0   
+Write 3c      1     1     1    0.0    8.82E-5 1.78E-4   0.0    8.82E-5 1.78E-4 1.78E-4   0.0     0.0     0.0   
+Read 3c i     1     1     1    0.0    1.07E-5 2.20E-5   0.0    1.05E-5 2.20E-5 2.20E-5   0.0     0.0     0.0   
+Fitting b     1     1     1   7.57E-4 7.57E-4 7.57E-4  7.56E-4 7.57E-4 7.57E-4 7.57E-4   0.0     0.0     0.0   
+Schwarz i     1     1     1   2.09E-3 2.09E-3 2.09E-3  2.09E-3 2.09E-3 2.09E-3 2.09E-3   0.0     0.0     0.0   
+Form 4ci      1     1     1   7.10E-4 7.11E-4 7.12E-4  7.10E-4 7.11E-4 7.11E-4 7.11E-4   0.0     0.0     0.0   
+Form A &      1     1     1   1.71E-2 1.71E-2 1.71E-2  1.71E-2 1.71E-2 1.71E-2 1.71E-2   0.0     0.0     0.0   
+Denominat     1     1     1   2.00E-5 2.72E-5 4.90E-5  2.00E-5 2.75E-5 4.90E-5 4.90E-5   0.0     0.0     0.0   
+Pair Ener     1     1     1   1.02E-3 1.03E-3 1.03E-3  1.02E-3 1.02E-3 1.03E-3 1.03E-3   0.0     0.0     0.0   
 
  The average no. of pstat calls per process was 1.30D+01
- with a timing overhead of 3.90D-06s
+ with a timing overhead of 2.03D-06s
 
 
- Task  times  cpu:        0.3s     wall:        0.4s
+ Task  times  cpu:        0.1s     wall:        0.1s
 
 
                                 NWChem Input Module
@@ -1009,61 +1003,68 @@ Pair Ener     1     1     1    0.0     0.0     0.0     9.06E-6 4.89E-4 8.73E-4 8
 
 
   ao basis        = "ao basis"
-  functions       =    70
+  functions       =    60
   atoms           =     2
   closed shells   =    10
   open shells     =     0
   charge          =   0.00
   wavefunction    = RHF 
   input vectors   = atomic
-  output vectors  = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
+  output vectors  = ./ne2.movecs
   use symmetry    = T
   symmetry adapt  = T
 
 
- Summary of "ao basis" -> "ao basis" (cartesian)
+ Summary of "ao basis" -> "ao basis" (spherical)
  ------------------------------------------------------------------------------
        Tag                 Description            Shells   Functions and Types
  ---------------- ------------------------------  ------  ---------------------
- Ne                         cc-pVTZ                 10       35   4s3p2d1f
+ Ne                         cc-pVTZ                 10       30   4s3p2d1f
 
 
       Symmetry analysis of basis
       --------------------------
 
-        a1g        13
+        a1g        10
         a1u         0
         a2g         0
-        a2u        13
+        a2u        10
         b1g         3
         b1u         3
         b2g         3
         b2u         3
-        eg         16
-        eu         16
+        eg         14
+        eu         14
 
   int_init: cando_txs set to always be  F
 
- Forming initial guess at       0.8s
+ Forming initial guess at       0.2s
 
 
       Superposition of Atomic Density Guess
       -------------------------------------
 
- Sum of atomic energies:        -257.06371022
+ Sum of atomic energies:        -257.06372248
 
       Non-variational initial energy
       ------------------------------
 
  Total energy =    -257.064183
  1-e energy   =    -404.395999
- 2-e energy   =     127.732658
- HOMO         =      -0.833073
- LUMO         =       0.770571
+ 2-e energy   =     127.732659
+ HOMO         =      -0.833060
+ LUMO         =       0.961071
 
 
       Symmetry analysis of molecular orbitals - initial
       -------------------------------------------------
+
+
+ !! scf_movecs_sym_adapt:   16 vectors were symmetry contaminated
+
+  Symmetry fudging
+
+ !! scf_movecs_sym_adapt:   10 vectors were symmetry contaminated
 
   Numbering of irreducible representations: 
 
@@ -1072,13 +1073,13 @@ Pair Ener     1     1     1    0.0     0.0     0.0     9.06E-6 4.89E-4 8.73E-4 8
 
   Orbital symmetries:
 
-     1 a1g         2 a2u         3 a1g         4 a2u         5 a1g     
+     1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
 
- Starting SCF solution at       0.9s
+ Starting SCF solution at       0.3s
 
 
 
@@ -1090,14 +1091,15 @@ Pair Ener     1     1     1    0.0     0.0     0.0     9.06E-6 4.89E-4 8.73E-4 8
  Final Fock-matrix accuracy:          1.000E-08
  ----------------------------------------------
 
+ Local filesystem for scratch_dir
 
- Integral file          = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.aoints.0
+ Integral file          = ./ne2.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  20851
+ Max. records in memory =      4        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
- #quartets = 9.926D+03 #integrals = 2.417D+05 #direct =  0.0% #cached =100.0%
+ #quartets = 9.882D+03 #integrals = 1.071D+05 #direct =  0.0% #cached =100.0%
 
 
 File balance: exchanges=     0  moved=     0  time=   0.0
@@ -1105,20 +1107,20 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1     -257.0637757466  8.71D-03  3.24D-03      0.8
-                 2     -257.0637786856  1.36D-05  4.40D-06      0.9
-                 3     -257.0637786856  9.22D-09  2.56D-09      0.9
+                 1     -257.0634543289  4.34D-03  2.40D-03      0.3
+                 2     -257.0634555241  6.94D-06  3.95D-06      0.3
+                 3     -257.0634555241  3.11D-08  8.80D-09      0.3
 
 
        Final RHF  results 
        ------------------ 
 
-         Total SCF energy =   -257.063778685635
-      One-electron energy =   -404.389604979435
-      Two-electron energy =    127.726668923441
+         Total SCF energy =   -257.063455524119
+      One-electron energy =   -404.397426611884
+      Two-electron energy =    127.734813717406
  Nuclear repulsion energy =     19.599157370359
 
-        Time for solution =      0.2s
+        Time for solution =      0.1s
 
 
 
@@ -1134,202 +1136,194 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      1 a2u         2 a1g         3 a1g         4 a2u         5 a1g     
      6 eu          7 eu          8 eg          9 eg         10 a2u     
-    11 a1g        12 a2u        13 a1g        14 eu         15 eu      
-    16 eg         17 eg         18 a2u        19 a1g        20 eu      
+    11 a1g        12 eu         13 eu         14 eg         15 eg      
+    16 a2u        17 a1g        18 a2u        19 eu         20 eu      
 
              Final eigenvalues
              -----------------
 
               1      
-    1  -32.7697
-    2  -32.7697
-    3   -1.9285
-    4   -1.9263
-    5   -0.8549
-    6   -0.8470
-    7   -0.8470
-    8   -0.8443
-    9   -0.8443
-   10   -0.8364
-   11    0.7701
-   12    0.9067
-   13    0.9624
-   14    0.9981
-   15    0.9981
-   16    1.0595
-   17    1.0595
-   18    1.2656
-   19    2.8132
-   20    2.8137
+    1  -32.7690
+    2  -32.7689
+    3   -1.9281
+    4   -1.9259
+    5   -0.8545
+    6   -0.8466
+    7   -0.8466
+    8   -0.8440
+    9   -0.8440
+   10   -0.8361
+   11    0.9609
+   12    1.0715
+   13    1.0715
+   14    1.1273
+   15    1.1273
+   16    1.2253
+   17    1.3952
+   18    1.5140
+   19    2.8140
+   20    2.8140
 
                        ROHF Final Molecular Orbital Analysis
                        -------------------------------------
 
- Vector    2  Occ=2.000000D+00  E=-3.276971D+01  Symmetry=a1g
-              MO Center= -2.6D-21, -4.4D-21, -5.3D-16, r^2= 1.8D+00
+ Vector    2  Occ=2.000000D+00  E=-3.276895D+01  Symmetry=a1g
+              MO Center= -1.8D-22, -6.1D-23, -4.4D-17, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     1      0.686359  1 Ne s                 36      0.686359  2 Ne s          
+     1      0.689935  1 Ne s                 31      0.689935  2 Ne s          
 
- Vector    3  Occ=2.000000D+00  E=-1.928535D+00  Symmetry=a1g
-              MO Center=  5.2D-36,  7.7D-36,  2.5D-16, r^2= 2.1D+00
+ Vector    3  Occ=2.000000D+00  E=-1.928145D+00  Symmetry=a1g
+              MO Center=  6.0D-20, -4.5D-20,  1.3D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    37      0.413077  2 Ne s                  2      0.413077  1 Ne s          
-     4      0.258482  1 Ne s                 39      0.258482  2 Ne s          
+     3      0.414935  1 Ne s                 33      0.414935  2 Ne s          
+     4      0.258624  1 Ne s                 34      0.258624  2 Ne s          
 
- Vector    4  Occ=2.000000D+00  E=-1.926287D+00  Symmetry=a2u
-              MO Center= -5.5D-16,  1.5D-15, -9.5D-16, r^2= 2.1D+00
+ Vector    4  Occ=2.000000D+00  E=-1.925894D+00  Symmetry=a2u
+              MO Center= -2.3D-18,  6.4D-18,  1.2D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    37      0.413268  2 Ne s                  2     -0.413268  1 Ne s          
-     4     -0.255459  1 Ne s                 39      0.255459  2 Ne s          
+     3      0.416617  1 Ne s                 33     -0.416617  2 Ne s          
+     4      0.257674  1 Ne s                 34     -0.257674  2 Ne s          
 
- Vector    5  Occ=2.000000D+00  E=-8.548848D-01  Symmetry=a1g
-              MO Center=  5.2D-17,  8.9D-17, -1.4D-14, r^2= 2.1D+00
+ Vector    5  Occ=2.000000D+00  E=-8.545383D-01  Symmetry=a1g
+              MO Center=  5.4D-33, -3.9D-33, -2.0D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      0.334821  1 Ne pz                45     -0.334821  2 Ne pz         
-     7      0.284078  1 Ne pz                42     -0.284078  2 Ne pz         
-    13      0.236686  1 Ne pz                48     -0.236686  2 Ne pz         
+    10      0.339401  1 Ne pz                40     -0.339401  2 Ne pz         
+     7      0.283540  1 Ne pz                37     -0.283540  2 Ne pz         
+    13      0.235443  1 Ne pz                43     -0.235443  2 Ne pz         
 
- Vector    6  Occ=2.000000D+00  E=-8.469794D-01  Symmetry=eu
-              MO Center= -3.9D-17, -8.8D-17, -1.3D-16, r^2= 2.2D+00
+ Vector    6  Occ=2.000000D+00  E=-8.466421D-01  Symmetry=eu
+              MO Center=  1.6D-18, -7.3D-19,  7.7D-17, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     9      0.308127  1 Ne py                44      0.308127  2 Ne py         
-     6      0.262128  1 Ne py                41      0.262128  2 Ne py         
-    47      0.217238  2 Ne py                12      0.217238  1 Ne py         
+     9      0.332826  1 Ne py                39      0.332826  2 Ne py         
+     6      0.278026  1 Ne py                36      0.278026  2 Ne py         
+    12      0.229443  1 Ne py                42      0.229443  2 Ne py         
 
- Vector    7  Occ=2.000000D+00  E=-8.469794D-01  Symmetry=eu
-              MO Center= -1.1D-17,  4.7D-18, -6.9D-17, r^2= 2.2D+00
+ Vector    7  Occ=2.000000D+00  E=-8.466421D-01  Symmetry=eu
+              MO Center=  2.5D-18, -4.0D-18, -2.0D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      0.308127  1 Ne px                43      0.308127  2 Ne px         
-    40      0.262128  2 Ne px                 5      0.262128  1 Ne px         
-    11      0.217238  1 Ne px                46      0.217238  2 Ne px         
+     8      0.332826  1 Ne px                38      0.332826  2 Ne px         
+     5      0.278026  1 Ne px                35      0.278026  2 Ne px         
+    11      0.229443  1 Ne px                41      0.229443  2 Ne px         
 
- Vector    8  Occ=2.000000D+00  E=-8.443350D-01  Symmetry=eg
-              MO Center=  5.7D-16, -1.1D-15, -2.4D-16, r^2= 2.2D+00
+ Vector    8  Occ=2.000000D+00  E=-8.440102D-01  Symmetry=eg
+              MO Center=  8.2D-18,  2.2D-18, -1.1D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     9      0.284065  1 Ne py                44     -0.284065  2 Ne py         
-    41     -0.239706  2 Ne py                 6      0.239706  1 Ne py         
-    47     -0.196688  2 Ne py                12      0.196688  1 Ne py         
-    43      0.187248  2 Ne px                 8     -0.187248  1 Ne px         
-     5     -0.158007  1 Ne px                40      0.158007  2 Ne px         
+     8      0.332322  1 Ne px                38     -0.332322  2 Ne px         
+     5      0.276889  1 Ne px                35     -0.276889  2 Ne px         
+    11      0.226523  1 Ne px                41     -0.226523  2 Ne px         
 
- Vector    9  Occ=2.000000D+00  E=-8.443350D-01  Symmetry=eg
-              MO Center= -3.3D-16, -2.2D-16, -2.3D-16, r^2= 2.2D+00
+ Vector    9  Occ=2.000000D+00  E=-8.440102D-01  Symmetry=eg
+              MO Center=  3.0D-17, -1.3D-17,  1.8D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8     -0.284065  1 Ne px                43      0.284065  2 Ne px         
-     5     -0.239706  1 Ne px                40      0.239706  2 Ne px         
-    11     -0.196688  1 Ne px                46      0.196688  2 Ne px         
-     9     -0.187248  1 Ne py                44      0.187248  2 Ne py         
-    41      0.158007  2 Ne py                 6     -0.158007  1 Ne py         
+     9      0.332322  1 Ne py                39     -0.332322  2 Ne py         
+     6      0.276889  1 Ne py                36     -0.276889  2 Ne py         
+    12      0.226523  1 Ne py                42     -0.226523  2 Ne py         
 
- Vector   10  Occ=2.000000D+00  E=-8.363825D-01  Symmetry=a2u
-              MO Center= -1.8D-16,  2.7D-16,  1.4D-14, r^2= 2.2D+00
+ Vector   10  Occ=2.000000D+00  E=-8.361182D-01  Symmetry=a2u
+              MO Center= -1.4D-19,  5.2D-19,  2.3D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    45      0.343183  2 Ne pz                10      0.343183  1 Ne pz         
-    42      0.289451  2 Ne pz                 7      0.289451  1 Ne pz         
-    48      0.235513  2 Ne pz                13      0.235513  1 Ne pz         
+    10      0.347087  1 Ne pz                40      0.347087  2 Ne pz         
+     7      0.288966  1 Ne pz                37      0.288966  2 Ne pz         
+    13      0.234390  1 Ne pz                43      0.234390  2 Ne pz         
 
- Vector   11  Occ=0.000000D+00  E= 7.700786D-01  Symmetry=a1g
-              MO Center= -3.1D-18, -7.4D-18, -2.6D-16, r^2= 1.5D+00
+ Vector   11  Occ=0.000000D+00  E= 9.609463D-01  Symmetry=a1g
+              MO Center=  2.9D-23, -1.9D-23, -1.6D-17, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    39      1.673917  2 Ne s                  4      1.673917  1 Ne s          
-    23     -0.527168  1 Ne dyy               20     -0.527168  1 Ne dxx        
-    55     -0.527168  2 Ne dxx               58     -0.527168  2 Ne dyy        
-    25     -0.507836  1 Ne dzz               60     -0.507836  2 Ne dzz        
-    10     -0.470750  1 Ne pz                45      0.470750  2 Ne pz         
+    13      0.762930  1 Ne pz                43     -0.762930  2 Ne pz         
+    10     -0.480552  1 Ne pz                40      0.480552  2 Ne pz         
+     4      0.191007  1 Ne s                 34      0.191007  2 Ne s          
+     3     -0.176325  1 Ne s                 33     -0.176325  2 Ne s          
+     7     -0.173510  1 Ne pz                37      0.173510  2 Ne pz         
 
- Vector   12  Occ=0.000000D+00  E= 9.067313D-01  Symmetry=a2u
-              MO Center=  1.1D-16, -1.7D-16, -8.4D-16, r^2= 4.1D+00
+ Vector   12  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center= -5.7D-20, -9.1D-19,  5.7D-17, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4     -1.893591  1 Ne s                 39      1.893591  2 Ne s          
-    25      0.571761  1 Ne dzz               60     -0.571761  2 Ne dzz        
-    23      0.568795  1 Ne dyy               20      0.568795  1 Ne dxx        
-    58     -0.568795  2 Ne dyy               55     -0.568795  2 Ne dxx        
-     3      0.500887  1 Ne s                 38     -0.500887  2 Ne s          
+    12      0.826251  1 Ne py                42      0.826251  2 Ne py         
+     9     -0.495401  1 Ne py                39     -0.495401  2 Ne py         
+     6     -0.178205  1 Ne py                36     -0.178205  2 Ne py         
 
- Vector   13  Occ=0.000000D+00  E= 9.624233D-01  Symmetry=a1g
-              MO Center=  6.7D-19,  1.5D-18, -1.1D-15, r^2= 4.4D+00
+ Vector   13  Occ=0.000000D+00  E= 1.071452D+00  Symmetry=eu
+              MO Center=  7.8D-19, -1.3D-18,  6.1D-17, r^2= 2.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      1.134860  1 Ne s                 39      1.134860  2 Ne s          
-    10      0.748443  1 Ne pz                45     -0.748443  2 Ne pz         
-    13     -0.744005  1 Ne pz                48      0.744005  2 Ne pz         
-    25     -0.349211  1 Ne dzz               60     -0.349211  2 Ne dzz        
-    23     -0.336085  1 Ne dyy               20     -0.336085  1 Ne dxx        
+    11      0.826251  1 Ne px                41      0.826251  2 Ne px         
+     8     -0.495401  1 Ne px                38     -0.495401  2 Ne px         
+     5     -0.178205  1 Ne px                35     -0.178205  2 Ne px         
 
- Vector   14  Occ=0.000000D+00  E= 9.981132D-01  Symmetry=eu
-              MO Center=  3.5D-19,  1.1D-19, -3.5D-18, r^2= 3.0D+00
+ Vector   14  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center=  6.6D-16,  5.1D-16,  1.1D-16, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    46      0.873678  2 Ne px                11      0.873678  1 Ne px         
-     8     -0.868373  1 Ne px                43     -0.868373  2 Ne px         
-    12      0.276632  1 Ne py                47      0.276632  2 Ne py         
-    44     -0.274952  2 Ne py                 9     -0.274952  1 Ne py         
-    31      0.197491  1 Ne fxzz              66      0.197491  2 Ne fxzz       
+    12      0.733533  1 Ne py                42     -0.733533  2 Ne py         
+     9     -0.431370  1 Ne py                39      0.431370  2 Ne py         
+    11      0.420654  1 Ne px                41     -0.420654  2 Ne px         
+     8     -0.247375  1 Ne px                38      0.247375  2 Ne px         
+     6     -0.157629  1 Ne py                36      0.157629  2 Ne py         
 
- Vector   15  Occ=0.000000D+00  E= 9.981132D-01  Symmetry=eu
-              MO Center= -4.1D-20,  1.3D-19,  4.8D-16, r^2= 3.0D+00
+ Vector   15  Occ=0.000000D+00  E= 1.127271D+00  Symmetry=eg
+              MO Center= -7.2D-18,  4.1D-18, -1.0D-16, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.873678  1 Ne py                47      0.873678  2 Ne py         
-    44     -0.868373  2 Ne py                 9     -0.868373  1 Ne py         
-    11     -0.276632  1 Ne px                46     -0.276632  2 Ne px         
-    43      0.274952  2 Ne px                 8      0.274952  1 Ne px         
-    34      0.197491  1 Ne fyzz              69      0.197491  2 Ne fyzz       
+    11      0.733533  1 Ne px                41     -0.733533  2 Ne px         
+     8     -0.431370  1 Ne px                38      0.431370  2 Ne px         
+    12     -0.420654  1 Ne py                42      0.420654  2 Ne py         
+     9      0.247375  1 Ne py                39     -0.247375  2 Ne py         
+     5     -0.157629  1 Ne px                35      0.157629  2 Ne px         
 
- Vector   16  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center=  2.8D-17,  2.8D-16, -6.9D-17, r^2= 3.1D+00
+ Vector   16  Occ=0.000000D+00  E= 1.225259D+00  Symmetry=a2u
+              MO Center= -5.3D-16, -9.3D-16, -6.0D-17, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.933576  1 Ne py                47     -0.933576  2 Ne py         
-     9     -0.899878  1 Ne py                44      0.899878  2 Ne py         
-    32      0.200363  1 Ne fyyy              67     -0.200363  2 Ne fyyy       
-    27      0.200363  1 Ne fxxy              62     -0.200363  2 Ne fxxy       
-    34      0.199914  1 Ne fyzz              69     -0.199914  2 Ne fyzz       
+    13      0.818767  1 Ne pz                43      0.818767  2 Ne pz         
+    10     -0.462332  1 Ne pz                40     -0.462332  2 Ne pz         
+     4     -0.440595  1 Ne s                 34      0.440595  2 Ne s          
+     3      0.386031  1 Ne s                 33     -0.386031  2 Ne s          
+     7     -0.169374  1 Ne pz                37     -0.169374  2 Ne pz         
 
- Vector   17  Occ=0.000000D+00  E= 1.059497D+00  Symmetry=eg
-              MO Center=  1.4D-17,  2.3D-19, -5.0D-16, r^2= 3.1D+00
+ Vector   17  Occ=0.000000D+00  E= 1.395199D+00  Symmetry=a1g
+              MO Center= -1.6D-19,  1.9D-19,  3.4D-16, r^2= 3.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11     -0.933576  1 Ne px                46      0.933576  2 Ne px         
-     8      0.899878  1 Ne px                43     -0.899878  2 Ne px         
-    26     -0.200363  1 Ne fxxx              61      0.200363  2 Ne fxxx       
-    29     -0.200363  1 Ne fxyy              64      0.200363  2 Ne fxyy       
-    31     -0.199914  1 Ne fxzz              66      0.199914  2 Ne fxzz       
+     4      1.144855  1 Ne s                 34      1.144855  2 Ne s          
+     3     -0.970213  1 Ne s                 33     -0.970213  2 Ne s          
+     1     -0.355074  1 Ne s                 31     -0.355074  2 Ne s          
+    13     -0.169156  1 Ne pz                43      0.169156  2 Ne pz         
+     2     -0.167838  1 Ne s                 32     -0.167838  2 Ne s          
 
- Vector   18  Occ=0.000000D+00  E= 1.265582D+00  Symmetry=a2u
-              MO Center=  2.0D-16, -3.8D-16, -5.6D-16, r^2= 2.3D+00
+ Vector   18  Occ=0.000000D+00  E= 1.513979D+00  Symmetry=a2u
+              MO Center=  9.6D-17,  1.6D-16, -3.1D-16, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    13      0.940985  1 Ne pz                48      0.940985  2 Ne pz         
-    39     -0.833303  2 Ne s                  4      0.833303  1 Ne s          
-    10     -0.822675  1 Ne pz                45     -0.822675  2 Ne pz         
-    60      0.253847  2 Ne dzz               25     -0.253847  1 Ne dzz        
-    38      0.212874  2 Ne s                  3     -0.212874  1 Ne s          
+     4      1.094279  1 Ne s                 34     -1.094279  2 Ne s          
+     3     -0.910456  1 Ne s                 33      0.910456  2 Ne s          
+    13      0.384960  1 Ne pz                43      0.384960  2 Ne pz         
+     1     -0.330037  1 Ne s                 31      0.330037  2 Ne s          
+    10     -0.198848  1 Ne pz                40     -0.198848  2 Ne pz         
 
- Vector   19  Occ=0.000000D+00  E= 2.813215D+00  Symmetry=a1g
-              MO Center= -1.2D-19, -2.8D-19,  4.6D-17, r^2= 2.3D+00
+ Vector   19  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center=  1.5D-14,  1.2D-14,  1.3D-11, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    25      0.689565  1 Ne dzz               60      0.689565  2 Ne dzz        
-    58     -0.373868  2 Ne dyy               55     -0.373868  2 Ne dxx        
-    20     -0.373868  1 Ne dxx               23     -0.373868  1 Ne dyy        
+    22     -0.525012  1 Ne d  1              52      0.525012  2 Ne d  1       
+    20      0.477402  1 Ne d -1              50     -0.477402  2 Ne d -1       
 
- Vector   20  Occ=0.000000D+00  E= 2.813671D+00  Symmetry=eu
-              MO Center= -6.3D-15, -2.0D-14,  8.4D-12, r^2= 2.3D+00
+ Vector   20  Occ=0.000000D+00  E= 2.814022D+00  Symmetry=eu
+              MO Center=  2.6D-14, -3.5D-14,  2.0D-11, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    57      1.228985  2 Ne dxz               22     -1.228985  1 Ne dxz        
+    20      0.525012  1 Ne d -1              50     -0.525012  2 Ne d -1       
+    22      0.477402  1 Ne d  1              52     -0.477402  2 Ne d  1       
 
 
  center of mass
@@ -1347,8 +1341,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
     Atom       Charge   Shell Charges
  -----------   ------   -------------------------------------------------------
-    1 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
-    2 Ne  10    10.00   1.94  1.11  0.29  0.65  1.84  2.69  1.44  0.01  0.01  0.02
+    1 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
+    2 Ne  10    10.00   1.95  0.29  1.11  0.65  1.84  2.73  1.43 -0.00  0.00  0.00
 
        Multipole analysis of the density wrt the origin
        ------------------------------------------------
@@ -1357,22 +1351,22 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         ----         -------
      0   0 0 0      0.000000      0.000000     20.000000
 
-     1   1 0 0      0.000000      0.000000      0.000000
+     1   1 0 0     -0.000000      0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000
      1   0 0 1      0.000000      0.000000      0.000000
 
-     2   2 0 0     -6.181818      0.000000      0.000000
+     2   2 0 0     -6.175779      0.000000      0.000000
      2   1 1 0      0.000000      0.000000      0.000000
-     2   1 0 1      0.000000      0.000000      0.000000
-     2   0 2 0     -6.181818      0.000000      0.000000
+     2   1 0 1     -0.000000      0.000000      0.000000
+     2   0 2 0     -6.175779      0.000000      0.000000
      2   0 1 1      0.000000      0.000000      0.000000
-     2   0 0 2     -6.177896      0.000000    130.165294
+     2   0 0 2     -6.173417      0.000000    130.165294
 
 
- Parallel integral file used       8 records with       0 large values
+ Parallel integral file used       5 records with       0 large values
 
 
- Task  times  cpu:        0.4s     wall:        0.4s
+ Task  times  cpu:        0.1s     wall:        0.1s
 
 
                                 NWChem Input Module
@@ -1388,43 +1382,43 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
   ao basis        = "ao basis"
-  functions       =    70
+  functions       =    60
   atoms           =     2
   closed shells   =    10
   open shells     =     0
   charge          =   0.00
   wavefunction    = RHF 
-  input vectors   = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
-  output vectors  = /home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs
+  input vectors   = ./ne2.movecs
+  output vectors  = ./ne2.movecs
   use symmetry    = T
   symmetry adapt  = T
 
 
- Summary of "ao basis" -> "ao basis" (cartesian)
+ Summary of "ao basis" -> "ao basis" (spherical)
  ------------------------------------------------------------------------------
        Tag                 Description            Shells   Functions and Types
  ---------------- ------------------------------  ------  ---------------------
- Ne                         cc-pVTZ                 10       35   4s3p2d1f
+ Ne                         cc-pVTZ                 10       30   4s3p2d1f
 
 
       Symmetry analysis of basis
       --------------------------
 
-        a1g        13
+        a1g        10
         a1u         0
         a2g         0
-        a2u        13
+        a2u        10
         b1g         3
         b1u         3
         b2g         3
         b2u         3
-        eg         16
-        eu         16
+        eg         14
+        eu         14
 
 
   The SCF is already converged 
 
-         Total SCF energy =   -257.063778685635
+         Total SCF energy =   -257.063455524119
 
                                NWChem RI-MP2 Module
                                --------------------
@@ -1433,17 +1427,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
  SCF Reference Information:
-            File: '/home/d3y133/nwchem-releases/nwchem-merge/nwchem-dev/QA/scratchdir/ne2.movecs'
+            File: './ne2.movecs'
            Title: 'ne dimer test for 3c integral bug'
-    Size (AOxMO):     70 x     70
+    Size (AOxMO):     60 x     60
        Total Occ:              20.00
  RI-MP2 Calculation Information:
-          Nr. of AO basis functions:         70
-     Nr. of fitting basis functions:         30
+          Nr. of AO basis functions:         60
+     Nr. of fitting basis functions:         28
                Nr. of MO spin cases:          1
-        Nr. of MOs to be correlated:         70
+        Nr. of MOs to be correlated:         60
      Nr. of occupied MOs correlated:         10
-      Nr. of virtual MOs correlated:         60
+      Nr. of virtual MOs correlated:         50
 
           RI integral approximation: 'V'
     Threshold for Schwarz screening:  1.000E-09
@@ -1453,64 +1447,60 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
   int_init: cando_txs set to always be  F
  Transformation block size   10, requiring     1 integral passes.
- XForm_3cInts: Completed     1:   10 pass.             @Mon Oct 25 15:21:25 2010
+ XForm_3cInts: Completed     1:   10 pass.             @Thu Dec 31 16:05:49 2026
  Energy evaluation using block sizes    10   10
- RIMP2_V_E2: Approx. ints. done (    1:   10,    1:   10) @Mon Oct 25 15:21:25 2010
- RIMP2_V_E2: Copy to B done (    1:   10,    1:   10)  @Mon Oct 25 15:21:25 2010
- RIMP2_V_E2: Denominators done (    1:   10,    1:   10) @Mon Oct 25 15:21:25 2010
- RIMP2_V_E2: Completed block (    1:   10,    1:   10) @Mon Oct 25 15:21:25 2010
+ RIMP2_V_E2: Approx. ints. done (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Copy to B done (    1:   10,    1:   10)  @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Denominators done (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
+ RIMP2_V_E2: Completed block (    1:   10,    1:   10) @Thu Dec 31 16:05:49 2026
 
 
           -------------------------------------------
-          SCF energy                -257.063778685635
-          Correlation energy          -0.597783723501
-          Total MP2 energy          -257.661562409137
+          SCF energy                -257.063455524119
+          Correlation energy          -0.554614115649
+          Total MP2 energy          -257.618069639768
           -------------------------------------------
 
  -----------------------
  Performance information
  -----------------------
 
- Timer overhead =  2.00D-07 seconds/call
+ Timer overhead =  1.52D-07 seconds/call
 
                Nr. of calls         CPU time (s)                 Wall time (s)                GFlops
              ---------------    -------------------     ------------------------------   -------------------
 Name         Min   Avg   Max    Min     Avg     Max     Min     Avg     Max   Mx/calls   Min     Max     Sum
-Overall       1     1     1   2.80E-2 4.67E-2 5.70E-2  5.88E-2 5.88E-2 5.88E-2 5.88E-2   0.0     0.0     0.0   
-3c integr     1     1     1   8.00E-3 1.97E-2 2.70E-2  2.71E-2 2.71E-2 2.71E-2 2.71E-2   0.0     0.0     0.0   
-Energy        1     1     1   6.00E-3 6.75E-3 7.00E-3  7.51E-3 7.51E-3 7.51E-3 7.51E-3   0.0     0.0     0.0   
-3c integr     0     0     1    0.0    1.17E-2 2.40E-2   0.0    1.19E-2 2.42E-2 2.42E-2   0.0     0.0     0.0   
-First 2/3     0     1     3    0.0    5.00E-4 1.00E-3   0.0    6.05E-4 1.23E-3 4.09E-4   0.0     0.0     0.0   
-Final 1/3     1     1     1    0.0    7.50E-4 1.00E-3  1.08E-3 1.08E-3 1.08E-3 1.08E-3   0.0     0.0     0.0   
-Write 3c      1     1     1    0.0     0.0     0.0     9.54E-7 1.25E-4 2.49E-4 2.49E-4   0.0     0.0     0.0   
-Read 3c i     1     1     1    0.0     0.0     0.0     1.00E-9 4.97E-5 9.99E-5 9.99E-5   0.0     0.0     0.0   
-Fitting b     1     1     1    0.0    5.00E-4 1.00E-3  1.76E-3 1.76E-3 1.76E-3 1.76E-3   0.0     0.0     0.0   
-Schwarz i     1     1     1   2.00E-3 1.02E-2 1.30E-2  1.29E-2 1.29E-2 1.29E-2 1.29E-2   0.0     0.0     0.0   
-Form 4ci      1     1     1   3.00E-3 3.00E-3 3.00E-3  3.33E-3 3.33E-3 3.33E-3 3.33E-3   0.0     0.0     0.0   
-Form A &      1     1     1   2.00E-3 2.00E-3 2.00E-3  1.61E-3 1.61E-3 1.61E-3 1.61E-3   0.0     0.0     0.0   
-Denominat     1     1     1   9.99E-4 1.00E-3 1.00E-3  8.32E-4 8.34E-4 8.37E-4 8.37E-4   0.0     0.0     0.0   
-Pair Ener     1     1     1    0.0    2.50E-4 1.00E-3  7.87E-6 4.89E-4 8.78E-4 8.78E-4   0.0     0.0     0.0   
+Overall       1     1     1   3.31E-2 3.31E-2 3.31E-2  3.31E-2 3.31E-2 3.31E-2 3.31E-2   0.0     0.0     0.0   
+3c integr     1     1     1   6.75E-3 6.75E-3 6.75E-3  6.75E-3 6.75E-3 6.75E-3 6.75E-3   0.0     0.0     0.0   
+Energy        1     1     1   1.86E-2 1.86E-2 1.86E-2  1.86E-2 1.86E-2 1.86E-2 1.86E-2   0.0     0.0     0.0   
+3c integr     0     0     1    0.0    1.54E-3 3.13E-3   0.0    1.54E-3 3.13E-3 3.13E-3   0.0     0.0     0.0   
+First 2/3     0     1     3    0.0    3.25E-5 6.60E-5   0.0    3.25E-5 6.60E-5 2.20E-5   0.0     0.0     0.0   
+Final 1/3     1     1     1   1.50E-4 1.50E-4 1.50E-4  1.50E-4 1.50E-4 1.50E-4 1.50E-4   0.0     0.0     0.0   
+Write 3c      1     1     1   1.00E-9 9.17E-5 1.85E-4   0.0    9.12E-5 1.85E-4 1.85E-4   0.0     0.0     0.0   
+Read 3c i     1     1     1    0.0    1.10E-5 2.40E-5   0.0    1.10E-5 2.30E-5 2.30E-5   0.0     0.0     0.0   
+Fitting b     1     1     1   5.97E-4 5.98E-4 5.98E-4  5.97E-4 5.98E-4 5.98E-4 5.98E-4   0.0     0.0     0.0   
+Schwarz i     1     1     1   3.33E-3 3.34E-3 3.34E-3  3.33E-3 3.34E-3 3.34E-3 3.34E-3   0.0     0.0     0.0   
+Form 4ci      1     1     1   5.12E-4 5.12E-4 5.12E-4  5.12E-4 5.12E-4 5.12E-4 5.12E-4   0.0     0.0     0.0   
+Form A &      1     1     1   1.63E-2 1.63E-2 1.63E-2  1.63E-2 1.63E-2 1.63E-2 1.63E-2   0.0     0.0     0.0   
+Denominat     1     1     1   1.80E-5 2.00E-5 2.10E-5  1.80E-5 2.02E-5 2.10E-5 2.10E-5   0.0     0.0     0.0   
+Pair Ener     1     1     1   8.65E-4 8.65E-4 8.65E-4  8.64E-4 8.65E-4 8.65E-4 8.65E-4   0.0     0.0     0.0   
 
  The average no. of pstat calls per process was 1.30D+01
- with a timing overhead of 2.60D-06s
+ with a timing overhead of 1.98D-06s
 
 
- Task  times  cpu:        0.1s     wall:        0.1s
+ Task  times  cpu:        0.0s     wall:        0.0s
+
+
+                                NWChem Input Module
+                                -------------------
+
+
  Summary of allocated global arrays
 -----------------------------------
   No active global arrays
 
 
-
-                         GA Statistics for process    0
-                         ------------------------------
-
-       create   destroy   get      put      acc     scatter   gather  read&inc
-calls:  677      677     1.17e+04 4828     2596        0        0      190     
-number of processes/call 1.58e+00 1.28e+00 1.13e+00 0.00e+00 0.00e+00
-bytes total:             2.44e+07 7.33e+06 6.56e+06 0.00e+00 0.00e+00 1.52e+03
-bytes remote:            9.06e+06 2.33e+06 4.26e+06 0.00e+00 0.00e+00 0.00e+00
-Max memory consumed for GA by this process: 1512200 bytes
 MA_summarize_allocated_blocks: starting scan ...
 MA_summarize_allocated_blocks: scan completed: 0 heap blocks, 0 stack blocks
 MA usage statistics:
@@ -1521,16 +1511,9 @@ MA usage statistics:
 	current number of blocks	         0	         0
 	maximum number of blocks	        24	        14
 	current total bytes		         0	         0
-	maximum total bytes		   1590616	  22510552
-	maximum total K-bytes		      1591	     22511
-	maximum total M-bytes		         2	        23
-
-
-                                NWChem Input Module
-                                -------------------
-
-
-
+	maximum total bytes		   2115320	  22510376
+	maximum total K-bytes		      2116	     22511
+	maximum total M-bytes		         3	        23
 
 
                                      CITATION
@@ -1538,28 +1521,53 @@ MA usage statistics:
                 Please cite the following reference when publishing
                            results obtained with NWChem:
 
-                 M. Valiev, E.J. Bylaska, N. Govind, K. Kowalski,
-              T.P. Straatsma, H.J.J. van Dam, D. Wang, J. Nieplocha,
-                        E. Apra, T.L. Windus, W.A. de Jong
-                 "NWChem: a comprehensive and scalable open-source
-                  solution for large scale molecular simulations"
-                      Comput. Phys. Commun. 181, 1477 (2010)
-                           doi:10.1016/j.cpc.2010.04.018
+          E. Apra, E. J. Bylaska, W. A. de Jong, N. Govind, K. Kowalski,
+       T. P. Straatsma, M. Valiev, H. J. J. van Dam, Y. Alexeev, J. Anchell,
+       V. Anisimov, F. W. Aquino, R. Atta-Fynn, J. Autschbach, N. P. Bauman,
+     J. C. Becca, D. E. Bernholdt, K. Bhaskaran-Nair, S. Bogatko, P. Borowski,
+         J. Boschen, J. Brabec, A. Bruner, E. Cauet, Y. Chen, G. N. Chuev,
+      C. J. Cramer, J. Daily, M. J. O. Deegan, T. H. Dunning Jr., M. Dupuis,
+   K. G. Dyall, G. I. Fann, S. A. Fischer, A. Fonari, H. Fruchtl, L. Gagliardi,
+      J. Garza, N. Gawande, S. Ghosh, K. Glaesemann, A. W. Gotz, J. Hammond,
+       V. Helms, E. D. Hermes, K. Hirao, S. Hirata, M. Jacquelin, L. Jensen,
+   B. G. Johnson, H. Jonsson, R. A. Kendall, M. Klemm, R. Kobayashi, V. Konkov,
+      S. Krishnamoorthy, M. Krishnan, Z. Lin, R. D. Lins, R. J. Littlefield,
+      A. J. Logsdail, K. Lopata, W. Ma, A. V. Marenich, J. Martin del Campo,
+   D. Mejia-Rodriguez, J. E. Moore, J. M. Mullin, T. Nakajima, D. R. Nascimento,
+    J. A. Nichols, P. J. Nichols, J. Nieplocha, A. Otero-de-la-Roza, B. Palmer,
+    A. Panyala, T. Pirojsirikul, B. Peng, R. Peverati, J. Pittner, L. Pollack,
+   R. M. Richard, P. Sadayappan, G. C. Schatz, W. A. Shelton, D. W. Silverstein,
+   D. M. A. Smith, T. A. Soares, D. Song, M. Swart, H. L. Taylor, G. S. Thomas,
+            V. Tipparaju, D. G. Truhlar, K. Tsemekhman, T. Van Voorhis,
+      A. Vazquez-Mayagoitia, P. Verma, O. Villa, A. Vishnu, K. D. Vogiatzis,
+        D. Wang, J. H. Weare, M. J. Williamson, T. L. Windus, K. Wolinski,
+        A. T. Wong, Q. Wu, C. Yang, Q. Yu, M. Zacharias, Z. Zhang, Y. Zhao,
+                                and R. J. Harrison
+                        "NWChem: Past, present, and future
+                         J. Chem. Phys. 152, 184102 (2020)
+                               doi:10.1063/5.0004997
 
-                              AUTHORS & CONTRIBUTORS
-                              ----------------------
-      E. J. Bylaska, W. A. de Jong, N. Govind, K. Kowalski, T. P. Straatsma,
-     M. Valiev, H. J. J. van Dam, D. Wang, E. Apra, T. L. Windus, J. Hammond,
-     J. Autschbach, P. Nichols, S. Hirata, M. T. Hackler, Y. Zhao, P.-D. Fan,
-      R. J. Harrison, M. Dupuis, D. M. A. Smith, K. Glaesemann, J. Nieplocha,
-      V. Tipparaju, M. Krishnan, A. Vazquez-Mayagoitia, L. Jensen, M. Swart,
-      Q. Wu, T. Van Voorhis, A. A. Auer, M. Nooijen, L. D. Crosby, E. Brown,
-             G. Cisneros, G. I. Fann, H. Fruchtl, J. Garza, K. Hirao,
-        R. Kendall, J. A. Nichols, K. Tsemekhman, K. Wolinski, J. Anchell,
-       D. Bernholdt, P. Borowski, T. Clark, D. Clerc, H. Dachsel, M. Deegan,
-        K. Dyall, D. Elwood, E. Glendening, M. Gutowski, A. Hess, J. Jaffe,
-        B. Johnson, J. Ju, R. Kobayashi, R. Kutteh, Z. Lin, R. Littlefield,
-    X. Long, B. Meng, T. Nakajima, S. Niu, L. Pollack, M. Rosing, G. Sandrone,
-       M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe, A. Wong, Z. Zhang.
+                                      AUTHORS
+                                      -------
+        E. Apra, E. J. Bylaska, N. Govind, K. Kowalski, D. Mejia-Rodriguez,
+        N. P. Bauman, A. Panyala, R. J. Harrison, M. Valiev, W. A. de Jong,
+       T. P. Straatsma, H. J. J. van Dam, D. Wang, T. L. Windus, J. Hammond,
+     J. Autschbach, R. de P. Soares, A. Kunitsa, K. Bhaskaran-Nair, J. Brabec,
+      K. Lopata, S. A. Fischer, S. Krishnamoorthy, M. Jacquelin, R. Goswami,
+       A. Woods, W. Ma, M. Klemm, O. Villa, Y. Chen, V. Anisimov, F. Aquino,
+     S. Hirata, M. T. Hackler, E. Hermes, L. Jensen, J. E. Moore, J. C. Becca,
+      V. Konjkov, T. Risthaus, M. Malagoli, A. Marenich, A. Otero-de-la-Roza,
+        J. Mullin, P. Nichols, R. Peverati, J. Pittner, Y. Zhao, P.-D. Fan,
+        A. Fonari, M. J. Williamson, J. R. Rehr, M. Dupuis, D. Silverstein,
+    D. M. A. Smith, J. Nieplocha, V. Tipparaju, M. Krishnan, B. E. Van Kuiken,
+        A. Vazquez-Mayagoitia, M. Swart, Q. Wu, T. Van Voorhis, A. A. Auer,
+     M. Nooijen, L. D. Crosby, E. Brown, G. Cisneros, G. I. Fann, H. Fruchtl,
+   J. Garza, K. Hirao, R. A. Kendall, J. A. Nichols, K. Tsemekhman, K. Wolinski,
+     J. Anchell, D. E. Bernholdt, P. Borowski, T. Clark, D. Clerc, H. Dachsel,
+   M. J. O. Deegan, K. Dyall, D. Elwood, E. Glendening, M. Gutowski, A. C. Hess,
+         J. Jaffe, B. G. Johnson, J. Ju, R. Kobayashi, R. Kutteh, Z. Lin,
+   R. Littlefield, X. Long, B. Meng, T. Nakajima, S. Niu, L. Pollack, M. Rosing,
+   K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
+                               A. T. Wong, Z. Zhang.
 
- Total times  cpu:        1.0s     wall:        1.2s
+ Total times  cpu:        0.4s     wall:        0.4s

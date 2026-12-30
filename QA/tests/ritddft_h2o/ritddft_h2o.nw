@@ -8,7 +8,7 @@ END
 BASIS  
  * library 6-31G* 
 END  
-basis "cd basis" spherical
+basis "cd basis" oldlib spherical
  * library "Weigend Coulomb Fitting"
 end
 DFT  

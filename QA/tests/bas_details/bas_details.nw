@@ -12,7 +12,7 @@ H    -0.513360    -0.889165    -0.363000
 H    -0.513360     0.889165    -0.363000
 end
 
-basis b1 
+basis b1
 *  details library aug-cc-pvdz
 end
 
@@ -24,7 +24,7 @@ basis b3 spherical
 *   library aug-cc-pvdz
 end
 
-basis b4 
+basis b4 oldlib
 *   library aug-cc-pvdz
 end
 

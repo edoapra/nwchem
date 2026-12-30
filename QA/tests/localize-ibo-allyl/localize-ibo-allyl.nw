@@ -13,11 +13,11 @@ H         -1.22943924    -1.36577805     0.00000000
 H          0.44767502    -2.15141880     0.00000000
 end
 
-basis "ao basis"
+basis "ao basis" oldlib
   * library 6-31G*
 end
 
-basis "iao basis"
+basis "iao basis" oldlib
    * library STO-6G
  end
 

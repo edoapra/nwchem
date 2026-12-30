@@ -14,7 +14,7 @@ Cl                      2.309119   -0.349158    0.000383
 H                       0.544897   -2.001406    0.000149
 end
 
-basis "ao basis" print
+basis "ao basis" print oldlib
 H  library "DZVP2 (DFT Orbital)"
 C  library "DZVP2 (DFT Orbital)"
 Cl library "DZVP2 (DFT Orbital)"

@@ -11,7 +11,7 @@ geometry
 end
 charge -1
 
-basis 
+basis  oldlib
   h library 6-31g*
   c library "Stuttgart RLC ECP"
   o library "Stuttgart RLC ECP"

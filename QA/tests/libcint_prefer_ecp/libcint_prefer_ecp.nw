@@ -13,7 +13,7 @@ geometry units angstrom noautosym noautoz
   H   -0.3617344240 1.2662085279 -0.7007799583
 end
 
-basis "ao basis" spherical
+basis "ao basis" spherical oldlib
   Br library lanl2dz_ecp
   H library 6-31g
 end

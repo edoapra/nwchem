@@ -15,7 +15,7 @@ charge +1
 basis "ao basis" spherical
   * library def2-svpd
 end
-basis "cd basis" spherical
+basis "cd basis" spherical  oldlib
  * library "Weigend Coulomb Fitting"
 end
 dft

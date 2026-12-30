@@ -8,7 +8,7 @@ Cu 0.0 0.0 0.0
 Cu 0.0 0.0 2.259
 end
 
-basis
+basis oldlib
 * library "LANL2DZ ECP"
 end
 

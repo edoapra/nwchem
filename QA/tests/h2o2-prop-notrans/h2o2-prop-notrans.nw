@@ -11,7 +11,7 @@ symmetry c1
   H     -2.118984      0.784440      0.315334
 end
 
-basis
+basis oldlib
   * library 6-31G**
 end
 

@@ -18,12 +18,12 @@ geometry units au
   o 3.9810552 3.9810552 0.0 
 end
 
-basis "ao basis" 
+basis "ao basis" oldlib
   o library "DZVP (DFT Orbital)"
   c library "DZVP (DFT Orbital)"
  fe library "DZVP (DFT Orbital)"
 end
-basis "cd basis" 
+basis "cd basis" oldlib
   o library "DGauss A1 DFT Coulomb Fitting"
   c library "DGauss A1 DFT Coulomb Fitting"
  fe library "DGauss A1 DFT Coulomb Fitting"
@@ -47,7 +47,7 @@ end
 title "case t21 --- Default DFT (energy) with Becke '88 and Perdew '91"
 task dft energy
 
-basis "xc basis" 
+basis "xc basis" oldlib
   o library "DGauss A1 DFT Exchange Fitting"
   c library "DGauss A1 DFT Exchange Fitting"
  fe library "DGauss A1 DFT Exchange Fitting"

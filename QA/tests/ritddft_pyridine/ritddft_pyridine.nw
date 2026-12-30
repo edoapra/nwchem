@@ -18,7 +18,7 @@ end
 basis spherical  
 * library "6-31G"  
 end  
-basis "cd basis" spherical
+basis "cd basis" spherical oldlib
 * library "Weigend Coulomb Fitting"
 end
 driver  

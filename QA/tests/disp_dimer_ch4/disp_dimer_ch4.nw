@@ -71,7 +71,7 @@ basis "ao basis" spherical noprint
 end
 
 
-basis "cd basis"  spherical noprint
+basis "cd basis"  spherical noprint oldlib
   *   library "Ahlrichs Coulomb Fitting"
 end
 

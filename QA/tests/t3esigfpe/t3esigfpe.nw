@@ -46,7 +46,7 @@ end
 
 set geometry:actlist integer 17:24
 
-basis "ao basis"  print segment
+basis "ao basis"  print segment oldlib
   H  library "DZVP2 (DFT Orbital)"
   Ga library "DZVP (DFT Orbital)"    
   O  library "DZVP2 (DFT Orbital)"    

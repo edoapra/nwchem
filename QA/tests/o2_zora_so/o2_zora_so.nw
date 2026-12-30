@@ -7,7 +7,7 @@ geometry units angstrom
  O 0 0  0.61101873
 end
 
-basis spherical
+basis spherical oldlib
  * library "DZVP (DFT Orbital)"
 end
 

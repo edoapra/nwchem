@@ -37,7 +37,7 @@ geometry  nio_old units angstrom noautoz noprint noautosym
 end
 
 
-basis "ao basis" spherical
+basis "ao basis" spherical oldlib
   ni library "Wachters+f"
   o library "DZP (Dunning)"
 END
