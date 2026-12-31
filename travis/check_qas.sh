@@ -5,7 +5,8 @@
           if [[ -f QA/testoutputs/dft_he2+.out ]]; then \
           grep d= QA/testoutputs/dft_he2+.out || true ;  fi
           if [[ -f QA/testoutputs/h2o_opt.out ]]; then \
-	  grep \ functions\   QA/testoutputs/h2o_opt.*out* ;
+	      grep \ functions\   QA/testoutputs/h2o_opt.*out* ;
+	      head -800 QA/testoutputs/h2o_opt.out ;
           grep @ QA/testoutputs/h2o_opt.out || true ; fi
           if [[ -f QA/testoutputs/h2o2-response.out ]]; then \
           tail -490 QA/testoutputs/h2o2-response.out || true; fi
