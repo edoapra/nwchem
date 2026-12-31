@@ -1176,7 +1176,7 @@ c
               status = rtdb_parallel(.false.)
             call bas_loadlibrary(cd_bas_han,rtdb,geom,
      N           ntypes, Byte_MB(i_typetag),
-     W           'cd basis','def2-universal-jfit')
+     W           'cd basis','def2-universal-jfit',.false.)
          endif
           status = rtdb_parallel(.true.)
          call ga_sync()
