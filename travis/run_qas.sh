@@ -31,7 +31,7 @@ fi
 os=`uname`
 arch=`uname -m`
 if [[ -d "$TRAVIS_BUILD_DIR/.cachedir/files/libraries" ]]; then
-export NWCHEM_BASIS_LIBRARY=$TRAVIS_BUILD_DIR/.cachedir/files/libraries/
+export NWCHEM_BASIS_LIBRARY=$TRAVIS_BUILD_DIR/.cachedir/files/libraries.bse/
 export NWCHEM_NWPW_LIBRARY=$TRAVIS_BUILD_DIR/.cachedir/files/libraryps/
 fi
 nprocs=2
