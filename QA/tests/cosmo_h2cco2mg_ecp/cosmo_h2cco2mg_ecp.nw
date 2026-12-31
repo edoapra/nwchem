@@ -13,7 +13,7 @@ geometry
     h      0.00000000     0.92756722     2.53578926
 end
 
-basis 
+basis  oldlib
   h  library 6-31g*
   c  library 6-31g*
   mg library "stuttgart rlc ecp"

@@ -1,5 +1,5 @@
- argument  1 = /home/edo/park/nwchem-6.8/QA/tests/dft_meta/dft_meta.nw
- 
+ argument  1 = /Users/edo/nwchem/nwchem_bsedefault/QA/tests/dft_meta/dft_meta.nw
+
 
 
 ============================== echo of input deck ==============================
@@ -41,26 +41,26 @@ task dft optimize
 
                                          
                                          
- 
- 
-              Northwest Computational Chemistry Package (NWChem) 6.8
-              ------------------------------------------------------
- 
- 
+
+
+             Northwest Computational Chemistry Package (NWChem) 7.3.1
+             --------------------------------------------------------
+
+
                     Environmental Molecular Sciences Laboratory
                        Pacific Northwest National Laboratory
                                 Richland, WA 99352
- 
-                              Copyright (c) 1994-2017
+
+                              Copyright (c) 1994-2025
                        Pacific Northwest National Laboratory
                             Battelle Memorial Institute
- 
+
              NWChem is an open-source computational chemistry package
                         distributed under the terms of the
                       Educational Community License (ECL) 2.0
              A copy of the license is included with this distribution
                               in the LICENSE.TXT file
- 
+
                                   ACKNOWLEDGMENT
                                   --------------
 
@@ -76,20 +76,21 @@ task dft optimize
            Job information
            ---------------
 
-    hostname        = lagrange
-    program         = /home/edo/park/nwchem-6.8/bin/LINUX64/nwchem
-    date            = Wed Sep 13 15:26:01 2017
+    hostname        = WF11681
+    program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
+    date            = Thu Dec 31 15:36:24 2026
 
-    compiled        = Wed_Sep_13_15:06:08_2017
-    source          = /home/edo/park/nwchem-6.8
-    nwchem branch   = 6.8
-    nwchem revision = 29434
-    ga revision     = N/A
-    input           = /home/edo/park/nwchem-6.8/QA/tests/dft_meta/dft_meta.nw
+    compiled        = Thu_Dec_31_15:32:33_2026
+    source          = /Users/edo/nwchem/nwchem_bsedefault
+    nwchem branch   = 7.3.1
+    nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
+    ga revision     = 5.9.2
+    use scalapack   = T
+    input           = /Users/edo/nwchem/nwchem_bsedefault/QA/tests/dft_meta/dft_meta.nw
     prefix          = dft_meta.
     data base       = ./dft_meta.db
     status          = startup
-    nproc           =        3
+    nproc           =        4
     time left       =     -1s
 
 
@@ -97,46 +98,46 @@ task dft optimize
            Memory information
            ------------------
 
-    heap     =   13107196 doubles =    100.0 Mbytes
-    stack    =   13107201 doubles =    100.0 Mbytes
-    global   =   26214400 doubles =    200.0 Mbytes (distinct from heap & stack)
-    total    =   52428797 doubles =    400.0 Mbytes
+    heap     =     26214396 doubles =      200.0 Mbytes
+    stack    =     26214401 doubles =      200.0 Mbytes
+    global   =     52428800 doubles =      400.0 Mbytes (distinct from heap & stack)
+    total    =    104857597 doubles =      800.0 Mbytes
     verify   = yes
     hardfail = no 
 
 
            Directory information
            ---------------------
- 
+
   0 permanent = .
   0 scratch   = .
- 
- 
- 
- 
+
+
+
+
                                 NWChem Input Module
                                 -------------------
- 
- 
+
+
                            Methane Molecule META GGA XC
                            ----------------------------
  Turning off AUTOSYM since
  SYMMETRY directive was detected!
- 
+
 
           ------
           auto-z
           ------
   Looking for out-of-plane bends
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
- 
- 
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+
+
                              Geometry "geometry" -> ""
                              -------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
@@ -144,13 +145,13 @@ task dft optimize
     3 h                    1.0000    -1.17722580    -1.17722580     1.17722580
     4 h                    1.0000    -1.17722580     1.17722580    -1.17722580
     5 h                    1.0000     1.17722580    -1.17722580    -1.17722580
- 
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
+
 
  Effective nuclear repulsion energy (a.u.)      13.5723553045
 
@@ -159,26 +160,26 @@ task dft optimize
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
+
 
 
                                 Z-matrix (autoz)
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value
       ----------- --------  ----- ----- ----- ----- ----- ----------
     1 Stretch                  1     2                       1.07900
@@ -191,8 +192,8 @@ task dft optimize
     8 Bend                     3     1     4               109.47122
     9 Bend                     3     1     5               109.47122
    10 Bend                     4     1     5               109.47122
- 
- 
+
+
             XYZ format geometry
             -------------------
      5
@@ -202,7 +203,7 @@ task dft optimize
  h                    -0.62296111    -0.62296111     0.62296111
  h                    -0.62296111     0.62296111    -0.62296111
  h                     0.62296111    -0.62296111    -0.62296111
- 
+
  ==============================================================================
                                 internuclear distances
  ------------------------------------------------------------------------------
@@ -235,7 +236,9 @@ task dft optimize
 
 
 
-                      Basis "ao basis" -> "" (cartesian)
+ open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-311++g3df_3pd                                                                                                                                                                                    
+ open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-311++g3df_3pd                                                                                                                                                                                    
+                      Basis "ao basis" -> "" (spherical)
                       -----
   C (Carbon)
   ----------
@@ -247,35 +250,35 @@ task dft optimize
   1 S  4.44553000E+01  0.260801
   1 S  1.30290000E+01  0.616462
   1 S  1.82773000E+00  0.221006
- 
+
   2 S  2.09642000E+01  0.114660
   2 S  4.80331000E+00  0.919999
   2 S  1.45933000E+00 -0.003031
- 
+
   3 P  2.09642000E+01  0.040249
   3 P  4.80331000E+00  0.237594
   3 P  1.45933000E+00  0.815854
- 
+
   4 S  4.83456000E-01  1.000000
- 
+
   5 P  4.83456000E-01  1.000000
- 
+
   6 S  1.45585000E-01  1.000000
- 
+
   7 P  1.45585000E-01  1.000000
- 
+
   8 S  4.38000000E-02  1.000000
- 
+
   9 P  4.38000000E-02  1.000000
- 
+
  10 D  2.50400000E+00  1.000000
- 
+
  11 D  6.26000000E-01  1.000000
- 
+
  12 D  1.56500000E-01  1.000000
- 
+
  13 F  8.00000000E-01  1.000000
- 
+
   H (Hydrogen)
   ------------
             Exponent  Coefficients 
@@ -283,46 +286,46 @@ task dft optimize
   1 S  3.38650000E+01  0.025494
   1 S  5.09479000E+00  0.190373
   1 S  1.15879000E+00  0.852161
- 
+
   2 S  3.25840000E-01  1.000000
- 
+
   3 S  1.02741000E-01  1.000000
- 
+
   4 S  3.60000000E-02  1.000000
- 
+
   5 P  3.00000000E+00  1.000000
- 
+
   6 P  7.50000000E-01  1.000000
- 
+
   7 P  1.87500000E-01  1.000000
- 
+
   8 D  1.00000000E+00  1.000000
- 
 
 
- Summary of "ao basis" -> "" (cartesian)
+
+ Summary of "ao basis" -> "" (spherical)
  ------------------------------------------------------------------------------
        Tag                 Description            Shells   Functions and Types
  ---------------- ------------------------------  ------  ---------------------
- C                     6-311++G(3df,3pd)            13       45   5s4p3d1f
- H                     6-311++G(3df,3pd)             8       19   4s3p1d
+ C                     6-311++G(3df,3pd)            13       39   5s4p3d1f
+ H                     6-311++G(3df,3pd)             8       18   4s3p1d
 
 
- 
+
   Deleted DRIVER restart files 
- 
- 
- 
+
+
+
                            NWChem Geometry Optimization
                            ----------------------------
- 
- 
- 
- 
+
+
+
+
                            Methane Molecule META GGA XC
- 
- 
-  no constraints, skipping   0.000000000000000E+000
+
+
+  no constraints, skipping    0.0000000000000000     
  maximum gradient threshold         (gmax) =   0.000450
  rms gradient threshold             (grms) =   0.000300
  maximum cartesian step threshold   (xmax) =   0.001800
@@ -330,7 +333,7 @@ task dft optimize
  fixed trust radius                (trust) =   0.300000
  maximum step size to saddle      (sadstp) =   0.100000
  energy precision                  (eprec) =   5.0D-06
- maximum number of steps          (nptopt) =   20
+ maximum number of steps          (nptopt) =   40
  initial hessian option           (inhess) =    0
  line search option               (linopt) =    1
  hessian update option            (modupd) =    1
@@ -346,27 +349,27 @@ task dft optimize
           Energy Minimization
           -------------------
 
- 
+
  Names of Z-matrix variables 
     1              2              3              4              5         
     6              7              8              9             10         
- 
+
  Variables with the same non-blank name are constrained to be equal
- 
- 
+
+
  Using diagonal initial Hessian 
  Scaling for Hessian diagonals: bonds = 1.00  angles = 0.25  torsions = 0.10
 
           --------
           Step   0
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
@@ -374,13 +377,13 @@ task dft optimize
     3 h                    1.0000    -1.17722580    -1.17722580     1.17722580
     4 h                    1.0000    -1.17722580     1.17722580    -1.17722580
     5 h                    1.0000     1.17722580    -1.17722580    -1.17722580
- 
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
+
 
  Effective nuclear repulsion energy (a.u.)      13.5723553045
 
@@ -389,49 +392,65 @@ task dft optimize
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      1.2
-   Time prior to 1st pass:      1.2
+   Time after variat. SCF:      0.1
+   Time prior to 1st pass:      0.1
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.5265575395 -5.41D+01  3.20D-03  1.42D-01     0.2
+ d= 0,ls=0.0,diis     2    -40.5363784055 -9.82D-03  1.09D-03  2.43D-02     0.2
+ d= 0,ls=0.0,diis     3    -40.5372608518 -8.82D-04  4.57D-04  1.69D-02     0.3
+ d= 0,ls=0.0,diis     4    -40.5393335459 -2.07D-03  1.31D-05  3.87D-06     0.4
+ d= 0,ls=0.0,diis     5    -40.5393342070 -6.61D-07  1.19D-06  1.01D-07     0.4
+ d= 0,ls=0.0,diis     6    -40.5393342214 -1.44D-08  9.25D-08  3.15D-10     0.5
+ d= 0,ls=0.0,diis     7    -40.5393342214 -4.28D-11  1.92D-09  1.08D-13     0.6
 
 
-         Total DFT energy =      -40.539855471276
-      One electron energy =      -80.100856381367
-           Coulomb energy =       32.926957787135
-          Exchange energy =       -6.637731897121
-       Correlation energy =       -0.300580284448
+         Total DFT energy =      -40.539334221429
+      One electron energy =      -80.100510865213
+           Coulomb energy =       32.927771870377
+          Exchange energy =       -6.638412250154
+       Correlation energy =       -0.300538280966
  Nuclear repulsion energy =       13.572355304526
 
- Numeric. integr. density =        9.999999995484
+ Numeric. integr. density =        9.999999995486
 
-     Total iterative time =      1.2s
+     Total iterative time =      0.5s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -439,7 +458,7 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
 
 
                          DFT ENERGY GRADIENTS
@@ -447,16 +466,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.177226   1.177226   1.177226   -0.004945  -0.004945  -0.004945
-   3 h      -1.177226  -1.177226   1.177226    0.004945   0.004945  -0.004945
-   4 h      -1.177226   1.177226  -1.177226    0.004945  -0.004945   0.004945
-   5 h       1.177226  -1.177226  -1.177226   -0.004945   0.004945   0.004945
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.177226   1.177226   1.177226   -0.004929  -0.004929  -0.004929
+   3 h      -1.177226  -1.177226   1.177226    0.004929   0.004929  -0.004929
+   4 h      -1.177226   1.177226  -1.177226    0.004929  -0.004929   0.004929
+   5 h       1.177226  -1.177226  -1.177226   -0.004929   0.004929   0.004929
+
+  no constraints, skipping    0.0000000000000000     
 
 @ Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
 @ ---- ---------------- -------- -------- -------- -------- -------- --------
-@    0     -40.53985547  0.0D+00  0.00857  0.00542  0.00000  0.00000      3.0
+@    0     -40.53933422  0.0D+00  0.00854  0.00540  0.00000  0.00000      0.9
                                                                     
 
 
@@ -465,53 +484,68 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.07900   -0.00857
-    2 Stretch                  1     3                       1.07900   -0.00857
-    3 Stretch                  1     4                       1.07900   -0.00857
-    4 Stretch                  1     5                       1.07900   -0.00857
-    5 Bend                     2     1     3               109.47122   -0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
-    7 Bend                     2     1     5               109.47122   -0.00000
+    1 Stretch                  1     2                       1.07900   -0.00854
+    2 Stretch                  1     3                       1.07900   -0.00854
+    3 Stretch                  1     4                       1.07900   -0.00854
+    4 Stretch                  1     5                       1.07900   -0.00854
+    5 Bend                     2     1     3               109.47122    0.00000
+    6 Bend                     2     1     4               109.47122   -0.00000
+    7 Bend                     2     1     5               109.47122    0.00000
     8 Bend                     3     1     4               109.47122    0.00000
     9 Bend                     3     1     5               109.47122   -0.00000
    10 Bend                     4     1     5               109.47122   -0.00000
- 
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
- 
+
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      3.1
-   Time prior to 1st pass:      3.1
+   Time after variat. SCF:      1.0
+   Time prior to 1st pass:      1.0
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.5396586375 -5.40D+01  2.10D-04  1.26D-03     1.1
+ d= 0,ls=0.0,diis     2    -40.5397105043 -5.19D-05  9.80D-05  2.20D-04     1.2
+ d= 0,ls=0.0,diis     3    -40.5397172325 -6.73D-06  4.86D-05  1.82D-04     1.2
+ d= 0,ls=0.0,diis     4    -40.5397399294 -2.27D-05  1.32D-06  5.54D-08     1.3
+ d= 0,ls=0.0,diis     5    -40.5397399381 -8.65D-09  1.05D-07  5.71D-10     1.4
+ d= 0,ls=0.0,diis     6    -40.5397399382 -8.02D-11  6.00D-09  4.76D-13     1.5
 
 
-         Total DFT energy =      -40.540265745338
-      One electron energy =      -79.802759704380
-           Coulomb energy =       32.769058340431
-          Exchange energy =       -6.619855068158
-       Correlation energy =       -0.299830798048
- Nuclear repulsion energy =       13.413121484816
+         Total DFT energy =      -40.539739938153
+      One electron energy =      -79.803325741380
+           Coulomb energy =       32.770324138013
+          Exchange energy =       -6.620584250985
+       Correlation energy =       -0.299783110823
+ Nuclear repulsion energy =       13.413629027023
 
- Numeric. integr. density =        9.999999994482
+ Numeric. integr. density =        9.999999994473
 
-     Total iterative time =      1.0s
+     Total iterative time =      0.5s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -519,72 +553,72 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
  Line search: 
-     step= 1.00 grad=-8.3D-04 hess= 4.2D-04 energy=    -40.540266 mode=accept  
- new step= 1.00                   predicted energy=    -40.540266
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
+     step= 1.00 grad=-8.2D-04 hess= 4.2D-04 energy=    -40.539740 mode=accept  
+ new step= 1.00                   predicted energy=    -40.539740
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
 
           --------
           Step   1
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.19120123     1.19120123     1.19120123
-    3 h                    1.0000    -1.19120123    -1.19120123     1.19120123
-    4 h                    1.0000    -1.19120123     1.19120123    -1.19120123
-    5 h                    1.0000     1.19120123    -1.19120123    -1.19120123
- 
+    2 h                    1.0000     1.19115616     1.19115616     1.19115616
+    3 h                    1.0000    -1.19115616    -1.19115616     1.19115616
+    4 h                    1.0000    -1.19115616     1.19115616    -1.19115616
+    5 h                    1.0000     1.19115616    -1.19115616    -1.19115616
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.4131214848
+
+ Effective nuclear repulsion energy (a.u.)      13.4136290270
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
 
   The DFT is already converged 
 
-         Total DFT energy =    -40.540265745338
+         Total DFT energy =    -40.539739938153
 
 
 
@@ -593,16 +627,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.191201   1.191201   1.191201   -0.000005  -0.000005  -0.000005
-   3 h      -1.191201  -1.191201   1.191201    0.000005   0.000005  -0.000005
-   4 h      -1.191201   1.191201  -1.191201    0.000005  -0.000005   0.000005
-   5 h       1.191201  -1.191201  -1.191201   -0.000005   0.000005   0.000005
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.191156   1.191156   1.191156    0.000017   0.000017   0.000017
+   3 h      -1.191156  -1.191156   1.191156   -0.000017  -0.000017   0.000017
+   4 h      -1.191156   1.191156  -1.191156   -0.000017   0.000017  -0.000017
+   5 h       1.191156  -1.191156  -1.191156    0.000017  -0.000017  -0.000017
+
+  no constraints, skipping    0.0000000000000000     
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    1     -40.54026575 -4.1D-04  0.00001  0.00001  0.01250  0.01398      4.7
+@    1     -40.53973994 -4.1D-04  0.00003  0.00002  0.01246  0.01393      1.9
                                      ok       ok                    
 
 
@@ -611,53 +645,64 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.09181   -0.00001
-    2 Stretch                  1     3                       1.09181   -0.00001
-    3 Stretch                  1     4                       1.09181   -0.00001
-    4 Stretch                  1     5                       1.09181   -0.00001
+    1 Stretch                  1     2                       1.09177    0.00003
+    2 Stretch                  1     3                       1.09177    0.00003
+    3 Stretch                  1     4                       1.09177    0.00003
+    4 Stretch                  1     5                       1.09177    0.00003
     5 Bend                     2     1     3               109.47122    0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
-    7 Bend                     2     1     5               109.47122   -0.00000
-    8 Bend                     3     1     4               109.47122   -0.00000
-    9 Bend                     3     1     5               109.47122    0.00000
-   10 Bend                     4     1     5               109.47122   -0.00000
- 
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
- 
+    6 Bend                     2     1     4               109.47122   -0.00000
+    7 Bend                     2     1     5               109.47122    0.00000
+    8 Bend                     3     1     4               109.47122    0.00000
+    9 Bend                     3     1     5               109.47122   -0.00000
+   10 Bend                     4     1     5               109.47122    0.00000
+
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      4.8
-   Time prior to 1st pass:      4.8
+   Time after variat. SCF:      1.9
+   Time prior to 1st pass:      1.9
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.5397399424 -5.40D+01  7.24D-07  1.48D-08     2.0
+ d= 0,ls=0.0,diis     2    -40.5397399430 -5.99D-10  3.48D-07  2.90D-09     2.1
 
 
-         Total DFT energy =      -40.540265745815
-      One electron energy =      -79.802394727498
-           Coulomb energy =       32.768840876543
-          Exchange energy =       -6.619830740087
-       Correlation energy =       -0.299829694019
- Nuclear repulsion energy =       13.412948539246
+         Total DFT energy =      -40.539739943034
+      One electron energy =      -79.804469385295
+           Coulomb energy =       32.770995706205
+          Exchange energy =       -6.620659585331
+       Correlation energy =       -0.299786524093
+ Nuclear repulsion energy =       13.414179845479
 
- Numeric. integr. density =        9.999999994485
+ Numeric. integr. density =        9.999999994463
 
-     Total iterative time =      0.4s
+     Total iterative time =      0.2s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -665,72 +710,72 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
  Line search: 
-     step= 1.00 grad=-1.0D-09 hess= 5.2D-10 energy=    -40.540266 mode=accept  
- new step= 1.00                   predicted energy=    -40.540266
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
+     step= 1.00 grad=-1.0D-08 hess= 5.3D-09 energy=    -40.539740 mode=accept  
+ new step= 1.00                   predicted energy=    -40.539740
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
 
           --------
           Step   2
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.19121659     1.19121659     1.19121659
-    3 h                    1.0000    -1.19121659    -1.19121659     1.19121659
-    4 h                    1.0000    -1.19121659     1.19121659    -1.19121659
-    5 h                    1.0000     1.19121659    -1.19121659    -1.19121659
- 
+    2 h                    1.0000     1.19110725     1.19110725     1.19110725
+    3 h                    1.0000    -1.19110725    -1.19110725     1.19110725
+    4 h                    1.0000    -1.19110725     1.19110725    -1.19110725
+    5 h                    1.0000     1.19110725    -1.19110725    -1.19110725
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.4129485392
+
+ Effective nuclear repulsion energy (a.u.)      13.4141798455
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
 
   The DFT is already converged 
 
-         Total DFT energy =    -40.540265745815
+         Total DFT energy =    -40.539739943034
 
 
 
@@ -739,16 +784,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.191217   1.191217   1.191217   -0.000000  -0.000000  -0.000000
-   3 h      -1.191217  -1.191217   1.191217    0.000000   0.000000  -0.000000
-   4 h      -1.191217   1.191217  -1.191217    0.000000  -0.000000   0.000000
-   5 h       1.191217  -1.191217  -1.191217   -0.000000   0.000000   0.000000
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.191107   1.191107   1.191107    0.000001   0.000001   0.000001
+   3 h      -1.191107  -1.191107   1.191107   -0.000001  -0.000001   0.000001
+   4 h      -1.191107   1.191107  -1.191107   -0.000001   0.000001  -0.000001
+   5 h       1.191107  -1.191107  -1.191107    0.000001  -0.000001  -0.000001
+
+  no constraints, skipping    0.0000000000000000     
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    2     -40.54026575 -4.8D-10  0.00000  0.00000  0.00001  0.00002      5.9
+@    2     -40.53973994 -4.9D-09  0.00000  0.00000  0.00004  0.00005      2.5
                                      ok       ok       ok       ok  
 
 
@@ -757,20 +802,20 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.09182   -0.00000
-    2 Stretch                  1     3                       1.09182   -0.00000
-    3 Stretch                  1     4                       1.09182   -0.00000
-    4 Stretch                  1     5                       1.09182   -0.00000
-    5 Bend                     2     1     3               109.47122   -0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
+    1 Stretch                  1     2                       1.09172    0.00000
+    2 Stretch                  1     3                       1.09172    0.00000
+    3 Stretch                  1     4                       1.09172    0.00000
+    4 Stretch                  1     5                       1.09172    0.00000
+    5 Bend                     2     1     3               109.47122    0.00000
+    6 Bend                     2     1     4               109.47122   -0.00000
     7 Bend                     2     1     5               109.47122   -0.00000
-    8 Bend                     3     1     4               109.47122   -0.00000
-    9 Bend                     3     1     5               109.47122    0.00000
-   10 Bend                     4     1     5               109.47122   -0.00000
- 
+    8 Bend                     3     1     4               109.47122    0.00000
+    9 Bend                     3     1     5               109.47122   -0.00000
+   10 Bend                     4     1     5               109.47122    0.00000
+
 
       ----------------------
       Optimization converged
@@ -779,7 +824,7 @@ task dft optimize
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    2     -40.54026575 -4.8D-10  0.00000  0.00000  0.00001  0.00002      5.9
+@    2     -40.53973994 -4.9D-09  0.00000  0.00000  0.00004  0.00005      2.5
                                      ok       ok       ok       ok  
 
 
@@ -788,95 +833,95 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.09182   -0.00000
-    2 Stretch                  1     3                       1.09182   -0.00000
-    3 Stretch                  1     4                       1.09182   -0.00000
-    4 Stretch                  1     5                       1.09182   -0.00000
-    5 Bend                     2     1     3               109.47122   -0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
+    1 Stretch                  1     2                       1.09172    0.00000
+    2 Stretch                  1     3                       1.09172    0.00000
+    3 Stretch                  1     4                       1.09172    0.00000
+    4 Stretch                  1     5                       1.09172    0.00000
+    5 Bend                     2     1     3               109.47122    0.00000
+    6 Bend                     2     1     4               109.47122   -0.00000
     7 Bend                     2     1     5               109.47122   -0.00000
-    8 Bend                     3     1     4               109.47122   -0.00000
-    9 Bend                     3     1     5               109.47122    0.00000
-   10 Bend                     4     1     5               109.47122   -0.00000
- 
- 
- 
+    8 Bend                     3     1     4               109.47122    0.00000
+    9 Bend                     3     1     5               109.47122   -0.00000
+   10 Bend                     4     1     5               109.47122    0.00000
+
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.19121659     1.19121659     1.19121659
-    3 h                    1.0000    -1.19121659    -1.19121659     1.19121659
-    4 h                    1.0000    -1.19121659     1.19121659    -1.19121659
-    5 h                    1.0000     1.19121659    -1.19121659    -1.19121659
- 
+    2 h                    1.0000     1.19110725     1.19110725     1.19110725
+    3 h                    1.0000    -1.19110725    -1.19110725     1.19110725
+    4 h                    1.0000    -1.19110725     1.19110725    -1.19110725
+    5 h                    1.0000     1.19110725    -1.19110725    -1.19110725
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.4129485392
+
+ Effective nuclear repulsion energy (a.u.)      13.4141798455
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                 Final and change from initial internal coordinates
                 --------------------------------------------------
- 
+
 
 
                                 Z-matrix (autoz)
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value       Change
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.09182    0.01282
-    2 Stretch                  1     3                       1.09182    0.01282
-    3 Stretch                  1     4                       1.09182    0.01282
-    4 Stretch                  1     5                       1.09182    0.01282
+    1 Stretch                  1     2                       1.09172    0.01272
+    2 Stretch                  1     3                       1.09172    0.01272
+    3 Stretch                  1     4                       1.09172    0.01272
+    4 Stretch                  1     5                       1.09172    0.01272
     5 Bend                     2     1     3               109.47122    0.00000
     6 Bend                     2     1     4               109.47122    0.00000
     7 Bend                     2     1     5               109.47122    0.00000
     8 Bend                     3     1     4               109.47122    0.00000
     9 Bend                     3     1     5               109.47122    0.00000
    10 Bend                     4     1     5               109.47122    0.00000
- 
+
  ==============================================================================
                                 internuclear distances
  ------------------------------------------------------------------------------
        center one      |      center two      | atomic units |       a.u.
  ------------------------------------------------------------------------------
-    2 h                |   1 c                |     2.06325  |     2.06325
-    3 h                |   1 c                |     2.06325  |     2.06325
-    4 h                |   1 c                |     2.06325  |     2.06325
-    5 h                |   1 c                |     2.06325  |     2.06325
+    2 h                |   1 c                |     2.06306  |     2.06306
+    3 h                |   1 c                |     2.06306  |     2.06306
+    4 h                |   1 c                |     2.06306  |     2.06306
+    5 h                |   1 c                |     2.06306  |     2.06306
  ------------------------------------------------------------------------------
                          number of included internuclear distances:          4
  ==============================================================================
@@ -901,28 +946,28 @@ task dft optimize
 
 
 
- Task  times  cpu:        4.6s     wall:        4.8s
- 
- 
+ Task  times  cpu:        2.5s     wall:        2.5s
+
+
                                 NWChem Input Module
                                 -------------------
- 
- 
- 
+
+
+
   Deleted DRIVER restart files 
- 
- 
- 
+
+
+
                            NWChem Geometry Optimization
                            ----------------------------
- 
- 
- 
- 
+
+
+
+
                            Methane Molecule META GGA XC
- 
- 
-  no constraints, skipping   0.000000000000000E+000
+
+
+  no constraints, skipping    0.0000000000000000     
  maximum gradient threshold         (gmax) =   0.000450
  rms gradient threshold             (grms) =   0.000300
  maximum cartesian step threshold   (xmax) =   0.001800
@@ -930,7 +975,7 @@ task dft optimize
  fixed trust radius                (trust) =   0.300000
  maximum step size to saddle      (sadstp) =   0.100000
  energy precision                  (eprec) =   5.0D-06
- maximum number of steps          (nptopt) =   20
+ maximum number of steps          (nptopt) =   40
  initial hessian option           (inhess) =    0
  line search option               (linopt) =    1
  hessian update option            (modupd) =    1
@@ -946,92 +991,107 @@ task dft optimize
           Energy Minimization
           -------------------
 
- 
+
  Names of Z-matrix variables 
     1              2              3              4              5         
     6              7              8              9             10         
- 
+
  Variables with the same non-blank name are constrained to be equal
- 
- 
+
+
  Using diagonal initial Hessian 
  Scaling for Hessian diagonals: bonds = 1.00  angles = 0.25  torsions = 0.10
 
           --------
           Step   0
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.19121659     1.19121659     1.19121659
-    3 h                    1.0000    -1.19121659    -1.19121659     1.19121659
-    4 h                    1.0000    -1.19121659     1.19121659    -1.19121659
-    5 h                    1.0000     1.19121659    -1.19121659    -1.19121659
- 
+    2 h                    1.0000     1.19110725     1.19110725     1.19110725
+    3 h                    1.0000    -1.19110725    -1.19110725     1.19110725
+    4 h                    1.0000    -1.19110725     1.19110725    -1.19110725
+    5 h                    1.0000     1.19110725    -1.19110725    -1.19110725
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.4129485392
+
+ Effective nuclear repulsion energy (a.u.)      13.4141798455
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      5.9
-   Time prior to 1st pass:      5.9
+   Time after variat. SCF:      2.5
+   Time prior to 1st pass:      2.5
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.4440588469 -5.39D+01  1.43D-03  2.27D-02     2.6
+ d= 0,ls=0.0,diis     2    -40.4453162407 -1.26D-03  1.97D-04  7.82D-04     2.7
+ d= 0,ls=0.0,diis     3    -40.4452692808  4.70D-05  1.24D-04  1.10D-03     2.7
+ d= 0,ls=0.0,diis     4    -40.4454085291 -1.39D-04  5.34D-06  2.52D-06     2.8
+ d= 0,ls=0.0,diis     5    -40.4454088405 -3.11D-07  5.60D-07  3.45D-09     2.9
+ d= 0,ls=0.0,diis     6    -40.4454088412 -6.26D-10  5.96D-08  1.69D-10     2.9
 
 
-         Total DFT energy =      -40.445914250178
-      One electron energy =      -79.748142399156
-           Coulomb energy =       32.704646390872
-          Exchange energy =       -6.503489944872
-       Correlation energy =       -0.311876836268
- Nuclear repulsion energy =       13.412948539246
+         Total DFT energy =      -40.445408841158
+      One electron energy =      -79.750643374736
+           Coulomb energy =       32.707347146091
+          Exchange energy =       -6.504463290578
+       Correlation energy =       -0.311829167415
+ Nuclear repulsion energy =       13.414179845479
 
- Numeric. integr. density =        9.999999994531
+ Numeric. integr. density =        9.999999994443
 
-     Total iterative time =      1.0s
+     Total iterative time =      0.4s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -1039,7 +1099,7 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
 
 
                          DFT ENERGY GRADIENTS
@@ -1047,16 +1107,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.191217   1.191217   1.191217   -0.003291  -0.003291  -0.003291
-   3 h      -1.191217  -1.191217   1.191217    0.003291   0.003291  -0.003291
-   4 h      -1.191217   1.191217  -1.191217    0.003291  -0.003291   0.003291
-   5 h       1.191217  -1.191217  -1.191217   -0.003291   0.003291   0.003291
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.191107   1.191107   1.191107   -0.003270  -0.003270  -0.003270
+   3 h      -1.191107  -1.191107   1.191107    0.003270   0.003270  -0.003270
+   4 h      -1.191107   1.191107  -1.191107    0.003270  -0.003270   0.003270
+   5 h       1.191107  -1.191107  -1.191107   -0.003270   0.003270   0.003270
+
+  no constraints, skipping    0.0000000000000000     
 
 @ Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
 @ ---- ---------------- -------- -------- -------- -------- -------- --------
-@    0     -40.44591425  0.0D+00  0.00570  0.00361  0.00000  0.00000      7.6
+@    0     -40.44540884  0.0D+00  0.00566  0.00358  0.00000  0.00000      3.3
                                                                     
 
 
@@ -1065,53 +1125,68 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.09182   -0.00570
-    2 Stretch                  1     3                       1.09182   -0.00570
-    3 Stretch                  1     4                       1.09182   -0.00570
-    4 Stretch                  1     5                       1.09182   -0.00570
+    1 Stretch                  1     2                       1.09172   -0.00566
+    2 Stretch                  1     3                       1.09172   -0.00566
+    3 Stretch                  1     4                       1.09172   -0.00566
+    4 Stretch                  1     5                       1.09172   -0.00566
     5 Bend                     2     1     3               109.47122   -0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
+    6 Bend                     2     1     4               109.47122   -0.00000
     7 Bend                     2     1     5               109.47122    0.00000
-    8 Bend                     3     1     4               109.47122   -0.00000
-    9 Bend                     3     1     5               109.47122    0.00000
-   10 Bend                     4     1     5               109.47122    0.00000
- 
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
- 
+    8 Bend                     3     1     4               109.47122    0.00000
+    9 Bend                     3     1     5               109.47122   -0.00000
+   10 Bend                     4     1     5               109.47122   -0.00000
+
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      7.6
-   Time prior to 1st pass:      7.6
+   Time after variat. SCF:      3.3
+   Time prior to 1st pass:      3.3
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.4455565424 -5.38D+01  1.85D-04  6.10D-04     3.4
+ d= 0,ls=0.0,diis     2    -40.4455847717 -2.82D-05  6.48D-05  7.79D-05     3.5
+ d= 0,ls=0.0,diis     3    -40.4455846444  1.27D-07  3.20D-05  8.69D-05     3.6
+ d= 0,ls=0.0,diis     4    -40.4455957529 -1.11D-05  1.14D-06  3.38D-08     3.6
+ d= 0,ls=0.0,diis     5    -40.4455957588 -5.92D-09  6.05D-08  1.34D-10     3.7
+ d= 0,ls=0.0,diis     6    -40.4455957588 -2.32D-11  4.72D-09  1.21D-13     3.7
 
 
-         Total DFT energy =      -40.446104730147
-      One electron energy =      -79.547601341265
-           Coulomb energy =       32.598350629501
-          Exchange energy =       -6.491922358278
-       Correlation energy =       -0.311363710981
- Nuclear repulsion energy =       13.306432050877
+         Total DFT energy =      -40.445595758802
+      One electron energy =      -79.551435973535
+           Coulomb energy =       32.601776709884
+          Exchange energy =       -6.492979672713
+       Correlation energy =       -0.311313412039
+ Nuclear repulsion energy =       13.308356589602
 
- Numeric. integr. density =        9.999999994908
+ Numeric. integr. density =        9.999999994812
 
-     Total iterative time =      1.0s
+     Total iterative time =      0.4s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -1119,72 +1194,72 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
  Line search: 
-     step= 1.00 grad=-3.8D-04 hess= 1.9D-04 energy=    -40.446105 mode=accept  
- new step= 1.00                   predicted energy=    -40.446105
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
+     step= 1.00 grad=-3.7D-04 hess= 1.8D-04 energy=    -40.445596 mode=accept  
+ new step= 1.00                   predicted energy=    -40.445596
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
 
           --------
           Step   1
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.20075214     1.20075214     1.20075214
-    3 h                    1.0000    -1.20075214    -1.20075214     1.20075214
-    4 h                    1.0000    -1.20075214     1.20075214    -1.20075214
-    5 h                    1.0000     1.20075214    -1.20075214    -1.20075214
- 
+    2 h                    1.0000     1.20057850     1.20057850     1.20057850
+    3 h                    1.0000    -1.20057850    -1.20057850     1.20057850
+    4 h                    1.0000    -1.20057850     1.20057850    -1.20057850
+    5 h                    1.0000     1.20057850    -1.20057850    -1.20057850
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.3064320509
+
+ Effective nuclear repulsion energy (a.u.)      13.3083565896
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
 
   The DFT is already converged 
 
-         Total DFT energy =    -40.446104730147
+         Total DFT energy =    -40.445595758802
 
 
 
@@ -1193,16 +1268,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.200752   1.200752   1.200752   -0.000064  -0.000064  -0.000064
-   3 h      -1.200752  -1.200752   1.200752    0.000064   0.000064  -0.000064
-   4 h      -1.200752   1.200752  -1.200752    0.000064  -0.000064   0.000064
-   5 h       1.200752  -1.200752  -1.200752   -0.000064   0.000064   0.000064
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.200579   1.200579   1.200579   -0.000045  -0.000045  -0.000045
+   3 h      -1.200579  -1.200579   1.200579    0.000045   0.000045  -0.000045
+   4 h      -1.200579   1.200579  -1.200579    0.000045  -0.000045   0.000045
+   5 h       1.200579  -1.200579  -1.200579   -0.000045   0.000045   0.000045
+
+  no constraints, skipping    0.0000000000000000     
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    1     -40.44610473 -1.9D-04  0.00011  0.00007  0.00853  0.00954      9.3
+@    1     -40.44559576 -1.9D-04  0.00008  0.00005  0.00847  0.00947      4.1
                                      ok       ok                    
 
 
@@ -1211,53 +1286,65 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.10056   -0.00011
-    2 Stretch                  1     3                       1.10056   -0.00011
-    3 Stretch                  1     4                       1.10056   -0.00011
-    4 Stretch                  1     5                       1.10056   -0.00011
-    5 Bend                     2     1     3               109.47122    0.00000
-    6 Bend                     2     1     4               109.47122    0.00000
-    7 Bend                     2     1     5               109.47122   -0.00000
-    8 Bend                     3     1     4               109.47122   -0.00000
-    9 Bend                     3     1     5               109.47122    0.00000
-   10 Bend                     4     1     5               109.47122   -0.00000
- 
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
- 
+    1 Stretch                  1     2                       1.10040   -0.00008
+    2 Stretch                  1     3                       1.10040   -0.00008
+    3 Stretch                  1     4                       1.10040   -0.00008
+    4 Stretch                  1     5                       1.10040   -0.00008
+    5 Bend                     2     1     3               109.47122   -0.00000
+    6 Bend                     2     1     4               109.47122   -0.00000
+    7 Bend                     2     1     5               109.47122    0.00000
+    8 Bend                     3     1     4               109.47122    0.00000
+    9 Bend                     3     1     5               109.47122   -0.00000
+   10 Bend                     4     1     5               109.47122    0.00000
+
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
   Caching 1-el integrals 
-   Time after variat. SCF:      9.3
-   Time prior to 1st pass:      9.3
+   Time after variat. SCF:      4.2
+   Time prior to 1st pass:      4.2
+ Local filesystem for scratch_dir
+ Local filesystem for scratch_dir
+
+           Memory utilization after 1st SCF pass: 
+           Heap Space remaining (MW):       25.15            25145356
+          Stack Space remaining (MW):       26.21            26213660
+
+   convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
+ ---------------- ----- ----------------- --------- --------- ---------  ------
+ d= 0,ls=0.0,diis     1    -40.4455957881 -5.38D+01  2.58D-06  1.15D-07     4.3
+ d= 0,ls=0.0,diis     2    -40.4455957934 -5.30D-09  9.18D-07  1.62D-08     4.3
+ d= 0,ls=0.0,diis     3    -40.4455957935 -8.99D-11  4.48D-07  1.70D-08     4.4
 
 
-         Total DFT energy =      -40.446104804119
-      One electron energy =      -79.543656169181
-           Coulomb energy =       32.596258398668
-          Exchange energy =       -6.491694889304
-       Correlation energy =       -0.311353542352
- Nuclear repulsion energy =       13.304341398050
+         Total DFT energy =      -40.445595793468
+      One electron energy =      -79.548921430136
+           Coulomb energy =       32.600595794510
+          Exchange energy =       -6.492847962234
+       Correlation energy =       -0.311307942917
+ Nuclear repulsion energy =       13.306885747308
 
- Numeric. integr. density =        9.999999994782
+ Numeric. integr. density =        9.999999994834
 
-     Total iterative time =      0.9s
+     Total iterative time =      0.2s
 
 
- 
+
                   Occupations of the irreducible representations
                   ----------------------------------------------
- 
+
                      irrep           alpha         beta
                      --------     --------     --------
                      a1                2.0          2.0
@@ -1265,72 +1352,72 @@ task dft optimize
                      e                 0.0          0.0
                      t1                0.0          0.0
                      t2                3.0          3.0
- 
+
  Line search: 
-     step= 1.00 grad=-1.4D-07 hess= 7.1D-08 energy=    -40.446105 mode=accept  
- new step= 1.00                   predicted energy=    -40.446105
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
-  no constraints, skipping   0.000000000000000E+000
+     step= 1.00 grad=-7.2D-08 hess= 3.7D-08 energy=    -40.445596 mode=accept  
+ new step= 1.00                   predicted energy=    -40.445596
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
+  no constraints, skipping    0.0000000000000000     
 
           --------
           Step   2
           --------
- 
- 
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.20094083     1.20094083     1.20094083
-    3 h                    1.0000    -1.20094083    -1.20094083     1.20094083
-    4 h                    1.0000    -1.20094083     1.20094083    -1.20094083
-    5 h                    1.0000     1.20094083    -1.20094083    -1.20094083
- 
+    2 h                    1.0000     1.20071120     1.20071120     1.20071120
+    3 h                    1.0000    -1.20071120    -1.20071120     1.20071120
+    4 h                    1.0000    -1.20071120     1.20071120    -1.20071120
+    5 h                    1.0000     1.20071120    -1.20071120    -1.20071120
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.3043413980
+
+ Effective nuclear repulsion energy (a.u.)      13.3068857473
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                                  NWChem DFT Module
                                  -----------------
- 
- 
+
+
                            Methane Molecule META GGA XC
- 
- 
- 
+
+
+
 
   The DFT is already converged 
 
-         Total DFT energy =    -40.446104804119
+         Total DFT energy =    -40.445595793468
 
 
 
@@ -1339,16 +1426,16 @@ task dft optimize
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 c       0.000000   0.000000   0.000000    0.000000   0.000000   0.000000
-   2 h       1.200941   1.200941   1.200941   -0.000002  -0.000002  -0.000002
-   3 h      -1.200941  -1.200941   1.200941    0.000002   0.000002  -0.000002
-   4 h      -1.200941   1.200941  -1.200941    0.000002  -0.000002   0.000002
-   5 h       1.200941  -1.200941  -1.200941   -0.000002   0.000002   0.000002
- 
-  no constraints, skipping   0.000000000000000E+000
+   2 h       1.200711   1.200711   1.200711   -0.000001  -0.000001  -0.000001
+   3 h      -1.200711  -1.200711   1.200711    0.000001   0.000001  -0.000001
+   4 h      -1.200711   1.200711  -1.200711    0.000001  -0.000001   0.000001
+   5 h       1.200711  -1.200711  -1.200711   -0.000001   0.000001   0.000001
+
+  no constraints, skipping    0.0000000000000000     
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    2     -40.44610480 -7.4D-08  0.00000  0.00000  0.00017  0.00019     10.8
+@    2     -40.44559579 -3.5D-08  0.00000  0.00000  0.00012  0.00013      4.8
                                      ok       ok       ok       ok  
 
 
@@ -1357,20 +1444,20 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.10074   -0.00000
-    2 Stretch                  1     3                       1.10074   -0.00000
-    3 Stretch                  1     4                       1.10074   -0.00000
-    4 Stretch                  1     5                       1.10074   -0.00000
+    1 Stretch                  1     2                       1.10053   -0.00000
+    2 Stretch                  1     3                       1.10053   -0.00000
+    3 Stretch                  1     4                       1.10053   -0.00000
+    4 Stretch                  1     5                       1.10053   -0.00000
     5 Bend                     2     1     3               109.47122    0.00000
     6 Bend                     2     1     4               109.47122   -0.00000
-    7 Bend                     2     1     5               109.47122    0.00000
-    8 Bend                     3     1     4               109.47122    0.00000
+    7 Bend                     2     1     5               109.47122   -0.00000
+    8 Bend                     3     1     4               109.47122   -0.00000
     9 Bend                     3     1     5               109.47122   -0.00000
    10 Bend                     4     1     5               109.47122    0.00000
- 
+
 
       ----------------------
       Optimization converged
@@ -1379,7 +1466,7 @@ task dft optimize
 
   Step       Energy      Delta E   Gmax     Grms     Xrms     Xmax   Walltime
   ---- ---------------- -------- -------- -------- -------- -------- --------
-@    2     -40.44610480 -7.4D-08  0.00000  0.00000  0.00017  0.00019     10.8
+@    2     -40.44559579 -3.5D-08  0.00000  0.00000  0.00012  0.00013      4.8
                                      ok       ok       ok       ok  
 
 
@@ -1388,95 +1475,95 @@ task dft optimize
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value     Gradient
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.10074   -0.00000
-    2 Stretch                  1     3                       1.10074   -0.00000
-    3 Stretch                  1     4                       1.10074   -0.00000
-    4 Stretch                  1     5                       1.10074   -0.00000
+    1 Stretch                  1     2                       1.10053   -0.00000
+    2 Stretch                  1     3                       1.10053   -0.00000
+    3 Stretch                  1     4                       1.10053   -0.00000
+    4 Stretch                  1     5                       1.10053   -0.00000
     5 Bend                     2     1     3               109.47122    0.00000
     6 Bend                     2     1     4               109.47122   -0.00000
-    7 Bend                     2     1     5               109.47122    0.00000
-    8 Bend                     3     1     4               109.47122    0.00000
+    7 Bend                     2     1     5               109.47122   -0.00000
+    8 Bend                     3     1     4               109.47122   -0.00000
     9 Bend                     3     1     5               109.47122   -0.00000
    10 Bend                     4     1     5               109.47122    0.00000
- 
- 
- 
+
+
+
                          Geometry "geometry" -> "geometry"
                          ---------------------------------
- 
+
  Output coordinates in a.u. (scale by  1.000000000 to convert to a.u.)
- 
+
   No.       Tag          Charge          X              Y              Z
  ---- ---------------- ---------- -------------- -------------- --------------
     1 c                    6.0000     0.00000000     0.00000000     0.00000000
-    2 h                    1.0000     1.20094083     1.20094083     1.20094083
-    3 h                    1.0000    -1.20094083    -1.20094083     1.20094083
-    4 h                    1.0000    -1.20094083     1.20094083    -1.20094083
-    5 h                    1.0000     1.20094083    -1.20094083    -1.20094083
- 
+    2 h                    1.0000     1.20071120     1.20071120     1.20071120
+    3 h                    1.0000    -1.20071120    -1.20071120     1.20071120
+    4 h                    1.0000    -1.20071120     1.20071120    -1.20071120
+    5 h                    1.0000     1.20071120    -1.20071120    -1.20071120
+
       Atomic Mass 
       ----------- 
- 
+
       c                 12.000000
       h                  1.007825
- 
 
- Effective nuclear repulsion energy (a.u.)      13.3043413980
+
+ Effective nuclear repulsion energy (a.u.)      13.3068857473
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
      0.0000000000     0.0000000000     0.0000000000
- 
+
       Symmetry information
       --------------------
- 
+
  Group name              Td       
  Group number             42
  Group order              24
  No. of unique centers     2
- 
+
       Symmetry unique atoms
- 
+
      1    2
- 
- 
+
+
                 Final and change from initial internal coordinates
                 --------------------------------------------------
- 
+
 
 
                                 Z-matrix (autoz)
                                 -------- 
 
  Units are Angstrom for bonds and degrees for angles
- 
+
       Type          Name      I     J     K     L     M      Value       Change
       ----------- --------  ----- ----- ----- ----- ----- ---------- ----------
-    1 Stretch                  1     2                       1.10074    0.00891
-    2 Stretch                  1     3                       1.10074    0.00891
-    3 Stretch                  1     4                       1.10074    0.00891
-    4 Stretch                  1     5                       1.10074    0.00891
+    1 Stretch                  1     2                       1.10053    0.00880
+    2 Stretch                  1     3                       1.10053    0.00880
+    3 Stretch                  1     4                       1.10053    0.00880
+    4 Stretch                  1     5                       1.10053    0.00880
     5 Bend                     2     1     3               109.47122    0.00000
     6 Bend                     2     1     4               109.47122    0.00000
     7 Bend                     2     1     5               109.47122    0.00000
     8 Bend                     3     1     4               109.47122    0.00000
     9 Bend                     3     1     5               109.47122    0.00000
    10 Bend                     4     1     5               109.47122    0.00000
- 
+
  ==============================================================================
                                 internuclear distances
  ------------------------------------------------------------------------------
        center one      |      center two      | atomic units |       a.u.
  ------------------------------------------------------------------------------
-    2 h                |   1 c                |     2.08009  |     2.08009
-    3 h                |   1 c                |     2.08009  |     2.08009
-    4 h                |   1 c                |     2.08009  |     2.08009
-    5 h                |   1 c                |     2.08009  |     2.08009
+    2 h                |   1 c                |     2.07969  |     2.07969
+    3 h                |   1 c                |     2.07969  |     2.07969
+    4 h                |   1 c                |     2.07969  |     2.07969
+    5 h                |   1 c                |     2.07969  |     2.07969
  ------------------------------------------------------------------------------
                          number of included internuclear distances:          4
  ==============================================================================
@@ -1501,29 +1588,18 @@ task dft optimize
 
 
 
- Task  times  cpu:        4.8s     wall:        5.0s
- 
- 
+ Task  times  cpu:        2.3s     wall:        2.3s
+
+
                                 NWChem Input Module
                                 -------------------
- 
- 
+
+
  Summary of allocated global arrays
 -----------------------------------
   No active global arrays
 
 
-
-                         GA Statistics for process    0
-                         ------------------------------
-
-       create   destroy   get      put      acc     scatter   gather  read&inc
-calls: 1106     1106     1.88e+05 1.16e+04 2.38e+04    0        0     2406     
-number of processes/call 1.00e+00 1.01e+00 1.02e+00 0.00e+00 0.00e+00
-bytes total:             2.62e+08 8.56e+07 1.69e+08 0.00e+00 0.00e+00 1.92e+04
-bytes remote:            3.23e+07 9.30e+06 1.97e+07 0.00e+00 0.00e+00 0.00e+00
-Max memory consumed for GA by this process: 4216608 bytes
- 
 MA_summarize_allocated_blocks: starting scan ...
 MA_summarize_allocated_blocks: scan completed: 0 heap blocks, 0 stack blocks
 MA usage statistics:
@@ -1532,45 +1608,65 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        25	        55
+	maximum number of blocks	        25	        58
 	current total bytes		         0	         0
-	maximum total bytes		  12483552	  42536680
-	maximum total K-bytes		     12484	     42537
-	maximum total M-bytes		        13	        43
- 
- 
+	maximum total bytes		   8551264	  42469544
+	maximum total K-bytes		      8552	     42470
+	maximum total M-bytes		         9	        43
+
+
                                      CITATION
                                      --------
                 Please cite the following reference when publishing
                            results obtained with NWChem:
- 
-                 M. Valiev, E.J. Bylaska, N. Govind, K. Kowalski,
-              T.P. Straatsma, H.J.J. van Dam, D. Wang, J. Nieplocha,
-                        E. Apra, T.L. Windus, W.A. de Jong
-                 "NWChem: a comprehensive and scalable open-source
-                  solution for large scale molecular simulations"
-                      Comput. Phys. Commun. 181, 1477 (2010)
-                           doi:10.1016/j.cpc.2010.04.018
- 
+
+          E. Apra, E. J. Bylaska, W. A. de Jong, N. Govind, K. Kowalski,
+       T. P. Straatsma, M. Valiev, H. J. J. van Dam, Y. Alexeev, J. Anchell,
+       V. Anisimov, F. W. Aquino, R. Atta-Fynn, J. Autschbach, N. P. Bauman,
+     J. C. Becca, D. E. Bernholdt, K. Bhaskaran-Nair, S. Bogatko, P. Borowski,
+         J. Boschen, J. Brabec, A. Bruner, E. Cauet, Y. Chen, G. N. Chuev,
+      C. J. Cramer, J. Daily, M. J. O. Deegan, T. H. Dunning Jr., M. Dupuis,
+   K. G. Dyall, G. I. Fann, S. A. Fischer, A. Fonari, H. Fruchtl, L. Gagliardi,
+      J. Garza, N. Gawande, S. Ghosh, K. Glaesemann, A. W. Gotz, J. Hammond,
+       V. Helms, E. D. Hermes, K. Hirao, S. Hirata, M. Jacquelin, L. Jensen,
+   B. G. Johnson, H. Jonsson, R. A. Kendall, M. Klemm, R. Kobayashi, V. Konkov,
+      S. Krishnamoorthy, M. Krishnan, Z. Lin, R. D. Lins, R. J. Littlefield,
+      A. J. Logsdail, K. Lopata, W. Ma, A. V. Marenich, J. Martin del Campo,
+   D. Mejia-Rodriguez, J. E. Moore, J. M. Mullin, T. Nakajima, D. R. Nascimento,
+    J. A. Nichols, P. J. Nichols, J. Nieplocha, A. Otero-de-la-Roza, B. Palmer,
+    A. Panyala, T. Pirojsirikul, B. Peng, R. Peverati, J. Pittner, L. Pollack,
+   R. M. Richard, P. Sadayappan, G. C. Schatz, W. A. Shelton, D. W. Silverstein,
+   D. M. A. Smith, T. A. Soares, D. Song, M. Swart, H. L. Taylor, G. S. Thomas,
+            V. Tipparaju, D. G. Truhlar, K. Tsemekhman, T. Van Voorhis,
+      A. Vazquez-Mayagoitia, P. Verma, O. Villa, A. Vishnu, K. D. Vogiatzis,
+        D. Wang, J. H. Weare, M. J. Williamson, T. L. Windus, K. Wolinski,
+        A. T. Wong, Q. Wu, C. Yang, Q. Yu, M. Zacharias, Z. Zhang, Y. Zhao,
+                                and R. J. Harrison
+                        "NWChem: Past, present, and future
+                         J. Chem. Phys. 152, 184102 (2020)
+                               doi:10.1063/5.0004997
+
                                       AUTHORS
                                       -------
-          E. Apra, E. J. Bylaska, W. A. de Jong, N. Govind, K. Kowalski,
-       T. P. Straatsma, M. Valiev, H. J. J. van Dam, D. Wang, T. L. Windus,
-        J. Hammond, J. Autschbach, K. Bhaskaran-Nair, J. Brabec, K. Lopata,
-       S. A. Fischer, S. Krishnamoorthy, W. Ma, M. Klemm, O. Villa, Y. Chen,
-    V. Anisimov, F. Aquino, S. Hirata, M. T. Hackler, V. Konjkov, T. Risthaus,
-       M. Malagoli, A. Marenich, A. Otero-de-la-Roza, J. Mullin, P. Nichols,
-      R. Peverati, J. Pittner, Y. Zhao, P.-D. Fan, A. Fonari, M. Williamson,
-      R. J. Harrison, J. R. Rehr, M. Dupuis, D. Silverstein, D. M. A. Smith,
-            J. Nieplocha, V. Tipparaju, M. Krishnan, B. E. Van Kuiken,
-        A. Vazquez-Mayagoitia, L. Jensen, M. Swart, Q. Wu, T. Van Voorhis,
-     A. A. Auer, M. Nooijen, L. D. Crosby, E. Brown, G. Cisneros, G. I. Fann,
-   H. Fruchtl, J. Garza, K. Hirao, R. A. Kendall, J. A. Nichols, K. Tsemekhman,
-    K. Wolinski, J. Anchell, D. E. Bernholdt, P. Borowski, T. Clark, D. Clerc,
-   H. Dachsel, M. J. O. Deegan, K. Dyall, D. Elwood, E. Glendening, M. Gutowski,
-   A. C. Hess, J. Jaffe, B. G. Johnson, J. Ju, R. Kobayashi, R. Kutteh, Z. Lin,
+        E. Apra, E. J. Bylaska, N. Govind, K. Kowalski, D. Mejia-Rodriguez,
+        N. P. Bauman, A. Panyala, R. J. Harrison, M. Valiev, W. A. de Jong,
+       T. P. Straatsma, H. J. J. van Dam, D. Wang, T. L. Windus, J. Hammond,
+     J. Autschbach, R. de P. Soares, A. Kunitsa, K. Bhaskaran-Nair, J. Brabec,
+      K. Lopata, S. A. Fischer, S. Krishnamoorthy, M. Jacquelin, R. Goswami,
+       A. Woods, W. Ma, M. Klemm, O. Villa, Y. Chen, V. Anisimov, F. Aquino,
+     S. Hirata, M. T. Hackler, E. Hermes, L. Jensen, J. E. Moore, J. C. Becca,
+      V. Konjkov, T. Risthaus, M. Malagoli, A. Marenich, A. Otero-de-la-Roza,
+        J. Mullin, P. Nichols, R. Peverati, J. Pittner, Y. Zhao, P.-D. Fan,
+        A. Fonari, M. J. Williamson, J. R. Rehr, M. Dupuis, D. Silverstein,
+    D. M. A. Smith, J. Nieplocha, V. Tipparaju, M. Krishnan, B. E. Van Kuiken,
+        A. Vazquez-Mayagoitia, M. Swart, Q. Wu, T. Van Voorhis, A. A. Auer,
+     M. Nooijen, L. D. Crosby, E. Brown, G. Cisneros, G. I. Fann, H. Fruchtl,
+   J. Garza, K. Hirao, R. A. Kendall, J. A. Nichols, K. Tsemekhman, K. Wolinski,
+     J. Anchell, D. E. Bernholdt, P. Borowski, T. Clark, D. Clerc, H. Dachsel,
+   M. J. O. Deegan, K. Dyall, D. Elwood, E. Glendening, M. Gutowski, A. C. Hess,
+         J. Jaffe, B. G. Johnson, J. Ju, R. Kobayashi, R. Kutteh, Z. Lin,
    R. Littlefield, X. Long, B. Meng, T. Nakajima, S. Niu, L. Pollack, M. Rosing,
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:        9.4s     wall:       10.9s
+ Total times  cpu:        4.8s     wall:        4.8s
