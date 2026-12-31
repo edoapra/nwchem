@@ -2,7 +2,7 @@ echo
 start tagbug
 
 title "tag matching check with ECPs"
-basis noprint
+basis noprint oldlib
   Ca      library "lanl2dz ecp"
   F       library "6-31g"
   H       library "sto-3g"
@@ -19,7 +19,7 @@ end
 scf;noprint "final vectors analysis";end
 task scf gradient
 unset scf*
-basis noprint
+basis noprint oldlib
   Ca      library "lanl2dz ecp"
   F       library "6-31g"
   H       library "sto-3g"

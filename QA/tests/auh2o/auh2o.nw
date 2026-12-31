@@ -16,7 +16,7 @@ H       0.125560    2.461223   -0.856506
 H      -0.776831    2.461225    0.411874
 end
 
-basis  spherical 
+basis  spherical oldlib
   Au library LANL2DZ_ECP
   H  library 6-31g
   O  library 6-31g

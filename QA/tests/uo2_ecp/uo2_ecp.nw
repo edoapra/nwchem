@@ -14,7 +14,7 @@ geometry uo2 units angstrom
  O     .00000000      .00000000     1.65082173
 end
 
-basis spherical
+basis spherical oldlib
  O library aug-cc-pvdz
  U library lanl2dz_ecp
 end
@@ -40,7 +40,7 @@ set tng:5pt t
 task scf gradient
 task scf gradient numerical
 
-basis spherical
+basis spherical oldlib
  O library aug-cc-pvdz
  U library crenbl_ecp
 end
