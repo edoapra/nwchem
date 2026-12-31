@@ -7,7 +7,7 @@ symmetry c1
  Be 0 0  0
 end
 
-basis spherical
+basis spherical oldlib
  * library cc-pVTZ
 end
 
