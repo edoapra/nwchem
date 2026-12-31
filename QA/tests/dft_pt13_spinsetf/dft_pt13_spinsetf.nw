@@ -11,7 +11,7 @@ basis "ao basis" spherical
 * library def2-svp
 end
 
-basis "cd basis" spherical
+basis "cd basis" spherical  oldlib
 * library "weigend coulomb fitting"
 end
 

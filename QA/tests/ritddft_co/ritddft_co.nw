@@ -9,7 +9,7 @@ END
 BASIS  
  * library aug-cc-pVDZ  
 END  
-basis "cd basis" spherical
+basis "cd basis" spherical oldlib
  * library cc-pvdz-ri
  * library aug-cc-pvdz-ri_diffuse
 end
