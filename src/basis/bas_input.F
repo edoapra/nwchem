@@ -232,7 +232,6 @@ c oldlib: use libraries
 c
 01500    continue
          oldlib=.true.
-         ospherical = .false.
          mydir='libraries'
          goto 10
 c
