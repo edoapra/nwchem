@@ -534,7 +534,7 @@ c
       endif
       bas_set_upcase = .true.
       end
-      
+
       logical function bas_set_old(basisin, oldlib)
       implicit none
 #include "nwc_const.fh"
@@ -566,14 +566,14 @@ c
 #include "basdeclsP.fh"
 c
       integer basisin      ! [input] basis get handle
-      logical oldlib ! [output] 
+      logical oldlib ! [output]
 c
       integer basis
 c
       bas_get_old = .false.
 c
       basis = basisin + BASIS_HANDLE_OFFSET
-      if (infbs_head(head_old,basis).eq.1) then 
+      if (infbs_head(head_old,basis).eq.1) then
         oldlib = .true.
       else
         oldlib = .false.

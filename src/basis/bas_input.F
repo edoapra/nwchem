@@ -651,7 +651,7 @@ c
       endif
 c
       if (standard .ne. ' ') then
-         write(6,*) ' 000: calling bas_tag_lib'
+cdbg         write(6,*) ' 000: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag, tag_in_lib, standard,
      $        filename, oshell_is_rel, star_details, oldlib)
          goto 10
@@ -1096,10 +1096,10 @@ c
 c
 c     Open the library file and try to locate the basis
 c
-      if (filename .eq. ' ') filename = 'library'
+cdbg      if (filename .eq. ' ') filename = 'library'
       write(6,*) 'open: using filestring ',filestring
       open(33, file=filestring, status='old', err=1000)
-      write(6,*) 'opened: using filestring ',filestring
+cdbg      write(6,*) 'opened: using filestring ',filestring
 
       call inp_save_state()     ! Save state for unit 5.
 
@@ -1188,10 +1188,10 @@ c
       if (.not.inp_compare(.false., 'h', string(1:1))) then
 #endif
       if(read_sphere.and.(.not.oldlib)) then
-      write(6,*) ' read_sphere TRUE & fn',trim(filename)
-      write(6,*) ' read_sphere TRUE & oldlib',oldlib
+cdbg      write(6,*) ' read_sphere TRUE & fn',trim(filename)
+cdbg      write(6,*) ' read_sphere TRUE & oldlib',oldlib
          if (inp_compare(.false., 'spherical', field)) then
-      write(6,*) ' read_sphere TRUE setting spherical T'
+cdbg      write(6,*) ' read_sphere TRUE setting spherical T'
             if (.not. bas_set_spherical(basis, .true.))
      &           call errquit
      &           (' bas_set_spherical failed ',911, BASIS_ERR)
@@ -1696,7 +1696,7 @@ c     force spherical basis
 
 c     loop over atom types
       do i=1,ntypes
-         write(6,*) ' 111: calling bas_tag_lib'
+cdbg         write(6,*) ' 111: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag(i), tag(i),
      $        librname,
      $        user_library_name, oshell_is_rel, star_details,
