@@ -66,8 +66,9 @@ c::local
       logical oIs_ecp, oIs_so, oIs_rel
       integer ind, basis
       logical bas_add_ucnt_init, bas_set_spherical, bas_add_ucnt_tidy,
-     B     bas_set_upcase
-      external bas_add_ucnt_init, bas_set_spherical,bas_set_upcase
+     B     bas_set_upcase, bas_set_old
+      external bas_add_ucnt_init, bas_set_spherical,bas_set_upcase,
+     B     bas_set_old
       data opts /
      &    'spherical', 'cartesian', 'segment', 'nosegment', 'library',
      &    'file',      'print',     'noprint', 'ecpset',    'soset',
@@ -231,6 +232,7 @@ c oldlib: use libraries
 c
 01500    continue
          oldlib=.true.
+         ospherical = .false.
          mydir='libraries'
          goto 10
 c
@@ -292,6 +294,9 @@ c
       if (.not. bas_set_spherical(basis, ospherical))
      &      call errquit
      &      (' bas_set_spherical failed ',911, BASIS_ERR)
+      if (.not. bas_set_old(basis, oldlib))
+     &      call errquit
+     &      (' bas_set_old failed ',911, BASIS_ERR)
       if (.not. bas_set_upcase(basis, oupcase))
      &      call errquit
      &      (' bas_set_spherical failed ',911, BASIS_ERR)
@@ -647,6 +652,7 @@ c
       endif
 c
       if (standard .ne. ' ') then
+         write(6,*) ' 000: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag, tag_in_lib, standard,
      $        filename, oshell_is_rel, star_details, oldlib)
          goto 10
@@ -1182,8 +1188,11 @@ c     since they do assign spherical when the other elements are cartesian
 c
       if (.not.inp_compare(.false., 'h', string(1:1))) then
 #endif
-      if(read_sphere) then
+      if(read_sphere.and.(.not.oldlib)) then
+      write(6,*) ' read_sphere TRUE & fn',trim(filename)
+      write(6,*) ' read_sphere TRUE & oldlib',oldlib
          if (inp_compare(.false., 'spherical', field)) then
+      write(6,*) ' read_sphere TRUE setting spherical T'
             if (.not. bas_set_spherical(basis, .true.))
      &           call errquit
      &           (' bas_set_spherical failed ',911, BASIS_ERR)
@@ -1540,7 +1549,7 @@ c     append .bse
      &      bs_trans(basis)(1:len_bs_trans(basis))//'"'
       endif
 *
-* add spherical or cartesean tag
+* add spherical or cartesian tag
 *
       mylen = inp_strlen(myline)
       if (bas_spherical(basis)) then
@@ -1688,6 +1697,7 @@ c     force spherical basis
 
 c     loop over atom types
       do i=1,ntypes
+         write(6,*) ' 111: calling bas_tag_lib'
          call bas_tag_lib(basis, osegment, tag(i), tag(i),
      $        librname,
      $        user_library_name, oshell_is_rel, star_details,

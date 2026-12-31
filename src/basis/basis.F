@@ -1041,6 +1041,9 @@ c:: local
       integer istart, iexcpt, ilen, junique
       integer i_array,l_array
       logical oIsexcept
+      logical oldlib
+      logical bas_get_old
+      external bas_get_old
       character*16 tag_to_add, tag_in_lib
 c:: statement functions
 #include "bas_exndcf.fh"
@@ -1288,10 +1291,14 @@ c
               if (.not. oIsexcept) then
                  tag_in_lib = star_in_lib(istar)
                  if (inp_contains(.true.,'*',star_in_lib(istar),ilen))
-     &              tag_in_lib = tag_to_add
+     &                tag_in_lib = tag_to_add
+      if (.not. bas_get_old(basisin, oldlib))
+     &      call errquit
+     &                (' bas_get_old failed ',911, BASIS_ERR)
+      write(6,*)' basis: oldlib ',oldlib
                  call bas_tag_lib(basisin,star_segment,tag_to_add, 
      &                tag_in_lib, star_bas_typ(istar), star_file(istar), 
-     &                star_rel(istar),star_details, .false.)
+     &                star_rel(istar),star_details, oldlib)
               endif
 00011         continue
            enddo

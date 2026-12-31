@@ -534,3 +534,49 @@ c
       endif
       bas_set_upcase = .true.
       end
+      
+      logical function bas_set_old(basisin, oldlib)
+      implicit none
+#include "nwc_const.fh"
+#include "basP.fh"
+#include "basdeclsP.fh"
+c
+      integer basisin    ! [input] basis set handle
+      logical oldlib ! [input] logical for spherical setting
+c
+      integer basis
+c
+      bas_set_old = .false.
+c
+      basis = basisin + BASIS_HANDLE_OFFSET
+      if (oldlib) then
+        infbs_head(HEAD_OLD,basis) = 1
+        bas_old(basis) = .true.
+      else
+        infbs_head(HEAD_OLD,basis) = 0
+        bas_old(basis) = .false.
+      endif
+      bas_set_old = .true.
+      end
+*.....................................................................
+      logical function bas_get_old(basisin, oldlib)
+      implicit none
+#include "nwc_const.fh"
+#include "basP.fh"
+#include "basdeclsP.fh"
+c
+      integer basisin      ! [input] basis get handle
+      logical oldlib ! [output] 
+c
+      integer basis
+c
+      bas_get_old = .false.
+c
+      basis = basisin + BASIS_HANDLE_OFFSET
+      if (infbs_head(head_old,basis).eq.1) then 
+        oldlib = .true.
+      else
+        oldlib = .false.
+      endif
+      bas_get_old = .true.
+      end

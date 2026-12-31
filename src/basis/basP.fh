@@ -113,7 +113,7 @@ c
 c The more appropriate "basis" data structure is as follows:
 c  Character*256 bs_name             ! as "mo basis" 
 c  Character*16 tags(num_tags)       ! character string of tags 
-c  Integer infbs_head(7)             ! header information
+c  Integer infbs_head(8)             ! header information
 c           ! 1 = num_tags           ! num of tags in basis
 c           ! 2 = num_cont_total     ! num of conts in basis
 c           ! 3 = num_prim_total     ! num of prims(ex) in basis
@@ -121,6 +121,7 @@ c           ! 4 = num_coeff_total    ! num of coeffs in basis
 c           ! 5 = ex_off             ! next ptr in exndcf array
 c           ! 6 = spherical          ! yes/no  1/0
 c           ! 7 = ECP_basis          ! yes/no  1/0
+c           ! 7 = old          ! yes/no  1/0
 c  Integer infbs_tags(7,num_tags)      
 c           ! 1 = num_cont   ! Num of conts on tag
 c           ! 2 = nprim_tag  ! Num of prim exponents on tag
@@ -158,7 +159,7 @@ c The above data structure now must handle multiple basis sets.
 c The "multiple basis set" data structure is as follows:
 c  Character*256 bs_name(nbasis)       ! as "mo basis" 
 c  Character*16 tags(num_tags,nbasis)  ! character string of tags 
-c  Integer infbs_head(7,nbasis)
+c  Integer infbs_head(8,nbasis)
 c           ! 1 = num_tags             ! num of tags in basis
 c           ! 2 = num_cont_total       ! num of conts in basis
 c           ! 3 = num_prim_total       ! num of prims(ex) in basis
@@ -166,6 +167,7 @@ c           ! 4 = num_coeff_total      ! num of coeffs in basis
 c           ! 5 = ex_off               ! next ptr in exndcf array
 c           ! 6 = spherical            ! yes/no  1/0 
 c           ! 7 = ECP_basis            ! yes/no  1/0
+c           ! 8 = old                  ! yes/no  1/0
 c  Integer infbs_tags(7,num_tags,nbasis)      
 c           ! 1 = num_cont_tag         ! Num of conts on tag
 c           ! 2 = nprim_tag            ! Num of prim exponents on tag
@@ -218,7 +220,7 @@ c.. static dimension information for common blocks
 c
 c leading dimensions of compressed arrays
       integer ndbs_tags, ndbs_ucont, ndbs_head
-      parameter(ndbs_tags=7, ndbs_ucont=9, ndbs_head=7)
+      parameter(ndbs_tags=7, ndbs_ucont=9, ndbs_head=8)
 c.. stored structures
       character*256 bs_name
       character*16  bs_tags
@@ -234,6 +236,7 @@ c.. incore structures
       integer bas_nassoc
       logical bsactive 
       logical bas_spherical
+      logical bas_old
       logical bas_upcase
       logical bas_any_gc
       logical bas_any_sp_shell
@@ -258,6 +261,7 @@ c......... above for each basis is stored ... below is in-core
      &       len_bs_rtdb(nbasis_rtdb_mx),
      &       bsactive(nbasis_bsmx),
      &       bas_spherical(nbasis_bsmx),
+     &       bas_old(nbasis_bsmx),
      &       bas_any_gc(nbasis_bsmx),
      &       bas_any_sp_shell(nbasis_bsmx),
      L	     bas_upcase(nbasis_bsmx),
