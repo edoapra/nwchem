@@ -47,7 +47,7 @@ end
 title "case t21 --- Default DFT (energy) with Becke '88 and Perdew '91"
 task dft energy
 
-basis "xc basis" 
+basis "xc basis" oldlib
   o library "DGauss A1 DFT Exchange Fitting"
   c library "DGauss A1 DFT Exchange Fitting"
  fe library "DGauss A1 DFT Exchange Fitting"
