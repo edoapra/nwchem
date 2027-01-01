@@ -88,9 +88,9 @@ task scf
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:38:15 2026
+    date            = Thu Dec 31 16:05:48 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -338,8 +338,6 @@ task scf
  *                           6-31G                    on all atoms 
 
 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvqz                                                                                                                                                                                            
 
 
  Summary of "atoms_bq" -> "" (spherical)
@@ -351,22 +349,6 @@ task scf
  *                           6-31G                    on all atoms 
 
 
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
                       Basis "ao basis" -> "atoms_only" (spherical)
                       -----
   H (Hydrogen)
@@ -476,7 +458,7 @@ task scf
 
  Integral file          = ./cosmo_h2o_bq_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74074
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -652,7 +634,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      L   x y z        total         open         nuclear
      -   - - -        -----         ----         -------
-     0   0 0 0     -0.000000      0.000000     10.000000
+     0   0 0 0      0.000000      0.000000     10.000000
 
      1   1 0 0      0.571063      0.000000     -8.781557
      1   0 1 0      0.754958      0.000000    -29.485395
@@ -676,22 +658,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                                 -------------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
                                  NWChem SCF Module
                                  -----------------
 
@@ -746,7 +712,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./cosmo_h2o_bq_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74074
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -942,22 +908,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                                 -------------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31g                                                                                                                                                                                              
                       Basis "ao basis" -> "atoms_bq" (spherical)
                       -----
   bQ
@@ -1070,7 +1020,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
 
- Forming initial guess at       0.0s
+ Forming initial guess at       0.1s
 
 
  !! nbf/nmo/basis-name mismatch 
@@ -1120,7 +1070,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./cosmo_h2o_bq_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      7        Max. records in file   =  74074
+ Max. records in memory =      7        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1146,7 +1096,7 @@ File balance: exchanges=     4  moved=     0  time=   0.0
       Two-electron energy =     37.768463437320
  Nuclear repulsion energy =      9.166975702864
 
-        Time for solution =      0.0s
+        Time for solution =      0.1s
 
 
              Final eigenvalues

@@ -82,9 +82,9 @@ task dft energy
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:40:08 2026
+    date            = Thu Dec 31 16:06:01 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -264,30 +264,6 @@ task dft energy
                                  -----------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   H (Hydrogen)
@@ -528,7 +504,7 @@ task dft energy
 
  Integral file          = ./CH3OH2pWat_SMD_M062X.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74070
+ Max. records in memory =      5        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -541,7 +517,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./CH3OH2pWat_SMD_M062X.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =     14        Max. recs in file   =    395016
+ Max. records in memory =     14        Max. recs in file   =    393952
 
 
            Memory utilization after 1st SCF pass: 
@@ -551,9 +527,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
      COSMO gas phase
- d= 0,ls=0.0,diis     1   -115.8180419670 -1.61D+02  2.45D-02  1.44D+00     0.1
- d= 0,ls=0.0,diis     2   -115.8213284585 -3.29D-03  1.28D-02  1.45D+00     0.2
- d= 0,ls=0.0,diis     3   -115.9509135060 -1.30D-01  1.46D-03  9.55D-03     0.2
+ d= 0,ls=0.0,diis     1   -115.8180419668 -1.61D+02  2.45D-02  1.44D+00     0.1
+ d= 0,ls=0.0,diis     2   -115.8213284583 -3.29D-03  1.28D-02  1.45D+00     0.2
+ d= 0,ls=0.0,diis     3   -115.9509135060 -1.30D-01  1.46D-03  9.55D-03     0.3
  d= 0,ls=0.0,diis     4   -115.9517848330 -8.71D-04  4.73D-04  1.32D-03     0.3
  d= 0,ls=0.0,diis     5   -115.9519424091 -1.58D-04  4.44D-05  8.41D-06     0.4
   Resetting Diis
@@ -567,12 +543,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
      COSMO solvation phase
- d= 0,ls=0.0,diis     1   -116.0764325470 -1.24D-01  2.77D-03  5.68D-03     0.5
- d= 0,ls=0.0,diis     2   -116.0777809499 -1.35D-03  6.63D-04  3.15D-04     0.6
+ d= 0,ls=0.0,diis     1   -116.0764325470 -1.24D-01  2.77D-03  5.68D-03     0.6
+ d= 0,ls=0.0,diis     2   -116.0777809499 -1.35D-03  6.63D-04  3.15D-04     0.7
  d= 0,ls=0.0,diis     3   -116.0778430127 -6.21D-05  2.15D-04  5.05D-05     0.7
- d= 0,ls=0.0,diis     4   -116.0778441154 -1.10D-06  6.38D-05  2.14D-05     0.7
- d= 0,ls=0.0,diis     5   -116.0778460101 -1.89D-06  1.34D-05  2.28D-07     0.8
- d= 0,ls=0.0,diis     6   -116.0778460766 -6.64D-08  2.61D-06  3.35D-08     0.9
+ d= 0,ls=0.0,diis     4   -116.0778441154 -1.10D-06  6.38D-05  2.14D-05     0.8
+ d= 0,ls=0.0,diis     5   -116.0778460101 -1.89D-06  1.34D-05  2.28D-07     0.9
+ d= 0,ls=0.0,diis     6   -116.0778460766 -6.64D-08  2.61D-06  3.35D-08     1.0
 
 
          Total DFT energy =     -116.077846076568
@@ -1007,7 +983,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2   0 0 2     -6.092476     -8.253961     -8.253961     10.415445
 
 
- Parallel integral file used       6 records with       0 large values
+ Parallel integral file used       7 records with       0 large values
 
 
  Task  times  cpu:        0.9s     wall:        0.9s
@@ -1030,7 +1006,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        25	        53
+	maximum number of blocks	        25	        62
 	current total bytes		         0	         0
 	maximum total bytes		   4043200	  22512104
 	maximum total K-bytes		      4044	     22513
@@ -1091,4 +1067,4 @@ MA usage statistics:
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:        0.9s     wall:        0.9s
+ Total times  cpu:        1.0s     wall:        1.0s

@@ -83,9 +83,9 @@ task tce energy
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:49 2026
+    date            = Thu Dec 31 16:04:20 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -245,10 +245,6 @@ task tce energy
 
 
 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvdz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvdz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvdz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvdz                                                                                                                                                                                            
                       Basis "ao basis" -> "" (spherical)
                       -----
   H (Hydrogen)
@@ -435,7 +431,7 @@ task tce energy
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -774,7 +770,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -841,7 +837,7 @@ CCSD_T2_NTS --- OK
  -----------------------------------------------------------------
  Iterations converged
  CCSD correlation energy / hartree =        -0.192060762066022
- CCSD total energy / hartree       =       -39.955954104406885
+ CCSD total energy / hartree       =       -39.955954104406828
 
  Singles contributions
 
@@ -967,7 +963,7 @@ CCSD_T2_NTS --- OK
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      4        Max. records in file   =  74080
+ Max. records in memory =      4        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -979,7 +975,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1      -39.3013884279  8.36D-01  3.16D-01      0.5
+                 1      -39.3013884279  8.36D-01  3.16D-01      0.6
                  2      -39.3419998092  2.81D-01  1.05D-01      0.6
                  3      -39.3453383507  1.78D-01  6.64D-02      0.6
                  4      -39.3471494311  3.13D-03  1.34D-03      0.6
@@ -1282,7 +1278,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      4        Max. records in file   =  74080
+ Max. records in memory =      4        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1344,8 +1340,8 @@ CCSD_T2_NTS --- OK
    13   0.0000000441332  -0.1801933161435     0.0     0.0
  -----------------------------------------------------------------
  Iterations converged
- CCSD correlation energy / hartree =        -0.180193316143490
- CCSD total energy / hartree       =       -39.527343493648836
+ CCSD correlation energy / hartree =        -0.180193316143491
+ CCSD total energy / hartree       =       -39.527343493648814
 
  Singles contributions
 
@@ -1416,7 +1412,7 @@ CCSD_T2_NTS --- OK
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1438,8 +1434,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
        ------------------ 
 
          Total SCF energy =    -39.349634413479
-      One-electron energy =    -85.468262328773
-      Two-electron energy =     28.683128451718
+      One-electron energy =    -85.468262328774
+      Two-electron energy =     28.683128451719
  Nuclear repulsion energy =     17.435499463576
 
         Time for solution =      0.0s
@@ -1736,7 +1732,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1799,13 +1795,13 @@ CCSD_T2_NTS --- OK
  -----------------------------------------------------------------
  Iterations converged
  CCSD correlation energy / hartree =        -0.182572061356861
- CCSD total energy / hartree       =       -39.532206474836080
+ CCSD total energy / hartree       =       -39.532206474836030
 
  Singles contributions
 
  Doubles contributions
 
- Parallel integral file used       9 records with       0 large values
+ Parallel integral file used      10 records with       0 large values
 
                                  NWChem SCF Module
                                  -----------------
@@ -1873,7 +1869,7 @@ CCSD_T2_NTS --- OK
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74080
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2081,7 +2077,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74080
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2198,19 +2194,19 @@ CCSD_T2_NTS --- OK
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
  #quartets = 2.680D+04 #integrals = 3.223D+05 #direct =  0.0% #cached =100.0%
 
 
-File balance: exchanges=     0  moved=     0  time=   0.0
+File balance: exchanges=     4  moved=     0  time=   0.0
 
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1       -0.4993067369  1.35D-14  9.58D-15      1.2
+                 1       -0.4993067369  1.06D-14  8.03D-15      1.2
 
 
        Final ROHF results 
@@ -2393,7 +2389,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2   0 0 2     -0.996976     -3.747926      2.750950
 
 
- Parallel integral file used       9 records with       0 large values
+ Parallel integral file used       8 records with       0 large values
 
                    NWChem Extensible Many-Electron Theory Module
                    ---------------------------------------------
@@ -2489,7 +2485,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./methane-plus-h-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      5        Max. records in file   =  74080
+ Max. records in memory =      5        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2544,7 +2540,7 @@ CCSD_T2_NTS --- OK
 
  Doubles contributions
 
- Parallel integral file used       9 records with       0 large values
+ Parallel integral file used      10 records with       0 large values
 
 
              BSSE error =       0.004862981187

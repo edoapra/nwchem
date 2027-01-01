@@ -80,9 +80,9 @@ task scf energy
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:38:15 2026
+    date            = Thu Dec 31 16:05:47 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -187,14 +187,6 @@ task scf energy
 
 
   unset: warning: bq is not in the database 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   be (Beryllium)
@@ -311,7 +303,7 @@ task scf energy
 
  Integral file          = ./be-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74076
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -320,7 +312,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1      -14.5728734682  2.37D-07  2.34D-07      0.0
+                 1      -14.5728734682  2.37D-07  2.34D-07      0.1
 
 
        Final RHF  results 
@@ -355,108 +347,107 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        -------------------------------------
 
  Vector    2  Occ=2.000000D+00  E=-3.092544D-01
-              MO Center=  3.8D-18,  4.9D-18, -5.0D-17, r^2= 2.4D+00
+              MO Center= -7.6D-17,  4.1D-18,  5.4D-17, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.562664  1 Be s                  4      0.317868  1 Be s          
      2      0.228022  1 Be s          
 
  Vector    3  Occ=0.000000D+00  E= 4.995406D-02
-              MO Center= -4.4D-17,  9.1D-17,  6.4D-17, r^2= 5.6D+00
+              MO Center= -4.0D-17, -1.3D-16, -2.1D-16, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    13      0.659028  1 Be pz                11      0.370150  1 Be px         
-    12     -0.352261  1 Be py         
+    13      0.684301  1 Be pz                12      0.474183  1 Be py         
 
  Vector    4  Occ=0.000000D+00  E= 4.995406D-02
-              MO Center= -2.2D-16,  2.5D-16,  7.3D-17, r^2= 5.6D+00
+              MO Center=  4.1D-17, -2.7D-17,  4.8D-18, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.535604  1 Be py                13      0.505787  1 Be pz         
-    11     -0.390802  1 Be px         
+    11      0.825959  1 Be px                 5      0.170648  1 Be px         
 
  Vector    5  Occ=0.000000D+00  E= 4.995406D-02
-              MO Center=  9.3D-16,  8.4D-16, -1.7D-17, r^2= 5.6D+00
+              MO Center=  1.9D-16,  8.1D-17, -1.8D-16, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      0.636930  1 Be px                12      0.533346  1 Be py         
+    12      0.683446  1 Be py                13     -0.466271  1 Be pz         
 
  Vector    6  Occ=0.000000D+00  E= 1.856872D-01
-              MO Center= -6.5D-15, -6.4D-16,  8.0D-16, r^2= 7.3D+00
+              MO Center=  7.1D-17,  6.1D-16, -1.5D-15, r^2= 7.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      1.788766  1 Be s                  3     -1.360123  1 Be s          
      1     -0.421144  1 Be s                  2     -0.408224  1 Be s          
 
  Vector    7  Occ=0.000000D+00  E= 2.529521D-01
-              MO Center=  8.8D-16, -2.3D-15, -2.5D-16, r^2= 5.6D+00
+              MO Center=  8.0D-16, -9.7D-17,  4.7D-16, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     9      1.087776  1 Be py                12     -1.023353  1 Be py         
-     8     -0.479557  1 Be px                11      0.451156  1 Be px         
-     6      0.178866  1 Be py                10      0.162312  1 Be pz         
-    13     -0.152699  1 Be pz         
+     8      1.047415  1 Be px                11     -0.985382  1 Be px         
+    10      0.574798  1 Be pz                13     -0.540756  1 Be pz         
+     5      0.172229  1 Be px         
 
  Vector    8  Occ=0.000000D+00  E= 2.529521D-01
-              MO Center=  3.7D-15,  1.8D-15, -3.3D-16, r^2= 5.6D+00
+              MO Center= -5.6D-16,  2.6D-16,  1.2D-15, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.083000  1 Be px                11     -1.018860  1 Be px         
-     9      0.497901  1 Be py                12     -0.468413  1 Be py         
-     5      0.178080  1 Be px         
+    10      1.046297  1 Be pz                13     -0.984331  1 Be pz         
+     8     -0.553612  1 Be px                11      0.520825  1 Be px         
+     9      0.195838  1 Be py                12     -0.184240  1 Be py         
+     7      0.172045  1 Be pz         
 
  Vector    9  Occ=0.000000D+00  E= 2.529521D-01
-              MO Center= -2.0D-18, -1.7D-17, -1.3D-17, r^2= 5.6D+00
+              MO Center= -2.7D-16, -6.9D-16,  6.4D-17, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10      1.180868  1 Be pz                13     -1.110932  1 Be pz         
-     7      0.194173  1 Be pz                 8      0.191604  1 Be px         
-    11     -0.180257  1 Be px         
+     9      1.178608  1 Be py                12     -1.108806  1 Be py         
+     6      0.193801  1 Be py                 8      0.189770  1 Be px         
+    11     -0.178531  1 Be px         
 
  Vector   10  Occ=0.000000D+00  E= 4.579215D-01
-              MO Center=  3.0D-17, -1.9D-16, -1.8D-16, r^2= 3.3D+00
+              MO Center= -7.5D-17,  5.2D-17,  2.0D-18, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    22      1.121031  1 Be d  1              20     -0.416575  1 Be d -1       
-    17     -0.273644  1 Be d  1              19     -0.269544  1 Be d -2       
+    22      0.842512  1 Be d  1              19      0.821212  1 Be d -2       
+    20      0.341396  1 Be d -1              17     -0.205658  1 Be d  1       
+    14     -0.200458  1 Be d -2       
 
  Vector   11  Occ=0.000000D+00  E= 4.579215D-01
-              MO Center=  5.4D-16,  1.9D-16, -1.4D-18, r^2= 3.3D+00
+              MO Center=  7.0D-17, -2.3D-16,  6.2D-16, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    19      1.175979  1 Be d -2              22      0.292932  1 Be d  1       
-    14     -0.287057  1 Be d -2              21      0.155122  1 Be d  0       
+    22      0.844859  1 Be d  1              20     -0.657736  1 Be d -1       
+    19     -0.588783  1 Be d -2              17     -0.206230  1 Be d  1       
+    15      0.160554  1 Be d -1       
 
  Vector   12  Occ=0.000000D+00  E= 4.579215D-01
-              MO Center= -1.9D-17,  2.5D-16, -1.6D-16, r^2= 3.3D+00
+              MO Center=  7.9D-17,  1.8D-17,  1.6D-16, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    20      1.149841  1 Be d -1              22      0.393453  1 Be d  1       
-    15     -0.280676  1 Be d -1       
+    20      0.968209  1 Be d -1              19     -0.691693  1 Be d -2       
+    22      0.280444  1 Be d  1              15     -0.236340  1 Be d -1       
+    14      0.168843  1 Be d -2       
 
  Vector   13  Occ=0.000000D+00  E= 4.579215D-01
-              MO Center= -9.0D-17,  6.2D-18,  4.8D-17, r^2= 3.3D+00
+              MO Center= -9.3D-17,  2.6D-16,  3.9D-18, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    23      1.060422  1 Be d  2              21     -0.615120  1 Be d  0       
-    18     -0.258849  1 Be d  2              16      0.150151  1 Be d  0       
+    23      1.089733  1 Be d  2              21     -0.552176  1 Be d  0       
+    18     -0.266004  1 Be d  2       
 
  Vector   14  Occ=0.000000D+00  E= 4.579215D-01
-              MO Center= -1.3D-17,  1.9D-16,  8.8D-17, r^2= 3.3D+00
+              MO Center=  3.3D-17, -9.8D-17,  1.3D-16, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    21      1.046570  1 Be d  0              23      0.606400  1 Be d  2       
-    16     -0.255468  1 Be d  0              19     -0.167184  1 Be d -2       
+    21      1.087273  1 Be d  0              23      0.557477  1 Be d  2       
+    16     -0.265404  1 Be d  0       
 
  Vector   15  Occ=0.000000D+00  E= 1.001073D+00
-              MO Center=  2.7D-17,  1.3D-16, -7.4D-16, r^2= 2.2D+00
+              MO Center= -4.0D-17, -1.4D-16, -1.9D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    10     -1.363476  1 Be pz                 7      1.241601  1 Be pz         
-    13      0.572506  1 Be pz                 8     -0.472184  1 Be px         
-     5      0.429977  1 Be px                 9     -0.420306  1 Be py         
-     6      0.382737  1 Be py                11      0.198264  1 Be px         
-    12      0.176481  1 Be py         
+    10     -1.441290  1 Be pz                 7      1.312459  1 Be pz         
+    13      0.605179  1 Be pz                 9      0.412894  1 Be py         
+     6     -0.375987  1 Be py                12     -0.173369  1 Be py         
 
 
  center of mass
@@ -474,7 +465,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
     Atom       Charge   Shell Charges
  -----------   ------   -------------------------------------------------------
-    1 Be   4     4.00   1.98  0.37  1.08  0.57  0.00  0.00  0.00 -0.00  0.00  0.00
+    1 Be   4     4.00   1.98  0.37  1.08  0.57 -0.00  0.00  0.00 -0.00  0.00  0.00
 
        Multipole analysis of the density wrt the origin
        ------------------------------------------------
@@ -483,15 +474,15 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         ----         -------
      0   0 0 0      0.000000      0.000000      4.000000
 
-     1   1 0 0     -0.000000      0.000000      0.000000
+     1   1 0 0      0.000000      0.000000      0.000000
      1   0 1 0     -0.000000      0.000000      0.000000
-     1   0 0 1      0.000000      0.000000      0.000000
+     1   0 0 1     -0.000000      0.000000      0.000000
 
      2   2 0 0     -5.770230      0.000000      0.000000
-     2   1 1 0      0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000      0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000
      2   0 2 0     -5.770230      0.000000      0.000000
-     2   0 1 1     -0.000000      0.000000      0.000000
+     2   0 1 1      0.000000      0.000000      0.000000
      2   0 0 2     -5.770230      0.000000      0.000000
 
 
@@ -505,282 +496,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                                 -------------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
-                                 NWChem SCF Module
-                                 -----------------
-
-
-
-  ao basis        = "ao basis"
-  functions       =    30
-  atoms           =     1
-  closed shells   =     2
-  open shells     =     0
-  charge          =   0.00
-  wavefunction    = RHF 
-  input vectors   = ./be-dat.movecs
-  output vectors  = ./be-dat.movecs
-  use symmetry    = F
-  symmetry adapt  = F
-
-
- Summary of "ao basis" -> "ao basis" (spherical)
- ------------------------------------------------------------------------------
-       Tag                 Description            Shells   Functions and Types
- ---------------- ------------------------------  ------  ---------------------
- be                         cc-pVTZ                 10       30   4s3p2d1f
-
-
-
- Forming initial guess at       0.0s
-
-
- Loading old vectors from job with title :
-
-
-
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-
- Starting SCF solution at       0.1s
-
-
-
- ----------------------------------------------
-         Quadratically convergent ROHF
-
- Convergence threshold     :          1.000E-04
- Maximum no. of iterations :           30
- Final Fock-matrix accuracy:          1.000E-07
- ----------------------------------------------
-
- Local filesystem for scratch_dir
-
- #quartets = 1.540D+03 #integrals = 1.511D+04 #direct =  0.0% #cached =100.0%
-
-
- Integral file          = ./be-dat.aoints.0
- Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74076
- No. of bits per label  =      8        No. of bits per value  =     64
-
-
-File balance: exchanges=     0  moved=     0  time=   0.0
-
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-
-              iter       energy          gnorm     gmax       time
-             ----- ------------------- --------- --------- --------
-                 1      -14.5728734682  4.18D-01  2.69D-01      0.1
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-                 2      -14.6377037304  1.19D-01  7.48D-02      0.1
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-                 3      -14.6410840489  1.26D-02  8.56D-03      0.1
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-                 4      -14.6411131722  3.56D-05  1.98D-05      0.1
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-
-
-       Final RHF  results 
-       ------------------ 
-
-         Total SCF energy =    -14.641113172176
-      One-electron energy =    -19.067535156963
-      Two-electron energy =      4.426421984786
- Nuclear repulsion energy =      0.000000000000
-
-        Time for solution =      0.0s
-
-
-             Final eigenvalues
-             -----------------
-
-              1      
-    1   -4.7708
-    2   -0.3365
-    3    0.0432
-    4    0.0432
-    5    0.0444
-    6    0.1763
-    7    0.2424
-    8    0.2424
-    9    0.2531
-   10    0.4455
-   11    0.4455
-   12    0.4507
-
-                       ROHF Final Molecular Orbital Analysis
-                       -------------------------------------
-
- Vector    2  Occ=2.000000D+00  E=-3.365213D-01
-              MO Center=  1.7D-15, -6.2D-16,  6.0D-01, r^2= 2.2D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.516401  1 Be s                  4      0.327518  1 Be s          
-     2      0.194352  1 Be s                 10      0.173703  1 Be pz         
-    13      0.163191  1 Be pz         
-
- Vector    3  Occ=0.000000D+00  E= 4.322279D-02
-              MO Center= -5.4D-15, -3.8D-16,  6.3D-02, r^2= 5.5D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    11      0.806160  1 Be px                 5      0.179742  1 Be px         
-     8      0.150922  1 Be px         
-
- Vector    4  Occ=0.000000D+00  E= 4.322279D-02
-              MO Center= -7.1D-16,  4.5D-15,  6.3D-02, r^2= 5.5D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    12      0.806160  1 Be py                 6      0.179742  1 Be py         
-     9      0.150922  1 Be py         
-
- Vector    5  Occ=0.000000D+00  E= 4.435083D-02
-              MO Center=  4.8D-15, -2.7D-15,  1.1D-03, r^2= 5.0D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    13      0.763780  1 Be pz                 3     -0.333835  1 Be s          
-    21      0.254164  1 Be d  0               7      0.156750  1 Be pz         
-     2     -0.152126  1 Be s          
-
- Vector    6  Occ=0.000000D+00  E= 1.763129D-01
-              MO Center= -4.1D-15,  2.6D-16,  5.3D-01, r^2= 6.7D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-     4      1.687770  1 Be s                  3     -1.247107  1 Be s          
-    10     -0.407511  1 Be pz                 1     -0.397590  1 Be s          
-     2     -0.364409  1 Be s                 13      0.289436  1 Be pz         
-
- Vector    7  Occ=0.000000D+00  E= 2.423971D-01
-              MO Center=  4.8D-15,  1.3D-16, -1.7D-03, r^2= 5.8D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.181445  1 Be px                11     -1.140759  1 Be px         
-     5      0.206856  1 Be px         
-
- Vector    8  Occ=0.000000D+00  E= 2.423971D-01
-              MO Center=  2.9D-17, -6.8D-15, -1.7D-03, r^2= 5.8D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-     9      1.181445  1 Be py                12     -1.140759  1 Be py         
-     6      0.206856  1 Be py         
-
- Vector    9  Occ=0.000000D+00  E= 2.531108D-01
-              MO Center= -2.5D-15,  5.4D-15, -7.5D-01, r^2= 5.7D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    13     -1.118937  1 Be pz                10      1.100346  1 Be pz         
-     4      0.560614  1 Be s                  3     -0.458477  1 Be s          
-     7      0.179922  1 Be pz                 2     -0.177042  1 Be s          
-
- Vector   10  Occ=0.000000D+00  E= 4.455297D-01
-              MO Center=  2.6D-15,  1.9D-15, -2.3D-03, r^2= 3.3D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    19      1.217016  1 Be d -2              14     -0.290730  1 Be d -2       
-
- Vector   11  Occ=0.000000D+00  E= 4.455297D-01
-              MO Center=  1.1D-15,  8.8D-17, -2.3D-03, r^2= 3.3D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    23      1.217016  1 Be d  2              18     -0.290730  1 Be d  2       
-
- Vector   12  Occ=0.000000D+00  E= 4.507494D-01
-              MO Center= -2.7D-15, -3.0D-16, -2.8D-02, r^2= 3.3D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    22      1.150833  1 Be d  1              20      0.398320  1 Be d -1       
-    17     -0.273624  1 Be d  1       
-
- Vector   13  Occ=0.000000D+00  E= 4.507494D-01
-              MO Center= -3.6D-15, -1.6D-15, -2.8D-02, r^2= 3.3D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    20      1.150833  1 Be d -1              22     -0.398320  1 Be d  1       
-    15     -0.273624  1 Be d -1       
-
- Vector   14  Occ=0.000000D+00  E= 4.601436D-01
-              MO Center=  2.5D-15,  2.5D-16, -1.7D-01, r^2= 3.2D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-    21      1.177604  1 Be d  0              16     -0.274386  1 Be d  0       
-     7     -0.186037  1 Be pz         
-
- Vector   15  Occ=0.000000D+00  E= 9.774523D-01
-              MO Center= -2.5D-18,  5.4D-16, -1.6D-02, r^2= 2.3D+00
-   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
-  ----- ------------  ---------------      ----- ------------  ---------------
-     9      1.515032  1 Be py                 6     -1.365465  1 Be py         
-    12     -0.639372  1 Be py         
-
-
- center of mass
- --------------
- x =   0.00000000 y =   0.00000000 z =   0.00000000
-
- moments of inertia (a.u.)
- ------------------
-           0.000000000000           0.000000000000           0.000000000000
-           0.000000000000           0.000000000000           0.000000000000
-           0.000000000000           0.000000000000           0.000000000000
-
-  Mulliken analysis of the total density
-  --------------------------------------
-
-    Atom       Charge   Shell Charges
- -----------   ------   -------------------------------------------------------
-    1 Be   4     4.00   1.98  0.29  0.93  0.56  0.02  0.11  0.10 -0.00  0.01  0.00
-
-       Multipole analysis of the density wrt the origin
-       ------------------------------------------------
-
-     L   x y z        total         open         nuclear
-     -   - - -        -----         ----         -------
-     0   0 0 0     -0.000000      0.000000      4.000000
-
-     1   1 0 0     -0.000000      0.000000      0.000000
-     1   0 1 0      0.000000      0.000000      0.000000
-     1   0 0 1     -2.258000      0.000000      0.000000
-
-     2   2 0 0     -5.616194      0.000000      0.000000
-     2   1 1 0      0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000      0.000000      0.000000
-     2   0 2 0     -5.616194      0.000000      0.000000
-     2   0 1 1      0.000000      0.000000      0.000000
-     2   0 0 2     -7.828613      0.000000      0.000000
-
- Nuclear repulsion energy =   0.0000000000000000     
- Bq nuclear interaction energy =   0.0000000000000000     
-
- Parallel integral file used       4 records with       0 large values
-
-
- Task  times  cpu:        0.0s     wall:        0.0s
-
-
-                                NWChem Input Module
-                                -------------------
-
-
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
                                  NWChem SCF Module
                                  -----------------
 
@@ -836,7 +551,265 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./be-dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74076
+ Max. records in memory =      3        Max. records in file   =  73873
+ No. of bits per label  =      8        No. of bits per value  =     64
+
+
+File balance: exchanges=     0  moved=     0  time=   0.0
+
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+
+              iter       energy          gnorm     gmax       time
+             ----- ------------------- --------- --------- --------
+                 1      -14.5728734682  4.18D-01  2.79D-01      0.1
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+                 2      -14.6377037304  1.19D-01  7.48D-02      0.1
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+                 3      -14.6410840489  1.26D-02  8.56D-03      0.1
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+                 4      -14.6411131722  3.56D-05  1.98D-05      0.1
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+
+
+       Final RHF  results 
+       ------------------ 
+
+         Total SCF energy =    -14.641113172176
+      One-electron energy =    -19.067535156963
+      Two-electron energy =      4.426421984786
+ Nuclear repulsion energy =      0.000000000000
+
+        Time for solution =      0.0s
+
+
+             Final eigenvalues
+             -----------------
+
+              1      
+    1   -4.7708
+    2   -0.3365
+    3    0.0432
+    4    0.0432
+    5    0.0444
+    6    0.1763
+    7    0.2424
+    8    0.2424
+    9    0.2531
+   10    0.4455
+   11    0.4455
+   12    0.4507
+
+                       ROHF Final Molecular Orbital Analysis
+                       -------------------------------------
+
+ Vector    2  Occ=2.000000D+00  E=-3.365213D-01
+              MO Center= -4.2D-16,  1.1D-15,  6.0D-01, r^2= 2.2D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+     3      0.516401  1 Be s                  4      0.327518  1 Be s          
+     2      0.194352  1 Be s                 10      0.173703  1 Be pz         
+    13      0.163191  1 Be pz         
+
+ Vector    3  Occ=0.000000D+00  E= 4.322279D-02
+              MO Center=  1.3D-15, -1.6D-16,  6.3D-02, r^2= 5.5D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    11      0.802403  1 Be px                 5      0.178904  1 Be px         
+     8      0.150218  1 Be px         
+
+ Vector    4  Occ=0.000000D+00  E= 4.322279D-02
+              MO Center= -8.7D-16,  3.8D-15,  6.3D-02, r^2= 5.5D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    12      0.802403  1 Be py                 6      0.178904  1 Be py         
+     9      0.150218  1 Be py         
+
+ Vector    5  Occ=0.000000D+00  E= 4.435083D-02
+              MO Center= -4.0D-16, -3.5D-15,  1.1D-03, r^2= 5.0D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    13      0.763780  1 Be pz                 3     -0.333835  1 Be s          
+    21      0.254164  1 Be d  0               7      0.156750  1 Be pz         
+     2     -0.152126  1 Be s          
+
+ Vector    6  Occ=0.000000D+00  E= 1.763129D-01
+              MO Center=  3.4D-15, -6.4D-15,  5.3D-01, r^2= 6.7D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+     4      1.687770  1 Be s                  3     -1.247107  1 Be s          
+    10     -0.407511  1 Be pz                 1     -0.397590  1 Be s          
+     2     -0.364409  1 Be s                 13      0.289436  1 Be pz         
+
+ Vector    7  Occ=0.000000D+00  E= 2.423971D-01
+              MO Center= -2.0D-14,  1.5D-15, -1.7D-03, r^2= 5.8D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+     8      1.178503  1 Be px                11     -1.137918  1 Be px         
+     5      0.206341  1 Be px         
+
+ Vector    8  Occ=0.000000D+00  E= 2.423971D-01
+              MO Center=  6.6D-16,  7.9D-15, -1.7D-03, r^2= 5.8D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+     9      1.178503  1 Be py                12     -1.137918  1 Be py         
+     6      0.206341  1 Be py         
+
+ Vector    9  Occ=0.000000D+00  E= 2.531108D-01
+              MO Center=  1.5D-14, -4.8D-15, -7.5D-01, r^2= 5.7D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    13     -1.118937  1 Be pz                10      1.100346  1 Be pz         
+     4      0.560614  1 Be s                  3     -0.458477  1 Be s          
+     7      0.179922  1 Be pz                 2     -0.177042  1 Be s          
+
+ Vector   10  Occ=0.000000D+00  E= 4.455297D-01
+              MO Center=  4.1D-15, -5.0D-16, -2.3D-03, r^2= 3.3D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    19      1.220512  1 Be d -2              14     -0.291565  1 Be d -2       
+
+ Vector   11  Occ=0.000000D+00  E= 4.455297D-01
+              MO Center=  3.6D-15, -2.2D-15, -2.3D-03, r^2= 3.3D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    23      1.220512  1 Be d  2              18     -0.291565  1 Be d  2       
+
+ Vector   12  Occ=0.000000D+00  E= 4.507494D-01
+              MO Center= -4.7D-15, -7.4D-16, -2.8D-02, r^2= 3.3D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    22      1.209528  1 Be d  1              17     -0.287579  1 Be d  1       
+
+ Vector   13  Occ=0.000000D+00  E= 4.507494D-01
+              MO Center= -3.7D-15,  5.2D-15, -2.8D-02, r^2= 3.3D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    20      1.209528  1 Be d -1              15     -0.287579  1 Be d -1       
+
+ Vector   14  Occ=0.000000D+00  E= 4.601436D-01
+              MO Center=  1.3D-15, -2.5D-15, -1.7D-01, r^2= 3.2D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+    21      1.177604  1 Be d  0              16     -0.274386  1 Be d  0       
+     7     -0.186037  1 Be pz         
+
+ Vector   15  Occ=0.000000D+00  E= 9.774523D-01
+              MO Center=  1.3D-16,  1.3D-15, -1.6D-02, r^2= 2.3D+00
+   Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
+  ----- ------------  ---------------      ----- ------------  ---------------
+     9      1.515049  1 Be py                 6     -1.365480  1 Be py         
+    12     -0.639379  1 Be py         
+
+
+ center of mass
+ --------------
+ x =   0.00000000 y =   0.00000000 z =   0.00000000
+
+ moments of inertia (a.u.)
+ ------------------
+           0.000000000000           0.000000000000           0.000000000000
+           0.000000000000           0.000000000000           0.000000000000
+           0.000000000000           0.000000000000           0.000000000000
+
+  Mulliken analysis of the total density
+  --------------------------------------
+
+    Atom       Charge   Shell Charges
+ -----------   ------   -------------------------------------------------------
+    1 Be   4     4.00   1.98  0.29  0.93  0.56  0.02  0.11  0.10 -0.00  0.01  0.00
+
+       Multipole analysis of the density wrt the origin
+       ------------------------------------------------
+
+     L   x y z        total         open         nuclear
+     -   - - -        -----         ----         -------
+     0   0 0 0     -0.000000      0.000000      4.000000
+
+     1   1 0 0      0.000000      0.000000      0.000000
+     1   0 1 0     -0.000000      0.000000      0.000000
+     1   0 0 1     -2.258000      0.000000      0.000000
+
+     2   2 0 0     -5.616194      0.000000      0.000000
+     2   1 1 0     -0.000000      0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000
+     2   0 2 0     -5.616194      0.000000      0.000000
+     2   0 1 1     -0.000000      0.000000      0.000000
+     2   0 0 2     -7.828613      0.000000      0.000000
+
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+
+ Parallel integral file used       4 records with       0 large values
+
+
+ Task  times  cpu:        0.0s     wall:        0.0s
+
+
+                                NWChem Input Module
+                                -------------------
+
+
+                                 NWChem SCF Module
+                                 -----------------
+
+
+
+  ao basis        = "ao basis"
+  functions       =    30
+  atoms           =     1
+  closed shells   =     2
+  open shells     =     0
+  charge          =   0.00
+  wavefunction    = RHF 
+  input vectors   = ./be-dat.movecs
+  output vectors  = ./be-dat.movecs
+  use symmetry    = F
+  symmetry adapt  = F
+
+
+ Summary of "ao basis" -> "ao basis" (spherical)
+ ------------------------------------------------------------------------------
+       Tag                 Description            Shells   Functions and Types
+ ---------------- ------------------------------  ------  ---------------------
+ be                         cc-pVTZ                 10       30   4s3p2d1f
+
+
+
+ Forming initial guess at       0.1s
+
+
+ Loading old vectors from job with title :
+
+
+
+ Nuclear repulsion energy =   0.0000000000000000     
+ Bq nuclear interaction energy =   0.0000000000000000     
+
+ Starting SCF solution at       0.1s
+
+
+
+ ----------------------------------------------
+         Quadratically convergent ROHF
+
+ Convergence threshold     :          1.000E-04
+ Maximum no. of iterations :           30
+ Final Fock-matrix accuracy:          1.000E-07
+ ----------------------------------------------
+
+ Local filesystem for scratch_dir
+
+ #quartets = 1.540D+03 #integrals = 1.511D+04 #direct =  0.0% #cached =100.0%
+
+
+ Integral file          = ./be-dat.aoints.0
+ Record size in doubles =  65536        No. of integs per rec  =  43688
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -900,32 +873,32 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        -------------------------------------
 
  Vector    2  Occ=2.000000D+00  E=-3.310555D-01
-              MO Center=  9.9D-16, -4.3D-16, -2.4D-06, r^2= 2.5D+00
+              MO Center= -5.0D-16,  4.4D-16, -2.4D-06, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.552766  1 Be s                  4      0.332437  1 Be s          
     21      0.217130  1 Be d  0               2      0.200449  1 Be s          
 
  Vector    3  Occ=0.000000D+00  E=-3.427263D-02
-              MO Center= -1.7D-16, -8.1D-19,  3.0D-06, r^2= 5.2D+00
+              MO Center=  1.2D-16, -5.0D-17,  3.0D-06, r^2= 5.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.749587  1 Be pz                10      0.244747  1 Be pz         
 
  Vector    4  Occ=0.000000D+00  E= 4.577365D-02
-              MO Center= -2.4D-15,  2.0D-17,  2.1D-07, r^2= 5.5D+00
+              MO Center=  2.1D-15,  1.5D-16,  2.1D-07, r^2= 5.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.816633  1 Be px                 5      0.178431  1 Be px         
 
  Vector    5  Occ=0.000000D+00  E= 1.184646D-01
-              MO Center=  7.8D-17,  3.3D-15,  2.4D-07, r^2= 5.7D+00
+              MO Center=  2.9D-16, -2.4D-15,  2.4D-07, r^2= 5.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.857799  1 Be py                 6      0.220580  1 Be py         
 
  Vector    6  Occ=0.000000D+00  E= 1.775896D-01
-              MO Center= -1.6D-15, -2.6D-15,  9.8D-06, r^2= 7.0D+00
+              MO Center=  2.1D-15,  7.7D-16,  9.8D-06, r^2= 7.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      1.742058  1 Be s                  3     -1.339673  1 Be s          
@@ -933,28 +906,28 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     21      0.209087  1 Be d  0       
 
  Vector    7  Occ=0.000000D+00  E= 2.057456D-01
-              MO Center= -2.9D-17,  2.1D-18, -1.0D-05, r^2= 6.1D+00
+              MO Center=  9.6D-17, -2.8D-17, -1.0D-05, r^2= 6.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.212739  1 Be pz                13     -1.182114  1 Be pz         
      7      0.166488  1 Be pz         
 
  Vector    8  Occ=0.000000D+00  E= 2.458293D-01
-              MO Center=  2.8D-15, -4.0D-17,  5.5D-08, r^2= 5.7D+00
+              MO Center= -3.8D-15,  1.1D-16,  5.5D-08, r^2= 5.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.187715  1 Be px                11     -1.138287  1 Be px         
      5      0.203052  1 Be px         
 
  Vector    9  Occ=0.000000D+00  E= 2.879575D-01
-              MO Center= -1.8D-17, -1.4D-15,  6.1D-08, r^2= 5.5D+00
+              MO Center=  1.6D-17,  1.6D-15,  6.1D-08, r^2= 5.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.159112  1 Be py                12     -1.111253  1 Be py         
      6      0.233009  1 Be py         
 
  Vector   10  Occ=0.000000D+00  E= 3.594005D-01
-              MO Center=  2.0D-16,  3.9D-16, -6.9D-08, r^2= 3.5D+00
+              MO Center=  8.6D-17, -8.8D-17, -6.9D-08, r^2= 3.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     21      1.162217  1 Be d  0              23     -0.398438  1 Be d  2       
@@ -962,25 +935,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      3      0.210833  1 Be s          
 
  Vector   11  Occ=0.000000D+00  E= 4.153143D-01
-              MO Center=  1.0D-16, -1.2D-16, -7.6D-08, r^2= 3.3D+00
+              MO Center= -1.7D-16, -1.2D-16, -7.6D-08, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     22      1.229369  1 Be d  1              17     -0.304113  1 Be d  1       
 
  Vector   12  Occ=0.000000D+00  E= 4.557474D-01
-              MO Center= -2.1D-16, -1.6D-16, -1.0D-07, r^2= 3.3D+00
+              MO Center=  4.6D-17, -5.7D-16, -1.0D-07, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      1.222359  1 Be d -1              15     -0.294124  1 Be d -1       
 
  Vector   13  Occ=0.000000D+00  E= 4.906172D-01
-              MO Center= -1.6D-16, -4.6D-16,  6.3D-08, r^2= 3.3D+00
+              MO Center= -5.9D-16, -1.3D-16,  6.3D-08, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.215214  1 Be d -2              14     -0.283997  1 Be d -2       
 
  Vector   14  Occ=0.000000D+00  E= 5.651176D-01
-              MO Center= -4.0D-16,  3.6D-17,  7.1D-08, r^2= 3.3D+00
+              MO Center=  3.7D-16,  3.3D-16,  7.1D-08, r^2= 3.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     23      1.113921  1 Be d  2              21      0.348476  1 Be d  0       
@@ -1012,13 +985,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         ----         -------
      0   0 0 0      0.000000      0.000000      4.000000
 
-     1   1 0 0     -0.000000      0.000000      0.000000
-     1   0 1 0      0.000000      0.000000      0.000000
+     1   1 0 0      0.000000      0.000000      0.000000
+     1   0 1 0     -0.000000      0.000000      0.000000
      1   0 0 1      0.000009      0.000000      0.000000
 
      2   2 0 0     -5.518346      0.000000      0.000000
      2   1 1 0     -0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000      0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000
      2   0 2 0     -4.505032      0.000000      0.000000
      2   0 1 1     -0.000000      0.000000      0.000000
      2   0 0 2     -8.062444      0.000000      0.000000
@@ -1036,14 +1009,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                                 -------------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/cc-pvtz                                                                                                                                                                                            
                                  NWChem SCF Module
                                  -----------------
 

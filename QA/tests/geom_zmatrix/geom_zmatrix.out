@@ -107,9 +107,9 @@ task dft
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:38:24 2026
+    date            = Thu Dec 31 16:05:57 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -263,22 +263,6 @@ task dft
                                  -----------------
 
 
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   O (Oxygen)
@@ -339,7 +323,7 @@ task dft
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1   -151.5548848357 -1.94D+02  5.94D-02  1.08D+00     0.0
+ d= 0,ls=0.0,diis     1   -151.5548848357 -1.94D+02  5.94D-02  1.08D+00     0.1
  d= 0,ls=0.0,diis     2   -151.3650221714  1.90D-01  4.40D-02  2.87D+00     0.1
  d= 0,ls=0.0,diis     3   -151.6406613739 -2.76D-01  3.97D-03  6.75D-02     0.1
  d= 0,ls=0.0,diis     4   -151.6467759223 -6.11D-03  6.39D-04  1.26D-03     0.1
@@ -355,7 +339,7 @@ task dft
 
  Numeric. integr. density =       20.000002096812
 
-     Total iterative time =      0.0s
+     Total iterative time =      0.1s
 
 
 
@@ -521,30 +505,6 @@ task dft
                                  -----------------
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
 
   Caching 1-el integrals 
 
@@ -571,12 +531,12 @@ task dft
  ---------------- ----- ----------------- --------- --------- ---------  ------
  d= 0,ls=0.0,diis     1   -153.6571009842 -2.35D+02  2.19D-02  6.56D-01     0.2
  d= 0,ls=0.0,diis     2   -153.6093555835  4.77D-02  1.46D-02  1.06D+00     0.2
- d= 0,ls=0.0,diis     3   -153.7022909896 -9.29D-02  3.18D-03  9.59D-02     0.2
+ d= 0,ls=0.0,diis     3   -153.7022909896 -9.29D-02  3.18D-03  9.59D-02     0.3
  d= 0,ls=0.0,diis     4   -153.7107721648 -8.48D-03  7.73D-04  2.60D-03     0.3
  d= 0,ls=0.0,diis     5   -153.7110211062 -2.49D-04  2.55D-04  3.89D-04     0.3
   Resetting Diis
  d= 0,ls=0.0,diis     6   -153.7110680852 -4.70D-05  2.94D-05  3.16D-06     0.3
- d= 0,ls=0.0,diis     7   -153.7110684562 -3.71D-07  8.71D-06  9.99D-08     0.3
+ d= 0,ls=0.0,diis     7   -153.7110684562 -3.71D-07  8.71D-06  9.99D-08     0.4
 
 
          Total DFT energy =     -153.711068456191
@@ -661,4 +621,4 @@ task dft
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:        0.3s     wall:        0.3s
+ Total times  cpu:        0.4s     wall:        0.4s

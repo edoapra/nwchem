@@ -75,9 +75,9 @@ task scf gradient
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:37 2026
+    date            = Thu Dec 31 16:04:08 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -278,38 +278,6 @@ task scf gradient
  *                           6-31g*                   on all atoms 
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   mg (Magnesium)
@@ -547,20 +515,20 @@ task scf gradient
              ----- ------------------- --------- --------- --------
                  1     -426.0724189986  1.43D+00  3.56D-01      0.3
                  2     -426.1806996771  3.40D-01  8.61D-02      0.6
-                 3     -426.1922997994  2.36D-02  7.94D-03      1.0
+                 3     -426.1922997994  2.36D-02  7.94D-03      1.1
                  4     -426.1924219420  4.57D-04  1.22D-04      1.8
                  5     -426.1924219843  6.95D-06  2.33D-06      2.6
      COSMO solvation phase
 
               iter       energy          gnorm     gmax       time
              ----- ------------------- --------- --------- --------
-                 1     -426.3061539306  3.27D-01  1.21D-01      2.7
+                 1     -426.3061539306  3.27D-01  1.21D-01      2.8
                  2     -426.3252119315  1.48D-01  3.12D-02      3.1
                  3     -426.3271438004  1.01D-02  6.21D-03      3.7
                  4     -426.3271687345  2.48D-03  1.46D-03      4.5
-                 5     -426.3271701388  6.34D-04  3.60D-04      5.5
-                 6     -426.3271702285  1.61D-04  9.16D-05      6.4
-                 7     -426.3271702343  4.14D-05  2.53D-05      7.0
+                 5     -426.3271701388  6.34D-04  3.60D-04      5.6
+                 6     -426.3271702285  1.61D-04  9.16D-05      6.5
+                 7     -426.3271702343  4.14D-05  2.53D-05      7.1
  
                   COSMO solvation results
                   -----------------------
@@ -579,7 +547,7 @@ task scf gradient
  Nuclear repulsion energy =    189.800454619100
              COSMO energy =     -0.476752818869
 
-        Time for solution =      6.9s
+        Time for solution =      7.0s
 
 
              Final eigenvalues
@@ -622,7 +590,7 @@ task scf gradient
                        -------------------------------------
 
  Vector   10  Occ=2.000000D+00  E=-1.350245D+00
-              MO Center=  8.7D-17,  6.5D-14,  4.1D-02, r^2= 1.2D+00
+              MO Center=  1.1D-16, -8.5D-14,  4.1D-02, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     24      0.334189  2 O  s                 38      0.334189  3 O  s          
@@ -630,7 +598,7 @@ task scf gradient
     48      0.215221  4 C  s          
 
  Vector   11  Occ=2.000000D+00  E=-1.234432D+00
-              MO Center=  7.4D-17, -5.7D-14, -2.4D-02, r^2= 1.5D+00
+              MO Center=  8.0D-18,  8.6D-14, -2.4D-02, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     24      0.403098  2 O  s                 38     -0.403098  3 O  s          
@@ -639,7 +607,7 @@ task scf gradient
     33      0.156612  3 O  s          
 
  Vector   12  Occ=2.000000D+00  E=-9.590107D-01
-              MO Center=  4.0D-17,  9.6D-15,  1.4D+00, r^2= 1.3D+00
+              MO Center=  1.4D-16, -2.1D-14,  1.4D+00, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     66      0.334183  5 C  s                 62      0.320531  5 C  s          
@@ -647,7 +615,7 @@ task scf gradient
     61     -0.176702  5 C  s          
 
  Vector   13  Occ=2.000000D+00  E=-6.987722D-01
-              MO Center=  1.6D-16,  8.0D-14,  8.0D-01, r^2= 3.0D+00
+              MO Center= -1.1D-17, -6.9D-14,  8.0D-01, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     48      0.255557  4 C  s                 24     -0.220454  2 O  s          
@@ -656,7 +624,7 @@ task scf gradient
     52      0.192609  4 C  s          
 
  Vector   14  Occ=2.000000D+00  E=-6.105235D-01
-              MO Center= -2.9D-16,  1.9D-12,  9.3D-01, r^2= 2.6D+00
+              MO Center=  7.7D-18, -6.9D-13,  9.3D-01, r^2= 2.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     51      0.303413  4 C  pz                65     -0.282068  5 C  pz         
@@ -664,7 +632,7 @@ task scf gradient
     26     -0.184843  2 O  py                40      0.184843  3 O  py         
 
  Vector   15  Occ=2.000000D+00  E=-6.091083D-01
-              MO Center= -2.0D-16, -1.8D-12,  6.6D-01, r^2= 2.7D+00
+              MO Center= -1.2D-16,  6.6D-13,  6.6D-01, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     50      0.289194  4 C  py                23     -0.259719  2 O  pz         
@@ -672,7 +640,7 @@ task scf gradient
     27     -0.182249  2 O  pz                41      0.182249  3 O  pz         
 
  Vector   16  Occ=2.000000D+00  E=-5.585983D-01
-              MO Center= -4.9D-17,  9.0D-14,  1.7D-01, r^2= 1.8D+00
+              MO Center= -4.5D-16, -1.7D-14,  1.7D-01, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     21      0.335658  2 O  px                35      0.335658  3 O  px         
@@ -680,7 +648,7 @@ task scf gradient
     39      0.244775  3 O  px         
 
  Vector   17  Occ=2.000000D+00  E=-5.052039D-01
-              MO Center=  1.0D-16, -1.6D-13,  1.4D+00, r^2= 2.8D+00
+              MO Center=  3.4D-16,  1.7D-14,  1.4D+00, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     64      0.339655  5 C  py                75     -0.205206  6 H  s          
@@ -690,7 +658,7 @@ task scf gradient
     22      0.168221  2 O  py                36      0.168221  3 O  py         
 
  Vector   18  Occ=2.000000D+00  E=-4.657849D-01
-              MO Center=  1.4D-16, -9.0D-15,  2.3D-01, r^2= 2.3D+00
+              MO Center= -1.9D-16, -4.6D-14,  2.3D-01, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     23      0.365652  2 O  pz                37      0.365652  3 O  pz         
@@ -699,14 +667,14 @@ task scf gradient
      6     -0.178111  1 Mg s          
 
  Vector   19  Occ=2.000000D+00  E=-4.271035D-01
-              MO Center= -8.5D-15, -6.0D-14, -1.2D-01, r^2= 1.9D+00
+              MO Center= -4.1D-15,  2.3D-14, -1.2D-01, r^2= 1.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     21      0.436296  2 O  px                35     -0.436296  3 O  px         
     25      0.375622  2 O  px                39     -0.375622  3 O  px         
 
  Vector   20  Occ=2.000000D+00  E=-4.260490D-01
-              MO Center=  7.2D-15, -1.1D-13, -2.0D-02, r^2= 2.2D+00
+              MO Center=  2.6D-15,  2.1D-13, -2.0D-02, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     22      0.370093  2 O  py                36      0.370093  3 O  py         
@@ -715,7 +683,7 @@ task scf gradient
     27     -0.200671  2 O  pz                41      0.200671  3 O  pz         
 
  Vector   21  Occ=2.000000D+00  E=-2.870363D-01
-              MO Center= -8.3D-16, -3.0D-14,  1.3D+00, r^2= 2.1D+00
+              MO Center= -4.8D-16, -7.3D-15,  1.3D+00, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     67      0.440008  5 C  px                63      0.422745  5 C  px         
@@ -724,27 +692,27 @@ task scf gradient
     39     -0.197014  3 O  px         
 
  Vector   22  Occ=0.000000D+00  E= 6.290606D-02
-              MO Center=  1.0D-14,  4.9D-14, -2.7D+00, r^2= 5.3D+00
+              MO Center=  2.2D-15, -3.7D-14, -2.7D+00, r^2= 5.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.122446  1 Mg s                 13     -0.430914  1 Mg pz         
      6     -0.202652  1 Mg s                  2     -0.170902  1 Mg s          
 
  Vector   23  Occ=0.000000D+00  E= 1.054080D-01
-              MO Center= -1.8D-14,  8.4D-16, -1.7D+00, r^2= 9.3D+00
+              MO Center= -1.6D-14, -1.7D-16, -1.7D+00, r^2= 9.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      1.133584  1 Mg px                53     -0.156079  4 C  px         
 
  Vector   24  Occ=0.000000D+00  E= 1.168447D-01
-              MO Center=  8.3D-16,  4.8D-14, -1.8D+00, r^2= 9.7D+00
+              MO Center=  1.3D-16, -8.1D-15, -1.8D+00, r^2= 9.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      1.222094  1 Mg py                 8     -0.226063  1 Mg py         
     54     -0.159715  4 C  py         
 
  Vector   25  Occ=0.000000D+00  E= 1.390934D-01
-              MO Center=  7.5D-15, -1.4D-13, -8.1D-01, r^2= 1.0D+01
+              MO Center=  1.3D-14, -2.0D-15, -8.1D-01, r^2= 1.0D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.381022  1 Mg pz                10      1.112350  1 Mg s          
@@ -754,7 +722,7 @@ task scf gradient
     40     -0.164106  3 O  py                24     -0.153229  2 O  s          
 
  Vector   26  Occ=0.000000D+00  E= 2.764570D-01
-              MO Center=  4.3D-14,  2.1D-15,  9.9D-01, r^2= 2.4D+00
+              MO Center=  1.5D-14, -3.0D-15,  9.9D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     53      0.840778  4 C  px                67     -0.701436  5 C  px         
@@ -764,7 +732,7 @@ task scf gradient
     35     -0.189385  3 O  px                11      0.158612  1 Mg px         
 
  Vector   27  Occ=0.000000D+00  E= 2.797698D-01
-              MO Center= -4.1D-14,  7.2D-14, -2.4D+00, r^2= 4.7D+00
+              MO Center= -8.1D-15,  8.8D-14, -2.4D+00, r^2= 4.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.646437  1 Mg s                 10     -1.444068  1 Mg s          
@@ -772,7 +740,7 @@ task scf gradient
     55     -0.337236  4 C  pz                69     -0.191054  5 C  pz         
 
  Vector   28  Occ=0.000000D+00  E= 3.223186D-01
-              MO Center=  8.2D-16,  2.6D-12,  2.5D+00, r^2= 3.9D+00
+              MO Center= -1.1D-15,  6.3D-12,  2.5D+00, r^2= 3.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     66      2.086754  5 C  s                 76     -1.566620  6 H  s          
@@ -781,7 +749,7 @@ task scf gradient
     52      0.150718  4 C  s          
 
  Vector   29  Occ=0.000000D+00  E= 3.344127D-01
-              MO Center=  5.1D-16, -2.3D-12,  2.0D+00, r^2= 5.2D+00
+              MO Center= -6.4D-16, -6.0D-12,  2.0D+00, r^2= 5.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     76      1.687412  6 H  s                 78     -1.687412  7 H  s          
@@ -790,14 +758,14 @@ task scf gradient
     54     -0.275728  4 C  py                50      0.168408  4 C  py         
 
  Vector   30  Occ=0.000000D+00  E= 3.577515D-01
-              MO Center= -2.9D-15,  1.2D-14, -1.6D+00, r^2= 4.3D+00
+              MO Center= -1.4D-15,  3.5D-15, -1.6D+00, r^2= 4.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.408366  1 Mg px                11     -0.823189  1 Mg px         
      3     -0.271509  1 Mg px         
 
  Vector   31  Occ=0.000000D+00  E= 3.998481D-01
-              MO Center=  2.4D-15, -4.4D-14, -1.4D+00, r^2= 6.2D+00
+              MO Center=  2.8D-15, -2.2D-13, -1.4D+00, r^2= 6.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.261567  1 Mg py                68     -0.773356  5 C  py         
@@ -807,7 +775,7 @@ task scf gradient
     24      0.197070  2 O  s                 38     -0.197070  3 O  s          
 
  Vector   32  Occ=0.000000D+00  E= 4.634288D-01
-              MO Center=  2.8D-15,  9.9D-15, -1.5D+00, r^2= 4.2D+00
+              MO Center= -6.4D-16, -2.7D-15, -1.5D+00, r^2= 4.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      0.949922  1 Mg pz                52      0.888643  4 C  s          
@@ -817,7 +785,7 @@ task scf gradient
     69      0.307023  5 C  pz                76      0.170076  6 H  s          
 
  Vector   33  Occ=0.000000D+00  E= 4.965908D-01
-              MO Center= -5.3D-16,  4.5D-13,  1.6D+00, r^2= 3.9D+00
+              MO Center=  3.7D-16,  3.8D-15,  1.6D+00, r^2= 3.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     52      4.309826  4 C  s                 66     -2.961984  5 C  s          
@@ -827,7 +795,7 @@ task scf gradient
     26     -0.268908  2 O  py                40      0.268908  3 O  py         
 
  Vector   34  Occ=0.000000D+00  E= 5.279164D-01
-              MO Center= -3.8D-15, -4.7D-15, -1.6D+00, r^2= 2.8D+00
+              MO Center= -2.5D-15,  2.4D-15, -1.6D+00, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.061959  1 Mg d -2              25      0.183317  2 O  px         
@@ -865,48 +833,16 @@ task scf gradient
      0   0 0 0      0.000000      0.000000     42.000000
 
      1   1 0 0      0.000000      0.000000      0.000000
-     1   0 1 0      0.000000      0.000000      0.000000
+     1   0 1 0     -0.000000      0.000000      0.000000
      1   0 0 1     -5.369794      0.000000      0.000000
 
      2   2 0 0    -22.497278      0.000000      0.000000
      2   1 1 0     -0.000000      0.000000      0.000000
-     2   1 0 1      0.000000      0.000000      0.000000
+     2   1 0 1     -0.000000      0.000000      0.000000
      2   0 2 0    -29.380976      0.000000     77.702320
-     2   0 1 1      0.000000      0.000000      0.000000
+     2   0 1 1     -0.000000      0.000000      0.000000
      2   0 0 2     -8.206662      0.000000    243.895748
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                               NWChem Gradients Module
                               -----------------------
 
@@ -924,67 +860,67 @@ nuclear repulsion gradient
      0.000000    -1.659115    -1.746625
 
 weighted density gradient  
-    -0.000000     0.000000     0.053017
+     0.000000    -0.000000     0.053017
      0.000000     0.283984     0.134648
     -0.000000    -0.283984     0.134648
-     0.000000     0.000000     0.018607
-    -0.000000     0.000000    -0.174926
+     0.000000    -0.000000     0.018607
+    -0.000000    -0.000000    -0.174926
      0.000000     0.163097    -0.082997
-    -0.000000    -0.163097    -0.082997
+     0.000000    -0.163097    -0.082997
 
 kinetic energy gradient  
-     0.000000    -0.000000   -34.298956
+    -0.000000     0.000000   -34.298956
     -0.000000   -32.744274    -1.745423
      0.000000    32.744274    -1.745423
-     0.000000    -0.000000     5.824307
-    -0.000000    -0.000000    23.793608
+    -0.000000     0.000000     5.824307
+     0.000000     0.000000    23.793608
     -0.000000    -4.754742     4.085944
-     0.000000     4.754742     4.085944
+    -0.000000     4.754742     4.085944
 
 2-electron gradient  
-    -0.000000     0.000000    15.477242
+     0.000000    -0.000000    15.477242
      0.000000    16.661005     1.241574
     -0.000000   -16.661005     1.241574
-    -0.000000     0.000000     0.159537
-     0.000000     0.000000   -13.586702
+     0.000000    -0.000000     0.159537
+    -0.000000    -0.000000   -13.586702
      0.000000     2.948889    -2.266612
-    -0.000000    -2.948889    -2.266612
+     0.000000    -2.948889    -2.266612
 
 nuclear-cosmo charge gradient  
-     0.000000    -0.000000    -0.532421
+    -0.000000    -0.000000    -0.532421
      0.000000     0.244602     0.302149
-     0.000000    -0.244602     0.302149
-    -0.000000    -0.000000     0.126607
-     0.000000     0.000000    -0.194379
-    -0.000000     0.002610    -0.002052
-    -0.000000    -0.002610    -0.002052
+    -0.000000    -0.244602     0.302149
+    -0.000000     0.000000     0.126607
+     0.000000    -0.000000    -0.194379
+     0.000000     0.002610    -0.002052
+     0.000000    -0.002610    -0.002052
 
 electron-cosmo charge gradient  
-    -0.000000     0.000000     0.609671
+     0.000000     0.000000     0.609671
     -0.000000    -0.238813    -0.350436
-    -0.000000     0.238813    -0.350436
-     0.000000     0.000000    -0.134179
-    -0.000000    -0.000000     0.204399
-     0.000000    -0.018157     0.010490
-     0.000000     0.018157     0.010490
+     0.000000     0.238813    -0.350436
+     0.000000    -0.000000    -0.134179
+    -0.000000     0.000000     0.204399
+    -0.000000    -0.018157     0.010490
+    -0.000000     0.018157     0.010490
 
 cosmo charge-cosmo charge gradient  
      0.000000     0.000000    -0.017935
     -0.000000    -0.002275     0.008806
-     0.000000     0.002275     0.008806
-     0.000000     0.000000     0.001718
-    -0.000000    -0.000000    -0.001407
+    -0.000000     0.002275     0.008806
+    -0.000000     0.000000     0.001718
+     0.000000     0.000000    -0.001407
      0.000000    -0.000008     0.000006
-     0.000000     0.000008     0.000006
+    -0.000000     0.000008     0.000006
 
 total RHF gradient
      0.000000     0.000000     0.056864
-    -0.000000    -0.008989    -0.034537
-    -0.000000     0.008989    -0.034537
-     0.000000     0.000000     0.033512
-     0.000000    -0.000000    -0.017610
-    -0.000000     0.000804    -0.001847
-    -0.000000    -0.000804    -0.001847
+     0.000000    -0.008989    -0.034537
+     0.000000     0.008989    -0.034537
+    -0.000000     0.000000     0.033512
+    -0.000000    -0.000000    -0.017610
+     0.000000     0.000804    -0.001847
+     0.000000    -0.000804    -0.001847
 
 
 
@@ -993,22 +929,22 @@ total RHF gradient
     atom               coordinates                        gradient
                  x          y          z           x          y          z
    1 mg      0.000000   0.000000  -2.966741    0.000000   0.000000   0.056864
-   2 o       0.000000  -2.114790  -0.224240   -0.000000  -0.008989  -0.034537
-   3 o       0.000000   2.114790  -0.224240   -0.000000   0.008989  -0.034537
-   4 c       0.000000   0.000000   1.218908    0.000000   0.000000   0.033512
-   5 c       0.000000   0.000000   3.729953    0.000000  -0.000000  -0.017610
-   6 h       0.000000  -1.752848   4.747782   -0.000000   0.000804  -0.001847
-   7 h       0.000000   1.752848   4.747782   -0.000000  -0.000804  -0.001847
+   2 o       0.000000  -2.114790  -0.224240    0.000000  -0.008989  -0.034537
+   3 o       0.000000   2.114790  -0.224240    0.000000   0.008989  -0.034537
+   4 c       0.000000   0.000000   1.218908   -0.000000   0.000000   0.033512
+   5 c       0.000000   0.000000   3.729953   -0.000000  -0.000000  -0.017610
+   6 h       0.000000  -1.752848   4.747782    0.000000   0.000804  -0.001847
+   7 h       0.000000   1.752848   4.747782    0.000000  -0.000804  -0.001847
 
                  ----------------------------------------
                  |  Time  |  1-e(secs)   |  2-e(secs)   |
                  ----------------------------------------
-                 |  CPU   |       0.01   |       0.75   |
+                 |  CPU   |       0.01   |       0.80   |
                  ----------------------------------------
-                 |  WALL  |       0.01   |       0.75   |
+                 |  WALL  |       0.01   |       0.80   |
                  ----------------------------------------
 
- Task  times  cpu:        7.8s     wall:        7.8s
+ Task  times  cpu:        7.9s     wall:        7.9s
 
 
                                 NWChem Input Module
@@ -1089,4 +1025,4 @@ MA usage statistics:
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:        7.8s     wall:        7.8s
+ Total times  cpu:        7.9s     wall:        7.9s

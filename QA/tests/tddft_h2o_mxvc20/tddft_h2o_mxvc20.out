@@ -110,9 +110,9 @@ task tddft energy
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:43:42 2026
+    date            = Thu Dec 31 16:06:41 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -251,8 +251,6 @@ task tddft energy
 
 
 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gss                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gss                                                                                                                                                                                            
                       Basis "ao basis" -> "" (spherical)
                       -----
   O (Oxygen)
@@ -431,7 +429,7 @@ task tddft energy
 
  Integral file          = ./tddft_h2o_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74070
+ Max. records in memory =      3        Max. records in file   =  73865
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -441,7 +439,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./tddft_h2o_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      7        Max. recs in file   =    395016
+ Max. records in memory =      7        Max. recs in file   =    393922
 
 
            Memory utilization after 1st SCF pass: 
@@ -452,19 +450,19 @@ File balance: exchanges=     0  moved=     0  time=   0.0
  ---------------- ----- ----------------- --------- --------- ---------  ------
  d= 0,ls=0.0,diis     1    -76.3821893045 -8.55D+01  2.51D-02  3.55D-01     0.1
  d= 0,ls=0.0,diis     2    -76.3765802132  5.61D-03  1.39D-02  4.59D-01     0.1
- d= 0,ls=0.0,diis     3    -76.4173346749 -4.08D-02  1.74D-03  9.03D-03     0.1
- d= 0,ls=0.0,diis     4    -76.4181524560 -8.18D-04  1.26D-04  6.71D-05     0.1
- d= 0,ls=0.0,diis     5    -76.4181590298 -6.57D-06  8.53D-06  1.27D-07     0.1
- d= 0,ls=0.0,diis     6    -76.4181590424 -1.26D-08  1.05D-06  8.15D-10     0.1
+ d= 0,ls=0.0,diis     3    -76.4173346753 -4.08D-02  1.74D-03  9.03D-03     0.1
+ d= 0,ls=0.0,diis     4    -76.4181524564 -8.18D-04  1.26D-04  6.71D-05     0.1
+ d= 0,ls=0.0,diis     5    -76.4181590302 -6.57D-06  8.53D-06  1.27D-07     0.1
+ d= 0,ls=0.0,diis     6    -76.4181590428 -1.26D-08  1.05D-06  8.15D-10     0.1
 
 
-         Total DFT energy =      -76.418159042409
-      One electron energy =     -123.037475322984
-           Coulomb energy =       46.859046390932
-    Exchange-Corr. energy =       -9.359171492908
+         Total DFT energy =      -76.418159042787
+      One electron energy =     -123.037475322896
+           Coulomb energy =       46.859046390797
+    Exchange-Corr. energy =       -9.359171493239
  Nuclear repulsion energy =        9.119441382552
 
- Numeric. integr. density =       10.000001122909
+ Numeric. integr. density =       10.000001123456
 
      Total iterative time =      0.1s
 
@@ -485,13 +483,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-1.913288D+01  Symmetry=a1
-              MO Center= -7.1D-15, -1.0D-15,  1.2D-01, r^2= 1.5D-02
+              MO Center= -2.5D-13, -9.2D-14,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994916  1 O  s                  2      0.027862  1 O  s          
 
  Vector    2  Occ=2.000000D+00  E=-9.959839D-01  Symmetry=a1
-              MO Center=  5.9D-13, -3.5D-13, -8.7D-02, r^2= 5.0D-01
+              MO Center=  2.7D-10,  2.0D-11, -8.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.468133  1 O  s                  6      0.416906  1 O  s          
@@ -500,7 +498,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.040831  1 O  pz         
 
  Vector    3  Occ=2.000000D+00  E=-5.137816D-01  Symmetry=b1
-              MO Center=  6.2D-13, -8.5D-14, -1.1D-01, r^2= 7.9D-01
+              MO Center= -3.7D-10,  2.1D-12, -1.1D-01, r^2= 7.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.513659  1 O  px                 7      0.246994  1 O  px         
@@ -509,7 +507,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.028884  1 O  d  1       
 
  Vector    4  Occ=2.000000D+00  E=-3.693329D-01  Symmetry=a1
-              MO Center=  9.3D-13, -5.9D-13,  1.9D-01, r^2= 6.9D-01
+              MO Center=  1.3D-10,  2.2D-11,  1.9D-01, r^2= 6.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.551505  1 O  pz                 9      0.369105  1 O  pz         
@@ -519,14 +517,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.083172  1 O  s                 12     -0.028923  1 O  d  0       
 
  Vector    5  Occ=2.000000D+00  E=-2.906710D-01  Symmetry=b2
-              MO Center=  1.6D-13,  5.9D-13,  9.4D-02, r^2= 5.9D-01
+              MO Center=  2.0D-12, -4.5D-11,  9.4D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.643786  1 O  py                 8      0.494752  1 O  py         
     11     -0.029178  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.822772D-02  Symmetry=a1
-              MO Center=  1.7D-11,  2.1D-13, -6.0D-01, r^2= 2.4D+00
+              MO Center=  8.2D-10,  2.5D-13, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.100769  1 O  s                 16     -0.942822  2 H  s          
@@ -536,7 +534,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.089640  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E= 1.519623D-01  Symmetry=b1
-              MO Center= -1.9D-11, -1.3D-14, -5.7D-01, r^2= 2.5D+00
+              MO Center= -8.3D-10, -1.0D-21, -5.7D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.287016  2 H  s                 21     -1.287016  3 H  s          
@@ -544,7 +542,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.103131  2 H  s                 20     -0.103131  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 7.577283D-01  Symmetry=b1
-              MO Center=  2.9D-11, -1.8D-14, -2.6D-01, r^2= 1.7D+00
+              MO Center=  6.8D-10,  1.8D-12, -2.6D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.795127  2 H  s                 21      0.795127  3 H  s          
@@ -554,7 +552,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24      0.099648  3 H  pz                17      0.049597  2 H  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.095699D-01  Symmetry=a1
-              MO Center= -2.6D-11,  2.7D-14, -3.0D-01, r^2= 1.5D+00
+              MO Center= -6.1D-10,  2.8D-12, -3.0D-01, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.681268  2 H  s                 21      0.681268  3 H  s          
@@ -564,13 +562,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.215608  1 O  d  2              17     -0.159797  2 H  px         
 
  Vector   10  Occ=0.000000D+00  E= 8.924126D-01  Symmetry=b2
-              MO Center=  1.3D-13, -7.2D-13,  1.1D-01, r^2= 1.1D+00
+              MO Center=  4.3D-12, -1.3D-11,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.037194  1 O  py                 4      0.959792  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 9.318282D-01  Symmetry=a1
-              MO Center=  3.5D-12,  3.1D-13,  2.3D-01, r^2= 1.2D+00
+              MO Center= -1.5D-10,  5.6D-12,  2.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.105450  1 O  pz                 5     -0.686527  1 O  pz         
@@ -580,7 +578,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     21     -0.084092  3 H  s                  1      0.068373  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.016694D+00  Symmetry=b1
-              MO Center= -4.7D-12,  1.2D-25,  1.2D-01, r^2= 1.6D+00
+              MO Center=  1.1D-10, -2.2D-21,  1.2D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.795570  1 O  px                16     -0.963180  2 H  s          
@@ -590,7 +588,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.091003  1 O  d  1              19     -0.090210  2 H  pz         
 
  Vector   13  Occ=0.000000D+00  E= 1.334240D+00  Symmetry=a1
-              MO Center=  1.1D-13,  3.2D-13, -1.7D-01, r^2= 1.2D+00
+              MO Center= -5.5D-12,  8.2D-12, -1.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440558  1 O  s                  2     -1.448357  1 O  s          
@@ -600,14 +598,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.192328  2 H  pz                24     -0.192328  3 H  pz         
 
  Vector   14  Occ=0.000000D+00  E= 1.530653D+00  Symmetry=a2
-              MO Center=  2.1D-12,  6.3D-14, -1.3D-01, r^2= 7.7D-01
+              MO Center=  5.8D-11, -3.2D-12, -1.3D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.679845  1 O  d -2              18      0.350902  2 H  py         
     23     -0.350902  3 H  py         
 
  Vector   15  Occ=0.000000D+00  E= 1.551065D+00  Symmetry=a1
-              MO Center=  6.0D-13,  6.6D-14,  2.2D-02, r^2= 8.5D-01
+              MO Center= -3.2D-12, -3.1D-12,  2.2D-02, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.057115  1 O  s                 12     -0.679313  1 O  d  0       
@@ -617,14 +615,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19      0.208544  2 H  pz                24      0.208544  3 H  pz         
 
  Vector   16  Occ=0.000000D+00  E= 1.644936D+00  Symmetry=b2
-              MO Center= -1.4D-12,  3.2D-14,  2.1D-02, r^2= 7.6D-01
+              MO Center= -4.4D-11,  9.5D-14,  2.1D-02, r^2= 7.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.783340  1 O  d -1              18     -0.300928  2 H  py         
     23     -0.300928  3 H  py                 8      0.205288  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 2.256944D+00  Symmetry=a1
-              MO Center=  2.0D-12,  7.1D-14, -8.4D-02, r^2= 8.7D-01
+              MO Center=  4.1D-11,  1.3D-12, -8.4D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.111936  1 O  s                 14      0.916770  1 O  d  2       
@@ -634,7 +632,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.141007  2 H  px                22      0.141007  3 H  px         
 
  Vector   18  Occ=0.000000D+00  E= 2.269048D+00  Symmetry=b1
-              MO Center=  3.2D-13,  7.3D-15, -4.2D-01, r^2= 1.0D+00
+              MO Center= -2.6D-11, -2.4D-13, -4.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      0.582302  2 H  pz                24     -0.582302  3 H  pz         
@@ -644,7 +642,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.102932  2 H  s                 21     -0.102932  3 H  s          
 
  Vector   19  Occ=0.000000D+00  E= 2.451263D+00  Symmetry=b1
-              MO Center= -2.4D-12,  2.1D-14, -1.7D-01, r^2= 9.8D-01
+              MO Center=  4.2D-11,  2.5D-13, -1.7D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.797812  1 O  d  1              15     -0.538094  2 H  s          
@@ -654,21 +652,21 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.233444  3 H  pz                16      0.202062  2 H  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.642001D+00  Symmetry=a2
-              MO Center=  2.6D-11,  2.0D-14, -2.1D-01, r^2= 9.8D-01
+              MO Center=  7.8D-10, -1.2D-12, -2.1D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.880745  1 O  d -2              18     -0.708918  2 H  py         
     23      0.708918  3 H  py         
 
  Vector   21  Occ=0.000000D+00  E= 2.667690D+00  Symmetry=b2
-              MO Center= -2.7D-11,  1.9D-14, -3.0D-01, r^2= 1.0D+00
+              MO Center= -8.1D-10,  8.1D-13, -3.0D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      0.762838  2 H  py                23      0.762838  3 H  py         
     11      0.736825  1 O  d -1               8     -0.417519  1 O  py         
 
  Vector   22  Occ=0.000000D+00  E= 3.029695D+00  Symmetry=a1
-              MO Center= -1.4D-12,  1.3D-14, -2.2D-01, r^2= 1.0D+00
+              MO Center= -4.0D-11, -5.4D-13, -2.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.892639  1 O  d  0              19      0.677489  2 H  pz         
@@ -678,7 +676,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.163928  1 O  s                 15     -0.086935  2 H  s          
 
  Vector   23  Occ=0.000000D+00  E= 3.346830D+00  Symmetry=a1
-              MO Center=  3.2D-12,  2.5D-15, -3.4D-01, r^2= 1.1D+00
+              MO Center= -3.6D-11,  9.3D-13, -3.4D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.941883  1 O  s                 15     -0.959024  2 H  s          
@@ -688,7 +686,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.578883  3 H  pz                 5     -0.559237  1 O  pz         
 
  Vector   24  Occ=0.000000D+00  E= 3.532723D+00  Symmetry=b1
-              MO Center= -3.8D-12,  5.4D-15, -9.9D-02, r^2= 1.2D+00
+              MO Center= -1.8D-11,  4.5D-13, -9.9D-02, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.483521  1 O  d  1               7      1.341975  1 O  px         
@@ -720,8 +718,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.802272     -0.401136     -0.401136      0.000000
 
      2   2 0 0     -3.176299     -3.647187     -3.647187      4.118075
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
-     2   1 0 1      0.000000      0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -5.297956     -2.648978     -2.648978      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 0 2     -4.417685     -3.223762     -3.223762      2.029839
@@ -814,12 +812,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----  ------  ------  ---------  ---------  --------- 
   Convergence criterion met
 
-  Ground state a1        -76.418159042409 a.u.
+  Ground state a1        -76.418159042787 a.u.
 
   ----------------------------------------------------------------------------
   Root   1 singlet b2             0.296897310 a.u.                8.0790 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.27830   Z  0.00000
+     Transition Moments    X -0.00000   Y  0.27830   Z -0.00000
      Transition Moments   XX -0.00000  XY  0.00000  XZ  0.00000
      Transition Moments   YY -0.00000  YZ -0.06959  ZZ -0.00000
      Dipole Oscillator Strength                    0.0153299725
@@ -840,9 +838,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   2 singlet a2             0.368790434 a.u.               10.0353 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y -0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY  0.24179  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ  0.00000  ZZ -0.00000
+     Transition Moments    X -0.00000   Y  0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY -0.24179  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000000156
      Magnetic Dipole                               0.0000003368
@@ -857,13 +855,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.4903 Angstrom
      Pearson C.C. =  -0.0001
 
-     Occ.    5  b2  ---  Virt.    7  b1      -0.99928
+     Occ.    5  b2  ---  Virt.    7  b1       0.99928
   ----------------------------------------------------------------------------
   Root   3 singlet a1             0.390101371 a.u.               10.6152 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z -0.62301
-     Transition Moments   XX  0.62561  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.10630  YZ -0.00000  ZZ  0.44043
+     Transition Moments    X -0.00000   Y  0.00000   Z  0.62301
+     Transition Moments   XX -0.62561  XY  0.00000  XZ  0.00000
+     Transition Moments   YY -0.10630  YZ -0.00000  ZZ -0.44043
      Dipole Oscillator Strength                    0.1009422626
      Electric Quadrupole                           0.0000000219
      Magnetic Dipole                               0.0000000000
@@ -878,18 +876,18 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.7172 Angstrom
      Pearson C.C. =  -0.0097
 
-     Occ.    3  b1  ---  Virt.    7  b1       0.14093
-     Occ.    4  a1  ---  Virt.    6  a1      -0.98765
+     Occ.    3  b1  ---  Virt.    7  b1      -0.14093
+     Occ.    4  a1  ---  Virt.    6  a1       0.98765
   ----------------------------------------------------------------------------
   Root   4 singlet b1             0.468695331 a.u.               12.7539 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.49419   Y  0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.56023
-     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
-     Dipole Oscillator Strength                    0.0763111481
+     Transition Moments    X  0.49419   Y  0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY -0.00000  XZ -0.56023
+     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
+     Dipole Oscillator Strength                    0.0763111482
      Electric Quadrupole                           0.0000001721
      Magnetic Dipole                               0.0000005576
-     Total Oscillator Strength                     0.0763118778
+     Total Oscillator Strength                     0.0763118779
 
           sigma_e =   1.5732 Angstrom
           sigma_h =   0.8383 Angstrom
@@ -900,13 +898,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.6796 Angstrom
      Pearson C.C. =  -0.0265
 
-     Occ.    3  b1  ---  Virt.    6  a1       0.20329
-     Occ.    4  a1  ---  Virt.    7  b1      -0.97684
+     Occ.    3  b1  ---  Virt.    6  a1      -0.20329
+     Occ.    4  a1  ---  Virt.    7  b1       0.97684
   ----------------------------------------------------------------------------
   Root   5 singlet b1             0.536968859 a.u.               14.6117 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -1.11248   Y  0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.98635
+     Transition Moments    X  1.11248   Y -0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY -0.00000  XZ -0.98635
      Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.4430417301
      Electric Quadrupole                           0.0000008021
@@ -922,18 +920,18 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.3719 Angstrom
      Pearson C.C. =   0.0244
 
-     Occ.    3  b1  ---  Virt.    6  a1      -0.97778
-     Occ.    4  a1  ---  Virt.    7  b1      -0.20087
+     Occ.    3  b1  ---  Virt.    6  a1       0.97778
+     Occ.    4  a1  ---  Virt.    7  b1       0.20087
   ----------------------------------------------------------------------------
   Root   6 singlet a1             0.663211597 a.u.               18.0469 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y -0.00000   Z  0.74693
+     Transition Moments    X  0.00000   Y  0.00000   Z  0.74693
      Transition Moments   XX -2.03900  XY -0.00000  XZ -0.00000
-     Transition Moments   YY -0.12815  YZ  0.00000  ZZ -0.66156
+     Transition Moments   YY -0.12815  YZ -0.00000  ZZ -0.66156
      Dipole Oscillator Strength                    0.2466708131
      Electric Quadrupole                           0.0000015102
      Magnetic Dipole                               0.0000000000
-     Total Oscillator Strength                     0.2466723233
+     Total Oscillator Strength                     0.2466723234
 
           sigma_e =   1.6140 Angstrom
           sigma_h =   0.8837 Angstrom
@@ -953,9 +951,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   7 singlet a2             0.961894595 a.u.               26.1745 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y -0.00000   Z -0.00000
-     Transition Moments   XX  0.00000  XY -0.42378  XZ -0.00000
-     Transition Moments   YY  0.00000  YZ -0.00000  ZZ  0.00000
+     Transition Moments    X  0.00000   Y -0.00000   Z  0.00000
+     Transition Moments   XX  0.00000  XY -0.42378  XZ  0.00000
+     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000008511
      Magnetic Dipole                               0.0000004790
@@ -974,9 +972,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   8 singlet b2             1.016902960 a.u.               27.6713 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.36327   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ  0.27751  ZZ -0.00000
+     Transition Moments    X -0.00000   Y -0.36327   Z  0.00000
+     Transition Moments   XX  0.00000  XY  0.00000  XZ  0.00000
+     Transition Moments   YY -0.00000  YZ -0.27751  ZZ  0.00000
      Dipole Oscillator Strength                    0.0894623106
      Electric Quadrupole                           0.0000004312
      Magnetic Dipole                               0.0000003077
@@ -991,15 +989,15 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   1.7165 Angstrom
      Pearson C.C. =   0.0029
 
-     Occ.    5  b2  ---  Virt.    9  a1      -0.97630
-     Occ.    5  b2  ---  Virt.   11  a1      -0.20792
+     Occ.    5  b2  ---  Virt.    9  a1       0.97630
+     Occ.    5  b2  ---  Virt.   11  a1       0.20792
   ----------------------------------------------------------------------------
-  Root   9 singlet a1             1.022240745 a.u.               27.8166 eV 
+  Root   9 singlet a1             1.022240746 a.u.               27.8166 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.00000   Y  0.00000   Z -0.22800
-     Transition Moments   XX  0.83373  XY  0.00000  XZ -0.00000
+     Transition Moments   XX  0.83373  XY -0.00000  XZ -0.00000
      Transition Moments   YY -0.19733  YZ  0.00000  ZZ  0.51162
-     Dipole Oscillator Strength                    0.0354259651
+     Dipole Oscillator Strength                    0.0354259650
      Electric Quadrupole                           0.0000015827
      Magnetic Dipole                               0.0000000000
      Total Oscillator Strength                     0.0354275478
@@ -1019,9 +1017,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root  10 singlet b1             1.075676350 a.u.               29.2707 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.48323   Y -0.00000   Z  0.00000
-     Transition Moments   XX  0.00000  XY -0.00000  XZ -0.15223
-     Transition Moments   YY -0.00000  YZ -0.00000  ZZ  0.00000
+     Transition Moments    X  0.48323   Y  0.00000   Z -0.00000
+     Transition Moments   XX -0.00000  XY  0.00000  XZ -0.15223
+     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.1674579746
      Electric Quadrupole                           0.0000001536
      Magnetic Dipole                               0.0000021747
@@ -1043,11 +1041,11 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               Target root =      1
           Target symmetry = none
-      Ground state energy =    -76.418159042409
-        Excitation energy =      0.296897310249
-     Excited state energy =    -76.121261732159
+      Ground state energy =    -76.418159042787
+        Excitation energy =      0.296897310276
+     Excited state energy =    -76.121261732511
 
-  stored tddft:energy   -76.121261732159141     
+  stored tddft:energy   -76.121261732511201     
 
    10 smallest eigenvalue differences (eV) 
 --------------------------------------------------------
@@ -1079,7 +1077,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----  ------  ------  ---------  ---------  --------- 
   Convergence criterion met
 
-  Ground state a1        -76.418159042409 a.u.
+  Ground state a1        -76.418159042787 a.u.
 
   ----------------------------------------------------------------------------
   Root   1 triplet b2             0.268197330 a.u.                7.2980 eV 
@@ -1087,7 +1085,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    5  b2  ---  Virt.    6  a1      -0.99850
+     Occ.    5  b2  ---  Virt.    6  a1       0.99850
   ----------------------------------------------------------------------------
   Root   2 triplet a1             0.345507938 a.u.                9.4018 eV 
   ----------------------------------------------------------------------------
@@ -1110,31 +1108,31 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    6  a1      -0.23009
-     Occ.    4  a1  ---  Virt.    7  b1      -0.96940
-     Occ.    4  a1  ---  Virt.    8  b1      -0.06508
+     Occ.    3  b1  ---  Virt.    6  a1       0.23009
+     Occ.    4  a1  ---  Virt.    7  b1       0.96940
+     Occ.    4  a1  ---  Virt.    8  b1       0.06508
   ----------------------------------------------------------------------------
   Root   5 triplet b1             0.483304553 a.u.               13.1514 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    6  a1      -0.96959
-     Occ.    3  b1  ---  Virt.    9  a1      -0.05492
-     Occ.    4  a1  ---  Virt.    7  b1       0.23261
+     Occ.    3  b1  ---  Virt.    6  a1       0.96959
+     Occ.    3  b1  ---  Virt.    9  a1       0.05492
+     Occ.    4  a1  ---  Virt.    7  b1      -0.23261
   ----------------------------------------------------------------------------
   Root   6 triplet a1             0.546670542 a.u.               14.8757 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    2  a1  ---  Virt.    6  a1       0.05797
-     Occ.    3  b1  ---  Virt.    7  b1      -0.99068
-     Occ.    3  b1  ---  Virt.    8  b1      -0.07150
-     Occ.    3  b1  ---  Virt.   12  b1      -0.05436
-     Occ.    4  a1  ---  Virt.    6  a1       0.07112
+     Occ.    2  a1  ---  Virt.    6  a1      -0.05797
+     Occ.    3  b1  ---  Virt.    7  b1       0.99068
+     Occ.    3  b1  ---  Virt.    8  b1       0.07150
+     Occ.    3  b1  ---  Virt.   12  b1       0.05436
+     Occ.    4  a1  ---  Virt.    6  a1      -0.07112
   ----------------------------------------------------------------------------
-  Root   7 triplet a1             0.947720117 a.u.               25.7888 eV 
+  Root   7 triplet a1             0.947720118 a.u.               25.7888 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
@@ -1175,13 +1173,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
               Target root =      1
           Target symmetry = none
-      Ground state energy =    -76.418159042409
-        Excitation energy =      0.268197330312
-     Excited state energy =    -76.149961712096
+      Ground state energy =    -76.418159042787
+        Excitation energy =      0.268197330344
+     Excited state energy =    -76.149961712443
 
-  stored tddft:energy   -76.149961712096385     
+  stored tddft:energy   -76.149961712442817     
 
- Task  times  cpu:        2.3s     wall:        2.3s
+ Task  times  cpu:        2.6s     wall:        2.6s
 
 
                                 NWChem Input Module
@@ -1298,8 +1296,8 @@ TDDFT H2O B3LYP/6-31G** QA TEST
      6 a1          7 b1          8 b1          9 a1         10 b2      
     11 a1         12 b1         13 a1         14 a2         15 a1      
 
-   Time after variat. SCF:      2.3
-   Time prior to 1st pass:      2.3
+   Time after variat. SCF:      2.6
+   Time prior to 1st pass:      2.6
  Local filesystem for scratch_dir
 
  #quartets = 3.081D+03 #integrals = 2.434D+04 #direct =  0.0% #cached =100.0%
@@ -1307,7 +1305,7 @@ TDDFT H2O B3LYP/6-31G** QA TEST
 
  Integral file          = ./tddft_h2o_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74069
+ Max. records in memory =      3        Max. records in file   =  73863
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1317,7 +1315,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./tddft_h2o_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      7        Max. recs in file   =    395006
+ Max. records in memory =      7        Max. recs in file   =    393911
 
 
            Memory utilization after 1st SCF pass: 
@@ -1326,14 +1324,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  1.02D-07  6.58D-12     2.4
- d= 0,ls=0.0,diis     2    -76.4181590425  2.84D-14  6.11D-08  9.67D-12     2.4
+ d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  1.02D-07  6.57D-12     2.7
+ d= 0,ls=0.0,diis     2    -76.4181590425 -7.11D-14  6.11D-08  9.67D-12     2.7
 
 
          Total DFT energy =      -76.418159042521
-      One electron energy =     -123.037516924312
-           Coulomb energy =       46.859093061951
-    Exchange-Corr. energy =       -9.359176562712
+      One electron energy =     -123.037516924439
+           Coulomb energy =       46.859093062095
+    Exchange-Corr. energy =       -9.359176562728
  Nuclear repulsion energy =        9.119441382552
 
  Numeric. integr. density =       10.000001122911
@@ -1357,13 +1355,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-1.913288D+01  Symmetry=a1
-              MO Center= -9.4D-15,  3.1D-18,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.8D-14, -1.5D-16,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994916  1 O  s                  2      0.027862  1 O  s          
 
  Vector    2  Occ=2.000000D+00  E=-9.959836D-01  Symmetry=a1
-              MO Center= -2.6D-12,  3.5D-14, -8.7D-02, r^2= 5.0D-01
+              MO Center= -1.8D-11, -1.9D-13, -8.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.468133  1 O  s                  6      0.416906  1 O  s          
@@ -1372,7 +1370,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.040831  1 O  pz         
 
  Vector    3  Occ=2.000000D+00  E=-5.137814D-01  Symmetry=b1
-              MO Center=  2.5D-12, -1.2D-27, -1.1D-01, r^2= 7.9D-01
+              MO Center=  1.8D-11, -4.7D-14, -1.1D-01, r^2= 7.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.513659  1 O  px                 7      0.246994  1 O  px         
@@ -1381,7 +1379,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.028884  1 O  d  1       
 
  Vector    4  Occ=2.000000D+00  E=-3.693328D-01  Symmetry=a1
-              MO Center=  2.4D-13,  1.7D-14,  1.9D-01, r^2= 6.9D-01
+              MO Center= -7.7D-12, -7.8D-13,  1.9D-01, r^2= 6.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.551505  1 O  pz                 9      0.369105  1 O  pz         
@@ -1391,14 +1389,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.083172  1 O  s                 12     -0.028923  1 O  d  0       
 
  Vector    5  Occ=2.000000D+00  E=-2.906707D-01  Symmetry=b2
-              MO Center= -9.2D-14, -5.6D-14,  9.4D-02, r^2= 5.9D-01
+              MO Center= -2.3D-12,  5.4D-13,  9.4D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.643785  1 O  py                 8      0.494752  1 O  py         
     11     -0.029178  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.822766D-02  Symmetry=a1
-              MO Center= -6.3D-17,  2.6D-14, -6.0D-01, r^2= 2.4D+00
+              MO Center= -7.7D-11,  4.3D-13, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.100769  1 O  s                 16     -0.942822  2 H  s          
@@ -1408,7 +1406,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.089640  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E= 1.519623D-01  Symmetry=b1
-              MO Center= -4.2D-14,  5.1D-27, -5.7D-01, r^2= 2.5D+00
+              MO Center=  7.7D-11, -7.3D-15, -5.7D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.287016  2 H  s                 21     -1.287016  3 H  s          
@@ -1416,7 +1414,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.103131  2 H  s                 20     -0.103131  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 7.577283D-01  Symmetry=b1
-              MO Center=  3.1D-12,  3.6D-15, -2.6D-01, r^2= 1.7D+00
+              MO Center= -6.4D-11, -4.1D-15, -2.6D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.795127  2 H  s                 21      0.795127  3 H  s          
@@ -1426,7 +1424,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24      0.099648  3 H  pz                17      0.049597  2 H  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.095699D-01  Symmetry=a1
-              MO Center= -2.4D-12,  1.1D-15, -3.0D-01, r^2= 1.5D+00
+              MO Center=  6.8D-11, -3.8D-13, -3.0D-01, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.681268  2 H  s                 21      0.681268  3 H  s          
@@ -1436,13 +1434,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.215608  1 O  d  2              17     -0.159797  2 H  px         
 
  Vector   10  Occ=0.000000D+00  E= 8.924128D-01  Symmetry=b2
-              MO Center= -4.4D-14,  6.1D-14,  1.1D-01, r^2= 1.1D+00
+              MO Center= -6.8D-13, -6.3D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.037194  1 O  py                 4      0.959792  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 9.318283D-01  Symmetry=a1
-              MO Center= -1.4D-12, -5.9D-15,  2.3D-01, r^2= 1.2D+00
+              MO Center= -5.7D-11,  5.8D-13,  2.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.105451  1 O  pz                 5     -0.686528  1 O  pz         
@@ -1452,7 +1450,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     21     -0.084091  3 H  s                  1      0.068373  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.016694D+00  Symmetry=b1
-              MO Center=  9.4D-13, -5.4D-28,  1.2D-01, r^2= 1.6D+00
+              MO Center=  3.9D-11,  1.8D-14,  1.2D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.795570  1 O  px                16     -0.963180  2 H  s          
@@ -1462,7 +1460,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.091003  1 O  d  1              19     -0.090210  2 H  pz         
 
  Vector   13  Occ=0.000000D+00  E= 1.334240D+00  Symmetry=a1
-              MO Center= -4.1D-13, -4.9D-14, -1.7D-01, r^2= 1.2D+00
+              MO Center=  1.0D-11,  2.9D-13, -1.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440558  1 O  s                  2     -1.448357  1 O  s          
@@ -1472,14 +1470,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.192328  2 H  pz                24     -0.192328  3 H  pz         
 
  Vector   14  Occ=0.000000D+00  E= 1.530653D+00  Symmetry=a2
-              MO Center= -8.9D-13,  8.3D-16, -1.3D-01, r^2= 7.7D-01
+              MO Center= -3.0D-12,  1.6D-14, -1.3D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.679845  1 O  d -2              18      0.350903  2 H  py         
     23     -0.350903  3 H  py         
 
  Vector   15  Occ=0.000000D+00  E= 1.551065D+00  Symmetry=a1
-              MO Center= -1.9D-13, -8.9D-15,  2.2D-02, r^2= 8.5D-01
+              MO Center= -4.3D-13,  3.8D-14,  2.2D-02, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.057116  1 O  s                 12     -0.679313  1 O  d  0       
@@ -1489,14 +1487,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19      0.208544  2 H  pz                24      0.208544  3 H  pz         
 
  Vector   16  Occ=0.000000D+00  E= 1.644937D+00  Symmetry=b2
-              MO Center=  5.7D-13, -8.8D-15,  2.1D-02, r^2= 7.6D-01
+              MO Center= -1.3D-12,  2.0D-14,  2.1D-02, r^2= 7.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.783340  1 O  d -1              18     -0.300928  2 H  py         
     23     -0.300928  3 H  py                 8      0.205288  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 2.256944D+00  Symmetry=a1
-              MO Center=  5.6D-13, -4.7D-15, -8.4D-02, r^2= 8.7D-01
+              MO Center=  8.4D-13,  8.2D-14, -8.4D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.111936  1 O  s                 14      0.916770  1 O  d  2       
@@ -1506,7 +1504,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.141007  2 H  px                22      0.141007  3 H  px         
 
  Vector   18  Occ=0.000000D+00  E= 2.269048D+00  Symmetry=b1
-              MO Center= -2.4D-13,  1.6D-16, -4.2D-01, r^2= 1.0D+00
+              MO Center= -1.3D-12, -7.2D-16, -4.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      0.582302  2 H  pz                24     -0.582302  3 H  pz         
@@ -1516,7 +1514,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.102932  2 H  s                 21     -0.102932  3 H  s          
 
  Vector   19  Occ=0.000000D+00  E= 2.451264D+00  Symmetry=b1
-              MO Center= -1.4D-12, -1.1D-15, -1.7D-01, r^2= 9.8D-01
+              MO Center= -3.9D-12,  1.7D-14, -1.7D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.797812  1 O  d  1              15     -0.538094  2 H  s          
@@ -1526,21 +1524,21 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.233444  3 H  pz                16      0.202062  2 H  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.642001D+00  Symmetry=a2
-              MO Center= -9.1D-12, -3.5D-15, -2.1D-01, r^2= 9.8D-01
+              MO Center= -7.6D-11,  4.2D-15, -2.1D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.880745  1 O  d -2              18     -0.708918  2 H  py         
     23      0.708918  3 H  py         
 
  Vector   21  Occ=0.000000D+00  E= 2.667690D+00  Symmetry=b2
-              MO Center=  9.6D-12, -6.2D-15, -3.0D-01, r^2= 1.0D+00
+              MO Center=  8.3D-11, -8.5D-15, -3.0D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      0.762838  2 H  py                23      0.762838  3 H  py         
     11      0.736825  1 O  d -1               8     -0.417519  1 O  py         
 
  Vector   22  Occ=0.000000D+00  E= 3.029695D+00  Symmetry=a1
-              MO Center=  4.5D-13, -5.5D-17, -2.2D-01, r^2= 1.0D+00
+              MO Center=  8.0D-12,  1.2D-15, -2.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.892639  1 O  d  0              19      0.677489  2 H  pz         
@@ -1550,7 +1548,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.163928  1 O  s                 15     -0.086935  2 H  s          
 
  Vector   23  Occ=0.000000D+00  E= 3.346830D+00  Symmetry=a1
-              MO Center=  6.3D-14, -1.9D-16, -3.4D-01, r^2= 1.1D+00
+              MO Center=  1.6D-12,  1.0D-14, -3.4D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.941883  1 O  s                 15     -0.959024  2 H  s          
@@ -1560,7 +1558,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.578882  3 H  pz                 5     -0.559237  1 O  pz         
 
  Vector   24  Occ=0.000000D+00  E= 3.532723D+00  Symmetry=b1
-              MO Center=  8.5D-13,  6.2D-17, -9.9D-02, r^2= 1.2D+00
+              MO Center=  6.7D-12,  4.9D-15, -9.9D-02, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.483521  1 O  d  1               7      1.341975  1 O  px         
@@ -1585,9 +1583,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      L   x y z        total         alpha         beta         nuclear
      -   - - -        -----         -----         ----         -------
-     0   0 0 0      0.000000     -5.000000     -5.000000     10.000000
+     0   0 0 0     -0.000000     -5.000000     -5.000000     10.000000
 
-     1   1 0 0     -0.000000     -0.000000     -0.000000      0.000000
+     1   1 0 0      0.000000      0.000000      0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000      0.000000
      1   0 0 1     -0.802271     -0.401136     -0.401136      0.000000
 
@@ -1691,9 +1689,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   1 singlet b2             0.296896972 a.u.                8.0790 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.27830   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ -0.06959  ZZ -0.00000
+     Transition Moments    X -0.00000   Y -0.27830   Z -0.00000
+     Transition Moments   XX  0.00000  XY  0.00000  XZ  0.00000
+     Transition Moments   YY  0.00000  YZ  0.06959  ZZ  0.00000
      Dipole Oscillator Strength                    0.0153299440
      Electric Quadrupole                           0.0000000007
      Magnetic Dipole                               0.0000001119
@@ -1708,13 +1706,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.5534 Angstrom
      Pearson C.C. =  -0.0021
 
-     Occ.    5  b2  ---  Virt.    6  a1       0.99951
+     Occ.    5  b2  ---  Virt.    6  a1      -0.99951
   ----------------------------------------------------------------------------
   Root   2 singlet a2             0.368790155 a.u.               10.0353 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y -0.00000   Z  0.00000
-     Transition Moments   XX  0.00000  XY -0.24179  XZ -0.00000
-     Transition Moments   YY -0.00000  YZ -0.00000  ZZ  0.00000
+     Transition Moments    X  0.00000   Y -0.00000   Z -0.00000
+     Transition Moments   XX -0.00000  XY -0.24179  XZ -0.00000
+     Transition Moments   YY  0.00000  YZ  0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000000156
      Magnetic Dipole                               0.0000003368
@@ -1734,12 +1732,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   Root   3 singlet a1             0.390101087 a.u.               10.6152 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.00000   Y  0.00000   Z  0.62301
-     Transition Moments   XX -0.62560  XY  0.00000  XZ -0.00000
+     Transition Moments   XX -0.62560  XY -0.00000  XZ -0.00000
      Transition Moments   YY -0.10630  YZ  0.00000  ZZ -0.44043
      Dipole Oscillator Strength                    0.1009419524
      Electric Quadrupole                           0.0000000219
      Magnetic Dipole                               0.0000000000
-     Total Oscillator Strength                     0.1009419742
+     Total Oscillator Strength                     0.1009419743
 
           sigma_e =   1.5410 Angstrom
           sigma_h =   0.8232 Angstrom
@@ -1755,9 +1753,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   4 singlet b1             0.468695132 a.u.               12.7538 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.49419   Y  0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.56023
-     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
+     Transition Moments    X -0.49419   Y -0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.56023
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0763108168
      Electric Quadrupole                           0.0000001721
      Magnetic Dipole                               0.0000005576
@@ -1778,8 +1776,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   Root   5 singlet b1             0.536968636 a.u.               14.6117 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X -1.11248   Y  0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.98635
-     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
+     Transition Moments   XX  0.00000  XY -0.00000  XZ  0.98635
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.4430419853
      Electric Quadrupole                           0.0000008021
      Magnetic Dipole                               0.0000000222
@@ -1799,9 +1797,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   6 singlet a1             0.663211420 a.u.               18.0469 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z  0.74693
-     Transition Moments   XX -2.03900  XY -0.00000  XZ -0.00000
-     Transition Moments   YY -0.12815  YZ  0.00000  ZZ -0.66156
+     Transition Moments    X -0.00000   Y -0.00000   Z -0.74693
+     Transition Moments   XX  2.03900  XY -0.00000  XZ -0.00000
+     Transition Moments   YY  0.12815  YZ -0.00000  ZZ  0.66156
      Dipole Oscillator Strength                    0.2466708046
      Electric Quadrupole                           0.0000015102
      Magnetic Dipole                               0.0000000000
@@ -1816,18 +1814,18 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.3942 Angstrom
      Pearson C.C. =  -0.0181
 
-     Occ.    2  a1  ---  Virt.    6  a1       0.09627
-     Occ.    3  b1  ---  Virt.    7  b1       0.96371
-     Occ.    4  a1  ---  Virt.    6  a1       0.12296
-     Occ.    4  a1  ---  Virt.    9  a1      -0.09353
-     Occ.    4  a1  ---  Virt.   11  a1      -0.08731
-     Occ.    5  b2  ---  Virt.   10  b2       0.15846
+     Occ.    2  a1  ---  Virt.    6  a1      -0.09627
+     Occ.    3  b1  ---  Virt.    7  b1      -0.96371
+     Occ.    4  a1  ---  Virt.    6  a1      -0.12296
+     Occ.    4  a1  ---  Virt.    9  a1       0.09353
+     Occ.    4  a1  ---  Virt.   11  a1       0.08731
+     Occ.    5  b2  ---  Virt.   10  b2      -0.15846
   ----------------------------------------------------------------------------
   Root   7 singlet a2             0.961894274 a.u.               26.1745 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.00000   Y  0.00000   Z -0.00000
-     Transition Moments   XX  0.00000  XY -0.42378  XZ -0.00000
-     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
+     Transition Moments   XX -0.00000  XY -0.42378  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000008511
      Magnetic Dipole                               0.0000004790
@@ -1846,9 +1844,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   8 singlet b2             1.016902716 a.u.               27.6713 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.36327   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ  0.27751  ZZ -0.00000
+     Transition Moments    X  0.00000   Y  0.36327   Z  0.00000
+     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.00000
+     Transition Moments   YY -0.00000  YZ  0.27751  ZZ -0.00000
      Dipole Oscillator Strength                    0.0894624139
      Electric Quadrupole                           0.0000004312
      Magnetic Dipole                               0.0000003077
@@ -1868,8 +1866,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   9 singlet a1             1.022240451 a.u.               27.8166 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z -0.22800
-     Transition Moments   XX  0.83373  XY  0.00000  XZ  0.00000
+     Transition Moments    X -0.00000   Y  0.00000   Z -0.22800
+     Transition Moments   XX  0.83373  XY -0.00000  XZ  0.00000
      Transition Moments   YY -0.19733  YZ  0.00000  ZZ  0.51162
      Dipole Oscillator Strength                    0.0354261133
      Electric Quadrupole                           0.0000015827
@@ -1891,8 +1889,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root  10 singlet b1             1.075676100 a.u.               29.2706 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.48323   Y -0.00000   Z -0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.15223
+     Transition Moments    X -0.48323   Y  0.00000   Z -0.00000
+     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.15223
      Transition Moments   YY  0.00000  YZ  0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.1674580122
      Electric Quadrupole                           0.0000001536
@@ -1916,10 +1914,10 @@ File balance: exchanges=     0  moved=     0  time=   0.0
               Target root =      1
           Target symmetry = none
       Ground state energy =    -76.418159042521
-        Excitation energy =      0.296896971882
-     Excited state energy =    -76.121262070638
+        Excitation energy =      0.296896971869
+     Excited state energy =    -76.121262070651
 
-  stored tddft:energy   -76.121262070638224     
+  stored tddft:energy   -76.121262070651156     
 
    10 smallest eigenvalue differences (eV) 
 --------------------------------------------------------
@@ -1966,9 +1964,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    7  b1       0.06634
-     Occ.    4  a1  ---  Virt.    6  a1       0.99547
-     Occ.    4  a1  ---  Virt.    9  a1       0.05157
+     Occ.    3  b1  ---  Virt.    7  b1      -0.06634
+     Occ.    4  a1  ---  Virt.    6  a1      -0.99547
+     Occ.    4  a1  ---  Virt.    9  a1      -0.05157
   ----------------------------------------------------------------------------
   Root   3 triplet a2             0.348742059 a.u.                9.4898 eV 
   ----------------------------------------------------------------------------
@@ -1991,20 +1989,20 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    6  a1      -0.96959
-     Occ.    3  b1  ---  Virt.    9  a1      -0.05492
-     Occ.    4  a1  ---  Virt.    7  b1       0.23261
+     Occ.    3  b1  ---  Virt.    6  a1       0.96959
+     Occ.    3  b1  ---  Virt.    9  a1       0.05492
+     Occ.    4  a1  ---  Virt.    7  b1      -0.23261
   ----------------------------------------------------------------------------
   Root   6 triplet a1             0.546670348 a.u.               14.8757 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    2  a1  ---  Virt.    6  a1      -0.05797
-     Occ.    3  b1  ---  Virt.    7  b1       0.99068
-     Occ.    3  b1  ---  Virt.    8  b1       0.07150
-     Occ.    3  b1  ---  Virt.   12  b1       0.05436
-     Occ.    4  a1  ---  Virt.    6  a1      -0.07112
+     Occ.    2  a1  ---  Virt.    6  a1       0.05797
+     Occ.    3  b1  ---  Virt.    7  b1      -0.99068
+     Occ.    3  b1  ---  Virt.    8  b1      -0.07150
+     Occ.    3  b1  ---  Virt.   12  b1      -0.05436
+     Occ.    4  a1  ---  Virt.    6  a1       0.07112
   ----------------------------------------------------------------------------
   Root   7 triplet a1             0.947719857 a.u.               25.7888 eV 
   ----------------------------------------------------------------------------
@@ -2032,9 +2030,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    4  a1  ---  Virt.   10  b2      -0.10820
-     Occ.    5  b2  ---  Virt.    9  a1       0.98358
-     Occ.    5  b2  ---  Virt.   11  a1       0.13269
+     Occ.    4  a1  ---  Virt.   10  b2       0.10820
+     Occ.    5  b2  ---  Virt.    9  a1      -0.98358
+     Occ.    5  b2  ---  Virt.   11  a1      -0.13269
   ----------------------------------------------------------------------------
   Root  10 triplet b1             1.001127277 a.u.               27.2421 eV 
   ----------------------------------------------------------------------------
@@ -2048,12 +2046,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
               Target root =      1
           Target symmetry = none
       Ground state energy =    -76.418159042521
-        Excitation energy =      0.268196992285
-     Excited state energy =    -76.149962050236
+        Excitation energy =      0.268196992272
+     Excited state energy =    -76.149962050249
 
-  stored tddft:energy   -76.149962050235843     
+  stored tddft:energy   -76.149962050248618     
 
- Task  times  cpu:        2.7s     wall:        2.7s
+ Task  times  cpu:        2.8s     wall:        2.8s
 
 
                                 NWChem Input Module
@@ -2170,8 +2168,8 @@ TDDFT H2O B3LYP/6-31G** QA TEST
      6 a1          7 b1          8 b1          9 a1         10 b2      
     11 a1         12 b1         13 a1         14 a2         15 a1      
 
-   Time after variat. SCF:      5.0
-   Time prior to 1st pass:      5.0
+   Time after variat. SCF:      5.4
+   Time prior to 1st pass:      5.4
  Local filesystem for scratch_dir
 
  #quartets = 3.081D+03 #integrals = 2.434D+04 #direct =  0.0% #cached =100.0%
@@ -2179,7 +2177,7 @@ TDDFT H2O B3LYP/6-31G** QA TEST
 
  Integral file          = ./tddft_h2o_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74069
+ Max. records in memory =      3        Max. records in file   =  73863
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2189,7 +2187,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./tddft_h2o_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      7        Max. recs in file   =    395006
+ Max. records in memory =      7        Max. recs in file   =    393911
 
 
            Memory utilization after 1st SCF pass: 
@@ -2198,14 +2196,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  1.12D-08  7.99D-14     5.0
- d= 0,ls=0.0,diis     2    -76.4181590425 -9.95D-14  6.89D-09  1.34D-13     5.1
+ d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  1.12D-08  7.98D-14     5.5
+ d= 0,ls=0.0,diis     2    -76.4181590425 -5.68D-14  6.89D-09  1.33D-13     5.5
 
 
          Total DFT energy =      -76.418159042522
-      One electron energy =     -123.037522682303
-           Coulomb energy =       46.859099595691
-    Exchange-Corr. energy =       -9.359177338461
+      One electron energy =     -123.037522682731
+           Coulomb energy =       46.859099596177
+    Exchange-Corr. energy =       -9.359177338519
  Nuclear repulsion energy =        9.119441382552
 
  Numeric. integr. density =       10.000001122911
@@ -2229,13 +2227,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-1.913288D+01  Symmetry=a1
-              MO Center= -9.0D-15, -2.0D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -6.2D-15, -1.8D-16,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994916  1 O  s                  2      0.027862  1 O  s          
 
  Vector    2  Occ=2.000000D+00  E=-9.959836D-01  Symmetry=a1
-              MO Center= -2.0D-12, -6.1D-15, -8.7D-02, r^2= 5.0D-01
+              MO Center=  8.6D-13, -1.5D-14, -8.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.468133  1 O  s                  6      0.416906  1 O  s          
@@ -2244,7 +2242,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.040831  1 O  pz         
 
  Vector    3  Occ=2.000000D+00  E=-5.137813D-01  Symmetry=b1
-              MO Center=  2.9D-12, -1.5D-15, -1.1D-01, r^2= 7.9D-01
+              MO Center=  5.2D-13, -6.8D-15, -1.1D-01, r^2= 7.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.513659  1 O  px                 7      0.246994  1 O  px         
@@ -2253,7 +2251,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.028884  1 O  d  1       
 
  Vector    4  Occ=2.000000D+00  E=-3.693327D-01  Symmetry=a1
-              MO Center=  5.0D-15, -9.1D-15,  1.9D-01, r^2= 6.9D-01
+              MO Center=  9.6D-13, -4.5D-14,  1.9D-01, r^2= 6.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.551505  1 O  pz                 9      0.369105  1 O  pz         
@@ -2263,14 +2261,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.083172  1 O  s                 12     -0.028923  1 O  d  0       
 
  Vector    5  Occ=2.000000D+00  E=-2.906707D-01  Symmetry=b2
-              MO Center= -3.0D-14,  1.1D-14,  9.4D-02, r^2= 5.9D-01
+              MO Center=  9.6D-19,  5.9D-14,  9.4D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.643785  1 O  py                 8      0.494752  1 O  py         
     11     -0.029178  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.822767D-02  Symmetry=a1
-              MO Center=  2.3D-12,  1.0D-15, -6.0D-01, r^2= 2.4D+00
+              MO Center= -7.5D-13, -5.7D-27, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.100769  1 O  s                 16     -0.942822  2 H  s          
@@ -2280,7 +2278,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.089640  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E= 1.519623D-01  Symmetry=b1
-              MO Center= -4.1D-12, -2.7D-16, -5.7D-01, r^2= 2.5D+00
+              MO Center= -7.6D-13,  3.1D-17, -5.7D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.287016  2 H  s                 21     -1.287016  3 H  s          
@@ -2288,7 +2286,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.103131  2 H  s                 20     -0.103131  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 7.577283D-01  Symmetry=b1
-              MO Center=  9.8D-12, -5.4D-16, -2.6D-01, r^2= 1.7D+00
+              MO Center=  3.2D-11,  1.0D-15, -2.6D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.795127  2 H  s                 21      0.795127  3 H  s          
@@ -2298,7 +2296,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24      0.099648  3 H  pz                17      0.049597  2 H  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.095699D-01  Symmetry=a1
-              MO Center= -7.8D-12,  9.2D-16, -3.0D-01, r^2= 1.5D+00
+              MO Center= -3.0D-11,  3.1D-14, -3.0D-01, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.681268  2 H  s                 21      0.681268  3 H  s          
@@ -2308,13 +2306,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.215608  1 O  d  2              17     -0.159797  2 H  px         
 
  Vector   10  Occ=0.000000D+00  E= 8.924128D-01  Symmetry=b2
-              MO Center= -9.0D-15, -1.4D-14,  1.1D-01, r^2= 1.1D+00
+              MO Center=  1.3D-13, -5.7D-14,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.037194  1 O  py                 4      0.959792  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 9.318283D-01  Symmetry=a1
-              MO Center= -3.2D-13,  4.8D-15,  2.3D-01, r^2= 1.2D+00
+              MO Center= -7.7D-13,  2.3D-14,  2.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.105451  1 O  pz                 5     -0.686528  1 O  pz         
@@ -2324,7 +2322,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     21     -0.084091  3 H  s                  1      0.068373  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.016694D+00  Symmetry=b1
-              MO Center= -4.1D-13, -7.7D-17,  1.2D-01, r^2= 1.6D+00
+              MO Center= -6.6D-13, -1.6D-26,  1.2D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.795569  1 O  px                16     -0.963180  2 H  s          
@@ -2334,7 +2332,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.091003  1 O  d  1              19     -0.090210  2 H  pz         
 
  Vector   13  Occ=0.000000D+00  E= 1.334240D+00  Symmetry=a1
-              MO Center= -1.9D-13,  7.0D-15, -1.7D-01, r^2= 1.2D+00
+              MO Center=  1.5D-13,  6.7D-15, -1.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440558  1 O  s                  2     -1.448357  1 O  s          
@@ -2344,14 +2342,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.192328  2 H  pz                24     -0.192328  3 H  pz         
 
  Vector   14  Occ=0.000000D+00  E= 1.530653D+00  Symmetry=a2
-              MO Center= -2.8D-13,  1.2D-15, -1.3D-01, r^2= 7.7D-01
+              MO Center=  2.2D-12,  3.4D-15, -1.3D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.679845  1 O  d -2              18      0.350903  2 H  py         
     23     -0.350903  3 H  py         
 
  Vector   15  Occ=0.000000D+00  E= 1.551065D+00  Symmetry=a1
-              MO Center=  2.9D-14,  1.6D-15,  2.2D-02, r^2= 8.5D-01
+              MO Center=  7.3D-13, -1.5D-15,  2.2D-02, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.057116  1 O  s                 12     -0.679313  1 O  d  0       
@@ -2361,14 +2359,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19      0.208544  2 H  pz                24      0.208544  3 H  pz         
 
  Vector   16  Occ=0.000000D+00  E= 1.644937D+00  Symmetry=b2
-              MO Center=  1.6D-13,  8.0D-16,  2.1D-02, r^2= 7.6D-01
+              MO Center= -1.2D-12, -3.3D-15,  2.1D-02, r^2= 7.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.783340  1 O  d -1              18     -0.300928  2 H  py         
     23     -0.300928  3 H  py                 8      0.205288  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 2.256944D+00  Symmetry=a1
-              MO Center=  9.2D-13,  1.2D-15, -8.4D-02, r^2= 8.7D-01
+              MO Center=  2.0D-12,  2.7D-15, -8.4D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.111936  1 O  s                 14      0.916770  1 O  d  2       
@@ -2378,7 +2376,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.141007  2 H  px                22      0.141007  3 H  px         
 
  Vector   18  Occ=0.000000D+00  E= 2.269048D+00  Symmetry=b1
-              MO Center= -9.7D-14, -9.7D-17, -4.2D-01, r^2= 1.0D+00
+              MO Center=  5.9D-13,  9.3D-16, -4.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      0.582302  2 H  pz                24     -0.582302  3 H  pz         
@@ -2388,7 +2386,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.102932  2 H  s                 21     -0.102932  3 H  s          
 
  Vector   19  Occ=0.000000D+00  E= 2.451264D+00  Symmetry=b1
-              MO Center= -1.6D-12,  3.8D-16, -1.7D-01, r^2= 9.8D-01
+              MO Center= -2.3D-12,  2.5D-15, -1.7D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.797812  1 O  d  1              15     -0.538094  2 H  s          
@@ -2398,21 +2396,21 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.233444  3 H  pz                16      0.202062  2 H  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.642001D+00  Symmetry=a2
-              MO Center= -1.3D-12,  7.9D-16, -2.1D-01, r^2= 9.8D-01
+              MO Center=  2.8D-11, -2.1D-15, -2.1D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.880745  1 O  d -2              18     -0.708918  2 H  py         
     23      0.708918  3 H  py         
 
  Vector   21  Occ=0.000000D+00  E= 2.667690D+00  Symmetry=b2
-              MO Center=  1.4D-12,  5.9D-16, -3.0D-01, r^2= 1.0D+00
+              MO Center= -2.9D-11, -2.3D-15, -3.0D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      0.762838  2 H  py                23      0.762838  3 H  py         
     11      0.736825  1 O  d -1               8     -0.417519  1 O  py         
 
  Vector   22  Occ=0.000000D+00  E= 3.029695D+00  Symmetry=a1
-              MO Center=  2.4D-14,  1.8D-16, -2.2D-01, r^2= 1.0D+00
+              MO Center= -1.7D-12,  1.9D-15, -2.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.892639  1 O  d  0              19      0.677489  2 H  pz         
@@ -2422,7 +2420,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.163928  1 O  s                 15     -0.086935  2 H  s          
 
  Vector   23  Occ=0.000000D+00  E= 3.346830D+00  Symmetry=a1
-              MO Center=  8.0D-13,  6.5D-17, -3.4D-01, r^2= 1.1D+00
+              MO Center=  3.5D-12,  2.9D-16, -3.4D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.941883  1 O  s                 15     -0.959024  2 H  s          
@@ -2432,7 +2430,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.578882  3 H  pz                 5     -0.559237  1 O  pz         
 
  Vector   24  Occ=0.000000D+00  E= 3.532723D+00  Symmetry=b1
-              MO Center= -1.9D-13,  9.1D-17, -9.9D-02, r^2= 1.2D+00
+              MO Center= -4.3D-12,  9.5D-16, -9.9D-02, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.483521  1 O  d  1               7      1.341975  1 O  px         
@@ -2464,8 +2462,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.802271     -0.401136     -0.401136      0.000000
 
      2   2 0 0     -3.176302     -3.647188     -3.647188      4.118075
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000      0.000000
      2   0 2 0     -5.297957     -2.648979     -2.648979      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 0 2     -4.417686     -3.223762     -3.223762      2.029839
@@ -2549,7 +2547,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
   Iter   NTrls   NConv    DeltaV     DeltaE      Time   
   ----  ------  ------  ---------  ---------  --------- 
-    1      9       0     0.43E+00   0.10+100        0.2
+    1      9       0     0.43E+00   0.10+100        0.3
     2     27       0     0.51E-01   0.54E-01        0.5
     3     45       1     0.79E-02   0.74E-03        0.5
     4     61       4     0.10E-02   0.76E-05        0.4
@@ -2563,9 +2561,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   1 singlet b2             0.295732384 a.u.                8.0473 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y -0.28366   Z -0.00000
-     Transition Moments   XX  0.00000  XY  0.00000  XZ -0.00000
-     Transition Moments   YY  0.00000  YZ  0.07381  ZZ  0.00000
+     Transition Moments    X -0.00000   Y  0.28366   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.00000
+     Transition Moments   YY -0.00000  YZ -0.07381  ZZ -0.00000
      Dipole Oscillator Strength                    0.0158638829
      Electric Quadrupole                           0.0000000008
      Magnetic Dipole                               0.0000001188
@@ -2580,13 +2578,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.5673 Angstrom
      Pearson C.C. =  -0.0033
 
-     Occ.    5  b2  ---  Virt.    6  a1  -1.00002 X
+     Occ.    5  b2  ---  Virt.    6  a1   1.00002 X
   ----------------------------------------------------------------------------
   Root   2 singlet a2             0.368544823 a.u.               10.0286 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y -0.00000   Z -0.00000
-     Transition Moments   XX  0.00000  XY  0.24938  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
+     Transition Moments    X  0.00000   Y -0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.24938  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000000166
      Magnetic Dipole                               0.0000003353
@@ -2601,13 +2599,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.4949 Angstrom
      Pearson C.C. =  -0.0003
 
-     Occ.    5  b2  ---  Virt.    7  b1  -0.99936 X
+     Occ.    5  b2  ---  Virt.    7  b1   0.99936 X
   ----------------------------------------------------------------------------
   Root   3 singlet a1             0.387240614 a.u.               10.5374 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z -0.59784
-     Transition Moments   XX  0.58204  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.08898  YZ -0.00000  ZZ  0.42190
+     Transition Moments    X -0.00000   Y -0.00000   Z  0.59784
+     Transition Moments   XX -0.58204  XY  0.00000  XZ -0.00000
+     Transition Moments   YY -0.08898  YZ  0.00000  ZZ -0.42190
      Dipole Oscillator Strength                    0.0922711005
      Electric Quadrupole                           0.0000000196
      Magnetic Dipole                               0.0000000000
@@ -2622,14 +2620,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.7263 Angstrom
      Pearson C.C. =  -0.0083
 
-     Occ.    3  b1  ---  Virt.    7  b1   0.11649 X
-     Occ.    4  a1  ---  Virt.    6  a1  -0.99271 X
+     Occ.    3  b1  ---  Virt.    7  b1  -0.11649 X
+     Occ.    4  a1  ---  Virt.    6  a1   0.99271 X
   ----------------------------------------------------------------------------
   Root   4 singlet b1             0.466067488 a.u.               12.6823 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.47147   Y -0.00000   Z -0.00000
      Transition Moments   XX  0.00000  XY  0.00000  XZ -0.57267
-     Transition Moments   YY  0.00000  YZ -0.00000  ZZ  0.00000
+     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.0690668699
      Electric Quadrupole                           0.0000001768
      Magnetic Dipole                               0.0000005853
@@ -2649,9 +2647,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   5 singlet b1             0.534630934 a.u.               14.5481 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -1.04531   Y -0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.93836
-     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
+     Transition Moments    X  1.04531   Y  0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY  0.00000  XZ -0.93836
+     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.3894514686
      Electric Quadrupole                           0.0000007165
      Magnetic Dipole                               0.0000000232
@@ -2666,8 +2664,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.3865 Angstrom
      Pearson C.C. =   0.0204
 
-     Occ.    3  b1  ---  Virt.    6  a1  -0.98273 X
-     Occ.    4  a1  ---  Virt.    7  b1  -0.18191 X
+     Occ.    3  b1  ---  Virt.    6  a1   0.98273 X
+     Occ.    4  a1  ---  Virt.    7  b1   0.18191 X
   ----------------------------------------------------------------------------
   Root   6 singlet a1             0.652360103 a.u.               17.7516 eV 
   ----------------------------------------------------------------------------
@@ -2697,9 +2695,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   7 singlet a2             0.961792337 a.u.               26.1717 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z -0.00000
-     Transition Moments   XX  0.00000  XY  0.41955  XZ  0.00000
-     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
+     Transition Moments    X -0.00000   Y -0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.41955  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000008340
      Magnetic Dipole                               0.0000004705
@@ -2714,13 +2712,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   1.9320 Angstrom
      Pearson C.C. =  -0.0003
 
-     Occ.    5  b2  ---  Virt.    8  b1   0.99958 X
+     Occ.    5  b2  ---  Virt.    8  b1  -0.99958 X
   ----------------------------------------------------------------------------
   Root   8 singlet b2             1.015700370 a.u.               27.6386 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.34826   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ -0.00000
-     Transition Moments   YY  0.00000  YZ  0.27349  ZZ -0.00000
+     Transition Moments    X -0.00000   Y -0.34826   Z  0.00000
+     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.00000
+     Transition Moments   YY  0.00000  YZ -0.27349  ZZ -0.00000
      Dipole Oscillator Strength                    0.0821246189
      Electric Quadrupole                           0.0000004174
      Magnetic Dipole                               0.0000003213
@@ -2735,14 +2733,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   1.7307 Angstrom
      Pearson C.C. =   0.0031
 
-     Occ.    5  b2  ---  Virt.    9  a1  -0.97902 X
-     Occ.    5  b2  ---  Virt.   11  a1  -0.19726 X
+     Occ.    5  b2  ---  Virt.    9  a1   0.97902 X
+     Occ.    5  b2  ---  Virt.   11  a1   0.19726 X
   ----------------------------------------------------------------------------
   Root   9 singlet a1             1.019936094 a.u.               27.7539 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.00000   Z -0.21866
-     Transition Moments   XX  0.78962  XY  0.00000  XZ -0.00000
-     Transition Moments   YY -0.17803  YZ  0.00000  ZZ  0.48795
+     Transition Moments    X  0.00000   Y  0.00000   Z  0.21866
+     Transition Moments   XX -0.78962  XY -0.00000  XZ  0.00000
+     Transition Moments   YY  0.17803  YZ  0.00000  ZZ -0.48795
      Dipole Oscillator Strength                    0.0325100987
      Electric Quadrupole                           0.0000013851
      Magnetic Dipole                               0.0000000000
@@ -2757,17 +2755,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.2228 Angstrom
      Pearson C.C. =  -0.0412
 
-     Occ.    2  a1  ---  Virt.    6  a1   0.94778 X
-     Occ.    4  a1  ---  Virt.    9  a1   0.12986 X
-     Occ.    5  b2  ---  Virt.   10  b2  -0.28427 X
+     Occ.    2  a1  ---  Virt.    6  a1  -0.94778 X
+     Occ.    4  a1  ---  Virt.    9  a1  -0.12986 X
+     Occ.    5  b2  ---  Virt.   10  b2   0.28427 X
 
               Target root =      1
           Target symmetry = none
       Ground state energy =    -76.418159042522
         Excitation energy =      0.295732383948
-     Excited state energy =    -76.122426658574
+     Excited state energy =    -76.122426658573
 
-  stored tddft:energy   -76.122426658573957     
+  stored tddft:energy   -76.122426658573346     
 
     9 smallest eigenvalue differences (eV) 
 --------------------------------------------------------
@@ -2789,8 +2787,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
   Iter   NTrls   NConv    DeltaV     DeltaE      Time   
   ----  ------  ------  ---------  ---------  --------- 
-    1      9       0     0.13E+00   0.10+100        0.2
-    2     27       0     0.67E-01   0.16E-01        0.4
+    1      9       0     0.13E+00   0.10+100        0.3
+    2     27       0     0.67E-01   0.16E-01        0.5
     3     45       1     0.21E-01   0.56E-02        0.5
     4     61       4     0.52E-02   0.13E-03        0.4
     5     71       7     0.45E-03   0.23E-05        0.3
@@ -2801,21 +2799,21 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   Ground state a1        -76.418159042522 a.u.
 
   ----------------------------------------------------------------------------
-  Root   1 triplet b2             0.266945151 a.u.                7.2640 eV 
+  Root   1 triplet b2             0.266945152 a.u.                7.2640 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    5  b2  ---  Virt.    6  a1  -0.99901 X
+     Occ.    5  b2  ---  Virt.    6  a1   0.99901 X
   ----------------------------------------------------------------------------
   Root   2 triplet a1             0.343003433 a.u.                9.3336 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    7  b1  -0.07855 X
-     Occ.    4  a1  ---  Virt.    6  a1  -0.99532 X
-     Occ.    4  a1  ---  Virt.    9  a1  -0.05629 X
+     Occ.    3  b1  ---  Virt.    7  b1   0.07855 X
+     Occ.    4  a1  ---  Virt.    6  a1   0.99532 X
+     Occ.    4  a1  ---  Virt.    9  a1   0.05629 X
   ----------------------------------------------------------------------------
   Root   3 triplet a2             0.347552129 a.u.                9.4574 eV 
   ----------------------------------------------------------------------------
@@ -2829,29 +2827,29 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    6  a1  -0.25458 X
-     Occ.    4  a1  ---  Virt.    7  b1  -0.96422 X
-     Occ.    4  a1  ---  Virt.    8  b1  -0.06962 X
+     Occ.    3  b1  ---  Virt.    6  a1   0.25458 X
+     Occ.    4  a1  ---  Virt.    7  b1   0.96422 X
+     Occ.    4  a1  ---  Virt.    8  b1   0.06962 X
   ----------------------------------------------------------------------------
   Root   5 triplet b1             0.481298274 a.u.               13.0968 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    3  b1  ---  Virt.    6  a1   0.96406 X
-     Occ.    3  b1  ---  Virt.    9  a1   0.05794 X
-     Occ.    4  a1  ---  Virt.    7  b1  -0.25606 X
+     Occ.    3  b1  ---  Virt.    6  a1  -0.96406 X
+     Occ.    3  b1  ---  Virt.    9  a1  -0.05794 X
+     Occ.    4  a1  ---  Virt.    7  b1   0.25606 X
   ----------------------------------------------------------------------------
   Root   6 triplet a1             0.541733736 a.u.               14.7413 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    2  a1  ---  Virt.    6  a1   0.06321 X
-     Occ.    3  b1  ---  Virt.    7  b1  -0.99031 X
-     Occ.    3  b1  ---  Virt.    8  b1  -0.07817 X
-     Occ.    3  b1  ---  Virt.   12  b1  -0.05864 X
-     Occ.    4  a1  ---  Virt.    6  a1   0.08258 X
+     Occ.    2  a1  ---  Virt.    6  a1  -0.06321 X
+     Occ.    3  b1  ---  Virt.    7  b1   0.99031 X
+     Occ.    3  b1  ---  Virt.    8  b1   0.07817 X
+     Occ.    3  b1  ---  Virt.   12  b1   0.05864 X
+     Occ.    4  a1  ---  Virt.    6  a1  -0.08258 X
   ----------------------------------------------------------------------------
   Root   7 triplet a1             0.943063027 a.u.               25.6621 eV 
   ----------------------------------------------------------------------------
@@ -2872,26 +2870,26 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    5  b2  ---  Virt.    8  b1   0.99853 X
+     Occ.    5  b2  ---  Virt.    8  b1  -0.99853 X
   ----------------------------------------------------------------------------
   Root   9 triplet b2             0.976580757 a.u.               26.5741 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    4  a1  ---  Virt.   10  b2  -0.11459 X
-     Occ.    5  b2  ---  Virt.    9  a1   0.98264 X
-     Occ.    5  b2  ---  Virt.   11  a1   0.13596 X
+     Occ.    4  a1  ---  Virt.   10  b2   0.11459 X
+     Occ.    5  b2  ---  Virt.    9  a1  -0.98264 X
+     Occ.    5  b2  ---  Virt.   11  a1  -0.13596 X
 
               Target root =      1
           Target symmetry = none
       Ground state energy =    -76.418159042522
         Excitation energy =      0.266945151500
-     Excited state energy =    -76.151213891022
+     Excited state energy =    -76.151213891021
 
-  stored tddft:energy   -76.151213891021996     
+  stored tddft:energy   -76.151213891021342     
 
- Task  times  cpu:        4.0s     wall:        4.0s
+ Task  times  cpu:        4.1s     wall:        4.1s
 
 
                                 NWChem Input Module
@@ -3008,8 +3006,8 @@ TDDFT H2O B3LYP/6-31G** QA TEST
      6 a1          7 b1          8 b1          9 a1         10 b2      
     11 a1         12 b1         13 a1         14 a2         15 a1      
 
-   Time after variat. SCF:      9.1
-   Time prior to 1st pass:      9.1
+   Time after variat. SCF:      9.6
+   Time prior to 1st pass:      9.6
  Local filesystem for scratch_dir
 
  #quartets = 3.081D+03 #integrals = 2.434D+04 #direct =  0.0% #cached =100.0%
@@ -3017,7 +3015,7 @@ TDDFT H2O B3LYP/6-31G** QA TEST
 
  Integral file          = ./tddft_h2o_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74069
+ Max. records in memory =      3        Max. records in file   =  73863
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -3027,7 +3025,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./tddft_h2o_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      7        Max. recs in file   =    395006
+ Max. records in memory =      7        Max. recs in file   =    393911
 
 
            Memory utilization after 1st SCF pass: 
@@ -3036,17 +3034,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  8.05D-10  3.99D-16     9.1
- d= 0,ls=0.0,diis     2    -76.4181590425 -9.95D-14  4.80D-10  6.03D-16     9.1
+ d= 0,ls=0.0,diis     1    -76.4181590425 -8.55D+01  8.04D-10  3.99D-16     9.6
+ d= 0,ls=0.0,diis     2    -76.4181590425 -9.95D-14  4.79D-10  6.02D-16     9.6
 
 
-         Total DFT energy =      -76.418159042521
-      One electron energy =     -123.037523402464
-           Coulomb energy =       46.859100413552
-    Exchange-Corr. energy =       -9.359177436160
+         Total DFT energy =      -76.418159042515
+      One electron energy =     -123.037523402561
+           Coulomb energy =       46.859100413659
+    Exchange-Corr. energy =       -9.359177436165
  Nuclear repulsion energy =        9.119441382552
 
- Numeric. integr. density =       10.000001122911
+ Numeric. integr. density =       10.000001122863
 
      Total iterative time =      0.0s
 
@@ -3067,13 +3065,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-1.913288D+01  Symmetry=a1
-              MO Center= -9.1D-15,  8.0D-19,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.1D-21,  7.9D-39,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994916  1 O  s                  2      0.027862  1 O  s          
 
  Vector    2  Occ=2.000000D+00  E=-9.959836D-01  Symmetry=a1
-              MO Center= -2.1D-12, -5.9D-15, -8.7D-02, r^2= 5.0D-01
+              MO Center= -2.6D-12,  2.1D-15, -8.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.468133  1 O  s                  6      0.416906  1 O  s          
@@ -3082,7 +3080,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.040831  1 O  pz         
 
  Vector    3  Occ=2.000000D+00  E=-5.137813D-01  Symmetry=b1
-              MO Center=  3.0D-12, -5.4D-17, -1.1D-01, r^2= 7.9D-01
+              MO Center=  1.9D-11,  3.0D-16, -1.1D-01, r^2= 7.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.513659  1 O  px                 7      0.246994  1 O  px         
@@ -3091,7 +3089,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.028884  1 O  d  1       
 
  Vector    4  Occ=2.000000D+00  E=-3.693327D-01  Symmetry=a1
-              MO Center= -1.6D-14, -3.8D-14,  1.9D-01, r^2= 6.9D-01
+              MO Center=  5.1D-12,  1.9D-15,  1.9D-01, r^2= 6.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.551505  1 O  pz                 9      0.369105  1 O  pz         
@@ -3101,14 +3099,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.083172  1 O  s                 12     -0.028923  1 O  d  0       
 
  Vector    5  Occ=2.000000D+00  E=-2.906707D-01  Symmetry=b2
-              MO Center= -3.6D-14,  3.9D-14,  9.4D-02, r^2= 5.9D-01
+              MO Center= -2.6D-13, -3.1D-15,  9.4D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.643785  1 O  py                 8      0.494752  1 O  py         
     11     -0.029178  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.822767D-02  Symmetry=a1
-              MO Center=  1.8D-12,  8.9D-16, -6.0D-01, r^2= 2.4D+00
+              MO Center= -1.6D-11,  4.2D-16, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.100769  1 O  s                 16     -0.942822  2 H  s          
@@ -3118,7 +3116,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.089640  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E= 1.519623D-01  Symmetry=b1
-              MO Center= -3.6D-12, -9.5D-17, -5.7D-01, r^2= 2.5D+00
+              MO Center=  7.4D-14,  1.3D-16, -5.7D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.287016  2 H  s                 21     -1.287016  3 H  s          
@@ -3126,7 +3124,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.103131  2 H  s                 20     -0.103131  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 7.577283D-01  Symmetry=b1
-              MO Center=  7.5D-12, -2.0D-16, -2.6D-01, r^2= 1.7D+00
+              MO Center= -8.3D-10,  1.7D-16, -2.6D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.795127  2 H  s                 21      0.795127  3 H  s          
@@ -3136,7 +3134,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24      0.099648  3 H  pz                17      0.049597  2 H  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.095699D-01  Symmetry=a1
-              MO Center= -5.5D-12, -1.1D-14, -3.0D-01, r^2= 1.5D+00
+              MO Center=  7.9D-10, -1.7D-15, -3.0D-01, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.681268  2 H  s                 21      0.681268  3 H  s          
@@ -3146,13 +3144,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.215608  1 O  d  2              17     -0.159797  2 H  px         
 
  Vector   10  Occ=0.000000D+00  E= 8.924128D-01  Symmetry=b2
-              MO Center= -1.4D-14, -1.1D-14,  1.1D-01, r^2= 1.1D+00
+              MO Center= -2.6D-13,  5.4D-15,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.037194  1 O  py                 4      0.959792  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 9.318283D-01  Symmetry=a1
-              MO Center= -4.2D-13,  2.1D-14,  2.3D-01, r^2= 1.2D+00
+              MO Center= -7.5D-11, -8.8D-16,  2.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.105451  1 O  pz                 5     -0.686528  1 O  pz         
@@ -3162,7 +3160,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     21     -0.084091  3 H  s                  1      0.068373  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.016694D+00  Symmetry=b1
-              MO Center= -3.3D-13,  3.3D-20,  1.2D-01, r^2= 1.6D+00
+              MO Center=  9.5D-11,  3.9D-27,  1.2D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.795569  1 O  px                16     -0.963180  2 H  s          
@@ -3172,7 +3170,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.091003  1 O  d  1              19     -0.090210  2 H  pz         
 
  Vector   13  Occ=0.000000D+00  E= 1.334240D+00  Symmetry=a1
-              MO Center= -1.7D-13,  2.3D-15, -1.7D-01, r^2= 1.2D+00
+              MO Center=  5.0D-12, -2.3D-15, -1.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440558  1 O  s                  2     -1.448357  1 O  s          
@@ -3182,14 +3180,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.192328  2 H  pz                24     -0.192328  3 H  pz         
 
  Vector   14  Occ=0.000000D+00  E= 1.530653D+00  Symmetry=a2
-              MO Center= -3.6D-13,  4.1D-16, -1.3D-01, r^2= 7.7D-01
+              MO Center= -3.7D-12, -3.4D-16, -1.3D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.679845  1 O  d -2              18      0.350903  2 H  py         
     23     -0.350903  3 H  py         
 
  Vector   15  Occ=0.000000D+00  E= 1.551065D+00  Symmetry=a1
-              MO Center=  2.6D-14, -1.8D-15,  2.2D-02, r^2= 8.5D-01
+              MO Center= -2.9D-12, -7.0D-16,  2.2D-02, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.057116  1 O  s                 12     -0.679313  1 O  d  0       
@@ -3199,14 +3197,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19      0.208544  2 H  pz                24      0.208544  3 H  pz         
 
  Vector   16  Occ=0.000000D+00  E= 1.644937D+00  Symmetry=b2
-              MO Center=  2.1D-13, -3.8D-16,  2.1D-02, r^2= 7.6D-01
+              MO Center=  2.5D-12, -4.1D-16,  2.1D-02, r^2= 7.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.783340  1 O  d -1              18     -0.300928  2 H  py         
     23     -0.300928  3 H  py                 8      0.205288  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 2.256944D+00  Symmetry=a1
-              MO Center=  8.7D-13,  3.2D-15, -8.4D-02, r^2= 8.7D-01
+              MO Center= -4.2D-12, -4.1D-16, -8.4D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.111936  1 O  s                 14      0.916770  1 O  d  2       
@@ -3216,7 +3214,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.141007  2 H  px                22      0.141007  3 H  px         
 
  Vector   18  Occ=0.000000D+00  E= 2.269048D+00  Symmetry=b1
-              MO Center= -2.7D-14,  3.5D-17, -4.2D-01, r^2= 1.0D+00
+              MO Center= -1.1D-11,  6.7D-17, -4.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      0.582302  2 H  pz                24     -0.582302  3 H  pz         
@@ -3226,7 +3224,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.102932  2 H  s                 21     -0.102932  3 H  s          
 
  Vector   19  Occ=0.000000D+00  E= 2.451264D+00  Symmetry=b1
-              MO Center= -1.6D-12, -4.1D-17, -1.7D-01, r^2= 9.8D-01
+              MO Center=  6.8D-12,  7.4D-17, -1.7D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.797812  1 O  d  1              15     -0.538094  2 H  s          
@@ -3236,21 +3234,21 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.233444  3 H  pz                16      0.202062  2 H  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.642001D+00  Symmetry=a2
-              MO Center= -2.2D-12, -3.3D-18, -2.1D-01, r^2= 9.8D-01
+              MO Center= -5.3D-11, -3.9D-16, -2.1D-01, r^2= 9.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      0.880745  1 O  d -2              18     -0.708918  2 H  py         
     23      0.708918  3 H  py         
 
  Vector   21  Occ=0.000000D+00  E= 2.667690D+00  Symmetry=b2
-              MO Center=  2.4D-12,  1.2D-15, -3.0D-01, r^2= 1.0D+00
+              MO Center=  5.5D-11, -2.7D-16, -3.0D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      0.762838  2 H  py                23      0.762838  3 H  py         
     11      0.736825  1 O  d -1               8     -0.417519  1 O  py         
 
  Vector   22  Occ=0.000000D+00  E= 3.029695D+00  Symmetry=a1
-              MO Center=  9.4D-15, -7.0D-16, -2.2D-01, r^2= 1.0D+00
+              MO Center=  3.1D-12, -2.8D-17, -2.2D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.892639  1 O  d  0              19      0.677489  2 H  pz         
@@ -3260,7 +3258,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.163928  1 O  s                 15     -0.086935  2 H  s          
 
  Vector   23  Occ=0.000000D+00  E= 3.346830D+00  Symmetry=a1
-              MO Center=  3.8D-13,  4.8D-16, -3.4D-01, r^2= 1.1D+00
+              MO Center=  6.9D-12, -1.2D-17, -3.4D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.941883  1 O  s                 15     -0.959024  2 H  s          
@@ -3270,7 +3268,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     24     -0.578882  3 H  pz                 5     -0.559237  1 O  pz         
 
  Vector   24  Occ=0.000000D+00  E= 3.532723D+00  Symmetry=b1
-              MO Center=  2.2D-13, -4.5D-17, -9.9D-02, r^2= 1.2D+00
+              MO Center=  1.3D-12, -1.6D-17, -9.9D-02, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.483521  1 O  d  1               7      1.341975  1 O  px         
@@ -3295,15 +3293,15 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      L   x y z        total         alpha         beta         nuclear
      -   - - -        -----         -----         ----         -------
-     0   0 0 0      0.000000     -5.000000     -5.000000     10.000000
+     0   0 0 0     -0.000000     -5.000000     -5.000000     10.000000
 
      1   1 0 0     -0.000000     -0.000000     -0.000000      0.000000
-     1   0 1 0      0.000000      0.000000      0.000000      0.000000
+     1   0 1 0     -0.000000     -0.000000     -0.000000      0.000000
      1   0 0 1     -0.802271     -0.401136     -0.401136      0.000000
 
      2   2 0 0     -3.176302     -3.647188     -3.647188      4.118075
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000      0.000000
      2   0 2 0     -5.297957     -2.648979     -2.648979      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 0 2     -4.417686     -3.223762     -3.223762      2.029839
@@ -3392,18 +3390,18 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     3     45       1     0.79E-02   0.74E-03        0.6
     4     61       4     0.10E-02   0.76E-05        0.6
     5     71       8     0.14E-03   0.16E-06        0.5
-    6     73       9     0.47E-04   0.19E-08        0.3
+    6     73       9     0.47E-04   0.19E-08        0.4
   ----  ------  ------  ---------  ---------  --------- 
   Convergence criterion met
 
-  Ground state a1        -76.418159042521 a.u.
+  Ground state a1        -76.418159042515 a.u.
 
   ----------------------------------------------------------------------------
   Root   1 singlet b2             0.295732382 a.u.                8.0473 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.28366   Z  0.00000
-     Transition Moments   XX  0.00000  XY -0.00000  XZ  0.00000
-     Transition Moments   YY  0.00000  YZ -0.07381  ZZ -0.00000
+     Transition Moments    X  0.00000   Y -0.28366   Z  0.00000
+     Transition Moments   XX  0.00000  XY  0.00000  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ  0.07381  ZZ  0.00000
      Dipole Oscillator Strength                    0.0158638827
      Electric Quadrupole                           0.0000000008
      Magnetic Dipole                               0.0000001188
@@ -3418,13 +3416,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.5673 Angstrom
      Pearson C.C. =  -0.0033
 
-     Occ.    5  b2  ---  Virt.    6  a1   1.00002 X
+     Occ.    5  b2  ---  Virt.    6  a1  -1.00002 X
   ----------------------------------------------------------------------------
   Root   2 singlet a2             0.368544821 a.u.               10.0286 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y -0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY  0.24938  XZ  0.00000
-     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
+     Transition Moments    X -0.00000   Y  0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.24938  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000000166
      Magnetic Dipole                               0.0000003353
@@ -3439,12 +3437,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.4949 Angstrom
      Pearson C.C. =  -0.0003
 
-     Occ.    5  b2  ---  Virt.    7  b1  -0.99936 X
+     Occ.    5  b2  ---  Virt.    7  b1   0.99936 X
   ----------------------------------------------------------------------------
   Root   3 singlet a1             0.387240612 a.u.               10.5374 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.00000   Y  0.00000   Z -0.59784
-     Transition Moments   XX  0.58204  XY  0.00000  XZ  0.00000
+     Transition Moments   XX  0.58204  XY -0.00000  XZ -0.00000
      Transition Moments   YY  0.08898  YZ -0.00000  ZZ  0.42190
      Dipole Oscillator Strength                    0.0922710983
      Electric Quadrupole                           0.0000000196
@@ -3465,9 +3463,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   4 singlet b1             0.466067487 a.u.               12.6823 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.47147   Y -0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.57267
-     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
+     Transition Moments    X -0.47147   Y  0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.57267
+     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0690668676
      Electric Quadrupole                           0.0000001768
      Magnetic Dipole                               0.0000005853
@@ -3487,13 +3485,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   5 singlet b1             0.534630932 a.u.               14.5481 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  1.04531   Y  0.00000   Z -0.00000
-     Transition Moments   XX  0.00000  XY -0.00000  XZ -0.93836
-     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
-     Dipole Oscillator Strength                    0.3894514704
+     Transition Moments    X -1.04531   Y  0.00000   Z  0.00000
+     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.93836
+     Transition Moments   YY -0.00000  YZ  0.00000  ZZ -0.00000
+     Dipole Oscillator Strength                    0.3894514703
      Electric Quadrupole                           0.0000007165
      Magnetic Dipole                               0.0000000232
-     Total Oscillator Strength                     0.3894522101
+     Total Oscillator Strength                     0.3894522100
 
           sigma_e =   1.5596 Angstrom
           sigma_h =   0.8873 Angstrom
@@ -3504,14 +3502,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.3865 Angstrom
      Pearson C.C. =   0.0204
 
-     Occ.    3  b1  ---  Virt.    6  a1   0.98273 X
-     Occ.    4  a1  ---  Virt.    7  b1   0.18191 X
+     Occ.    3  b1  ---  Virt.    6  a1  -0.98273 X
+     Occ.    4  a1  ---  Virt.    7  b1  -0.18191 X
   ----------------------------------------------------------------------------
   Root   6 singlet a1             0.652360102 a.u.               17.7516 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z  0.67883
-     Transition Moments   XX -1.92653  XY -0.00000  XZ -0.00000
-     Transition Moments   YY -0.09704  YZ -0.00000  ZZ -0.59330
+     Transition Moments    X -0.00000   Y -0.00000   Z  0.67883
+     Transition Moments   XX -1.92653  XY  0.00000  XZ  0.00000
+     Transition Moments   YY -0.09704  YZ  0.00000  ZZ -0.59330
      Dipole Oscillator Strength                    0.2004075196
      Electric Quadrupole                           0.0000013234
      Magnetic Dipole                               0.0000000000
@@ -3535,9 +3533,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   7 singlet a2             0.961792335 a.u.               26.1717 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z  0.00000
-     Transition Moments   XX -0.00000  XY  0.41955  XZ  0.00000
-     Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
+     Transition Moments    X  0.00000   Y  0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY -0.41955  XZ -0.00000
+     Transition Moments   YY -0.00000  YZ  0.00000  ZZ  0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000008340
      Magnetic Dipole                               0.0000004705
@@ -3552,12 +3550,12 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   1.9320 Angstrom
      Pearson C.C. =  -0.0003
 
-     Occ.    5  b2  ---  Virt.    8  b1   0.99958 X
+     Occ.    5  b2  ---  Virt.    8  b1  -0.99958 X
   ----------------------------------------------------------------------------
   Root   8 singlet b2             1.015700369 a.u.               27.6386 eV 
   ----------------------------------------------------------------------------
      Transition Moments    X  0.00000   Y -0.34826   Z  0.00000
-     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.00000
+     Transition Moments   XX -0.00000  XY -0.00000  XZ  0.00000
      Transition Moments   YY  0.00000  YZ -0.27349  ZZ -0.00000
      Dipole Oscillator Strength                    0.0821246195
      Electric Quadrupole                           0.0000004174
@@ -3578,9 +3576,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
   ----------------------------------------------------------------------------
   Root   9 singlet a1             1.019936092 a.u.               27.7539 eV 
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y -0.00000   Z -0.21866
-     Transition Moments   XX  0.78962  XY  0.00000  XZ -0.00000
-     Transition Moments   YY -0.17803  YZ -0.00000  ZZ  0.48795
+     Transition Moments    X -0.00000   Y  0.00000   Z  0.21866
+     Transition Moments   XX -0.78962  XY  0.00000  XZ  0.00000
+     Transition Moments   YY  0.17803  YZ  0.00000  ZZ -0.48795
      Dipole Oscillator Strength                    0.0325100998
      Electric Quadrupole                           0.0000013851
      Magnetic Dipole                               0.0000000000
@@ -3595,17 +3593,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
             d_CD3 =   2.2228 Angstrom
      Pearson C.C. =  -0.0412
 
-     Occ.    2  a1  ---  Virt.    6  a1   0.94778 X
-     Occ.    4  a1  ---  Virt.    9  a1   0.12986 X
-     Occ.    5  b2  ---  Virt.   10  b2  -0.28427 X
+     Occ.    2  a1  ---  Virt.    6  a1  -0.94778 X
+     Occ.    4  a1  ---  Virt.    9  a1  -0.12986 X
+     Occ.    5  b2  ---  Virt.   10  b2   0.28427 X
 
               Target root =      1
           Target symmetry = none
-      Ground state energy =    -76.418159042521
-        Excitation energy =      0.295732381842
-     Excited state energy =    -76.122426660679
+      Ground state energy =    -76.418159042515
+        Excitation energy =      0.295732381851
+     Excited state energy =    -76.122426660664
 
-  stored tddft:energy   -76.122426660679125     
+  stored tddft:energy   -76.122426660664161     
 
     9 smallest eigenvalue differences (eV) 
 --------------------------------------------------------
@@ -3630,13 +3628,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     1      9       0     0.13E+00   0.10+100        0.3
     2     27       0     0.67E-01   0.16E-01        0.5
     3     45       1     0.21E-01   0.56E-02        0.6
-    4     61       4     0.52E-02   0.13E-03        0.7
-    5     71       7     0.45E-03   0.23E-05        0.6
+    4     61       4     0.52E-02   0.13E-03        0.6
+    5     71       7     0.45E-03   0.23E-05        0.5
     6     75       9     0.33E-04   0.14E-07        0.4
   ----  ------  ------  ---------  ---------  --------- 
   Convergence criterion met
 
-  Ground state a1        -76.418159042521 a.u.
+  Ground state a1        -76.418159042515 a.u.
 
   ----------------------------------------------------------------------------
   Root   1 triplet b2             0.266945149 a.u.                7.2640 eV 
@@ -3696,38 +3694,38 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    2  a1  ---  Virt.    6  a1   0.85230 X
-     Occ.    2  a1  ---  Virt.    9  a1   0.07171 X
-     Occ.    3  b1  ---  Virt.    7  b1   0.08685 X
-     Occ.    3  b1  ---  Virt.    8  b1  -0.07130 X
-     Occ.    3  b1  ---  Virt.   12  b1  -0.05949 X
-     Occ.    4  a1  ---  Virt.    9  a1  -0.23725 X
-     Occ.    4  a1  ---  Virt.   11  a1  -0.09838 X
-     Occ.    5  b2  ---  Virt.   10  b2   0.43009 X
+     Occ.    2  a1  ---  Virt.    6  a1  -0.85230 X
+     Occ.    2  a1  ---  Virt.    9  a1  -0.07171 X
+     Occ.    3  b1  ---  Virt.    7  b1  -0.08685 X
+     Occ.    3  b1  ---  Virt.    8  b1   0.07130 X
+     Occ.    3  b1  ---  Virt.   12  b1   0.05949 X
+     Occ.    4  a1  ---  Virt.    9  a1   0.23725 X
+     Occ.    4  a1  ---  Virt.   11  a1   0.09838 X
+     Occ.    5  b2  ---  Virt.   10  b2  -0.43009 X
   ----------------------------------------------------------------------------
   Root   8 triplet a2             0.948809470 a.u.               25.8184 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    5  b2  ---  Virt.    8  b1   0.99853 X
+     Occ.    5  b2  ---  Virt.    8  b1  -0.99853 X
   ----------------------------------------------------------------------------
   Root   9 triplet b2             0.976580756 a.u.               26.5741 eV 
   ----------------------------------------------------------------------------
      Transition Moments                    Spin forbidden
      Oscillator Strength                   Spin forbidden
 
-     Occ.    4  a1  ---  Virt.   10  b2  -0.11459 X
-     Occ.    5  b2  ---  Virt.    9  a1   0.98264 X
-     Occ.    5  b2  ---  Virt.   11  a1   0.13596 X
+     Occ.    4  a1  ---  Virt.   10  b2   0.11459 X
+     Occ.    5  b2  ---  Virt.    9  a1  -0.98264 X
+     Occ.    5  b2  ---  Virt.   11  a1  -0.13596 X
 
               Target root =      1
           Target symmetry = none
-      Ground state energy =    -76.418159042521
-        Excitation energy =      0.266945149402
-     Excited state energy =    -76.151213893120
+      Ground state energy =    -76.418159042515
+        Excitation energy =      0.266945149413
+     Excited state energy =    -76.151213893102
 
-  stored tddft:energy   -76.151213893119618     
+  stored tddft:energy   -76.151213893101911     
 
  Task  times  cpu:        6.0s     wall:        6.0s
 
@@ -3749,7 +3747,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        22	        53
+	maximum number of blocks	        22	        60
 	current total bytes		         0	         0
 	maximum total bytes		   2274688	  22510824
 	maximum total K-bytes		      2275	     22511
@@ -3810,4 +3808,4 @@ MA usage statistics:
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:       15.0s     wall:       15.0s
+ Total times  cpu:       15.5s     wall:       15.5s

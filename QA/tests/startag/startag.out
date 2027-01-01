@@ -77,9 +77,9 @@ task scf
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Wed Dec 30 22:18:07 2026
+    date            = Thu Dec 31 16:09:03 2026
 
-    compiled        = Wed_Dec_30_22:06:43_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -89,7 +89,7 @@ task scf
     prefix          = h2o.
     data base       = ./h2o.db
     status          = startup
-    nproc           =        6
+    nproc           =        4
     time left       =     -1s
 
 
@@ -221,72 +221,6 @@ task scf
  *                           6-31g*                   on all atoms 
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   O (Oxygen)
@@ -420,7 +354,7 @@ task scf
 
  Integral file          = ./h2o.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  50212
+ Max. records in memory =      3        Max. records in file   =  73869
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -485,34 +419,34 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        -------------------------------------
 
  Vector    2  Occ=2.000000D+00  E=-1.341482D+00  Symmetry=a1
-              MO Center= -6.2D-17, -2.8D-16, -5.6D-02, r^2= 5.1D-01
+              MO Center= -7.0D-17, -6.9D-16, -5.6D-02, r^2= 5.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.492909  1 O  s                  2      0.468553  1 O  s          
      1     -0.213985  1 O  s          
 
  Vector    3  Occ=2.000000D+00  E=-7.068663D-01  Symmetry=b1
-              MO Center=  3.1D-16,  3.8D-17, -1.0D-01, r^2= 7.7D-01
+              MO Center=  4.9D-17,  2.6D-32, -1.0D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.507311  1 O  px                 7      0.306977  1 O  px         
     15     -0.231018  2 H  s                 17      0.231018  3 H  s          
 
  Vector    4  Occ=2.000000D+00  E=-5.710294D-01  Symmetry=a1
-              MO Center=  8.1D-18, -1.2D-17,  1.7D-01, r^2= 6.9D-01
+              MO Center= -1.3D-16,  6.8D-17,  1.7D-01, r^2= 6.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.554947  1 O  pz                 9      0.408371  1 O  pz         
      6      0.282963  1 O  s                  2      0.171253  1 O  s          
 
  Vector    5  Occ=2.000000D+00  E=-4.976080D-01  Symmetry=b2
-              MO Center= -3.4D-17, -5.7D-16,  9.7D-02, r^2= 6.0D-01
+              MO Center= -4.0D-17, -1.4D-15,  9.7D-02, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.639153  1 O  py                 8      0.511966  1 O  py         
 
  Vector    6  Occ=0.000000D+00  E= 2.147617D-01  Symmetry=a1
-              MO Center= -4.8D-17, -2.8D-16, -6.2D-01, r^2= 2.5D+00
+              MO Center= -4.3D-17, -7.0D-17, -6.2D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.197776  1 O  s                 16     -1.000590  2 H  s          
@@ -520,14 +454,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      5     -0.217625  1 O  pz         
 
  Vector    7  Occ=0.000000D+00  E= 3.045955D-01  Symmetry=b1
-              MO Center=  4.2D-17, -5.1D-32, -6.2D-01, r^2= 2.7D+00
+              MO Center=  4.1D-16, -3.6D-32, -6.2D-01, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.395125  2 H  s                 18     -1.395125  3 H  s          
      7      0.833987  1 O  px                 3      0.329144  1 O  px         
 
  Vector    8  Occ=0.000000D+00  E= 1.022567D+00  Symmetry=b1
-              MO Center=  7.8D-15,  3.3D-17, -4.7D-02, r^2= 1.4D+00
+              MO Center=  7.0D-15, -3.3D-17, -4.7D-02, r^2= 1.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.838866  2 H  s                 17     -0.838866  3 H  s          
@@ -535,7 +469,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.459257  3 H  s                 13     -0.198179  1 O  d  1       
 
  Vector    9  Occ=0.000000D+00  E= 1.164245D+00  Symmetry=a1
-              MO Center= -9.0D-15,  1.8D-14, -4.2D-01, r^2= 1.1D+00
+              MO Center= -7.7D-15,  4.6D-14, -4.2D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.886621  2 H  s                 17      0.886621  3 H  s          
@@ -544,27 +478,27 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.266212  1 O  pz                14      0.227415  1 O  d  2       
 
  Vector   10  Occ=0.000000D+00  E= 1.168291D+00  Symmetry=b2
-              MO Center= -7.1D-19, -4.1D-14,  1.1D-01, r^2= 1.1D+00
+              MO Center= -3.5D-16, -1.1D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.035799  1 O  py                 4      0.963053  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 1.197448D+00  Symmetry=a1
-              MO Center= -1.4D-15,  2.4D-14,  4.5D-01, r^2= 1.0D+00
+              MO Center= -1.3D-15,  6.6D-14,  4.5D-01, r^2= 1.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.133036  1 O  pz                 5     -0.928912  1 O  pz         
      2     -0.332494  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.381292D+00  Symmetry=b1
-              MO Center=  1.1D-15, -3.9D-20,  5.7D-02, r^2= 1.4D+00
+              MO Center=  1.6D-16,  4.4D-31,  5.7D-02, r^2= 1.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.536886  1 O  px                 3     -1.037581  1 O  px         
     16      0.914945  2 H  s                 18     -0.914945  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 1.660026D+00  Symmetry=a1
-              MO Center= -1.1D-16, -4.0D-16, -1.9D-01, r^2= 1.2D+00
+              MO Center=  3.5D-16, -7.9D-16, -1.9D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.516966  1 O  s                  2     -1.608313  1 O  s          
@@ -574,13 +508,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.201312  3 H  s          
 
  Vector   14  Occ=0.000000D+00  E= 2.020338D+00  Symmetry=a1
-              MO Center= -6.4D-17, -2.7D-16,  1.6D-01, r^2= 6.2D-01
+              MO Center= -8.6D-17, -1.4D-16,  1.6D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.988051  1 O  d  0               6     -0.231730  1 O  s          
 
  Vector   15  Occ=0.000000D+00  E= 2.033465D+00  Symmetry=a2
-              MO Center= -6.8D-17, -7.5D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -1.7D-16,  1.1D-16,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
@@ -612,7 +546,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         ----         -------
      0   0 0 0     -0.000000      0.000000     10.000000
 
-     1   1 0 0     -0.000000      0.000000      0.000000
+     1   1 0 0      0.000000      0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000
      1   0 0 1     -0.872782      0.000000      0.000000
 
@@ -620,11 +554,11 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2   1 1 0     -0.000000      0.000000      0.000000
      2   1 0 1     -0.000000      0.000000      0.000000
      2   0 2 0     -5.378414      0.000000      0.000000
-     2   0 1 1      0.000000      0.000000      0.000000
+     2   0 1 1     -0.000000      0.000000      0.000000
      2   0 0 2     -4.434988      0.000000      1.960718
 
 
- Parallel integral file used       6 records with       0 large values
+ Parallel integral file used       4 records with       0 large values
 
 
  Task  times  cpu:        0.0s     wall:        0.0s
@@ -644,72 +578,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
  *                           6-31g*                   on all atoms 
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  basis: oldlib  F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  basis: oldlib  F
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   O (Oxygen)
@@ -849,7 +717,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./h2o.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  50212
+ Max. records in memory =      3        Max. records in file   =  73869
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -914,90 +782,90 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        -------------------------------------
 
  Vector    2  Occ=2.000000D+00  E=-1.342880D+00  Symmetry=a1
-              MO Center=  5.6D-17,  1.0D-16, -5.6D-02, r^2= 5.1D-01
+              MO Center= -2.4D-17,  6.0D-17, -5.6D-02, r^2= 5.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.494805  1 O  s                 11      0.468402  1 O  s          
     10     -0.214029  1 O  s          
 
  Vector    3  Occ=2.000000D+00  E=-7.082218D-01  Symmetry=b1
-              MO Center= -1.1D-16, -5.0D-32, -1.0D-01, r^2= 7.7D-01
+              MO Center=  2.1D-17,  3.4D-18, -1.0D-01, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.507678  1 O  px                16      0.307320  1 O  px         
     24     -0.231008  2 H  s                 26      0.231008  3 H  s          
 
  Vector    4  Occ=2.000000D+00  E=-5.722451D-01  Symmetry=a1
-              MO Center= -9.8D-17, -9.7D-16,  1.8D-01, r^2= 7.0D-01
+              MO Center=  7.4D-17, -8.9D-16,  1.8D-01, r^2= 7.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      0.555110  1 O  pz                18      0.406823  1 O  pz         
     15      0.282719  1 O  s                 11      0.171075  1 O  s          
 
  Vector    5  Occ=2.000000D+00  E=-4.986903D-01  Symmetry=b2
-              MO Center=  2.2D-16, -3.5D-16,  9.7D-02, r^2= 6.2D-01
+              MO Center=  1.7D-16, -4.2D-16,  9.7D-02, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.638882  1 O  py                17      0.510747  1 O  py         
 
  Vector    6  Occ=0.000000D+00  E= 1.387349D-02  Symmetry=a1
-              MO Center=  8.4D-17,  1.0D-14, -2.8D+00, r^2= 1.8D+01
+              MO Center=  3.3D-14, -3.7D-12, -2.8D+00, r^2= 1.8D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.825256  1 O  s                  4     -0.586605  1 O  pz         
 
  Vector    7  Occ=0.000000D+00  E= 2.342865D-02  Symmetry=b1
-              MO Center=  9.6D-14, -5.9D-13, -1.5D+00, r^2= 3.4D+01
+              MO Center= -2.2D-14,  5.1D-13, -1.5D+00, r^2= 3.4D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.947633  1 O  px                 8      0.329470  1 O  d  1       
 
  Vector    8  Occ=0.000000D+00  E= 2.599437D-02  Symmetry=b2
-              MO Center=  6.2D-12, -1.8D-11, -1.7D+00, r^2= 3.4D+01
+              MO Center=  6.1D-12, -1.6D-11, -1.7D+00, r^2= 3.4D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.935335  1 O  py                 6     -0.358016  1 O  d -1       
 
  Vector    9  Occ=0.000000D+00  E= 2.949806D-02  Symmetry=a1
-              MO Center=  1.2D-13, -1.7D-11,  4.4D-03, r^2= 3.5D+01
+              MO Center= -7.3D-14, -1.6D-11,  4.4D-03, r^2= 3.5D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.653496  1 O  pz                 1      0.553044  1 O  s          
      7     -0.505015  1 O  d  0               9      0.168685  1 O  d  2       
 
  Vector   10  Occ=0.000000D+00  E= 3.500304D-02  Symmetry=a2
-              MO Center=  1.4D-13, -1.5D-14,  1.2D-01, r^2= 4.9D+01
+              MO Center=  1.0D-13,  8.5D-14,  1.2D-01, r^2= 4.9D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.999994  1 O  d -2       
 
  Vector   11  Occ=0.000000D+00  E= 3.517111D-02  Symmetry=a1
-              MO Center= -3.0D-14, -1.9D-12,  2.0D-01, r^2= 4.8D+01
+              MO Center= -7.2D-15, -2.0D-12,  2.0D-01, r^2= 4.8D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      0.981129  1 O  d  2               1     -0.159029  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 3.578021D-02  Symmetry=b1
-              MO Center= -1.2D-13,  6.1D-13,  1.8D+00, r^2= 4.5D+01
+              MO Center=  7.0D-15, -5.9D-13,  1.8D+00, r^2= 4.5D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      0.943832  1 O  d  1               2     -0.330962  1 O  px         
 
  Vector   13  Occ=0.000000D+00  E= 3.673364D-02  Symmetry=b2
-              MO Center= -6.4D-12,  1.4D-11,  1.9D+00, r^2= 4.4D+01
+              MO Center= -6.2D-12,  1.6D-11,  1.9D+00, r^2= 4.4D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.933709  1 O  d -1               3      0.358705  1 O  py         
 
  Vector   14  Occ=0.000000D+00  E= 3.721930D-02  Symmetry=a1
-              MO Center= -6.8D-14,  2.3D-11,  3.1D+00, r^2= 3.6D+01
+              MO Center=  6.3D-14,  2.2D-11,  3.1D+00, r^2= 3.6D+01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      0.854816  1 O  d  0               4      0.469447  1 O  pz         
      1      0.214947  1 O  s          
 
  Vector   15  Occ=0.000000D+00  E= 2.420665D-01  Symmetry=a1
-              MO Center= -1.8D-16,  1.3D-14, -7.0D-01, r^2= 4.8D+00
+              MO Center= -1.2D-15,  1.3D-14, -7.0D-01, r^2= 4.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      1.222695  1 O  s                 25     -1.070505  2 H  s          
@@ -1005,7 +873,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.372569  1 O  s                 14     -0.226595  1 O  pz         
 
  Vector   16  Occ=0.000000D+00  E= 3.120120D-01  Symmetry=b1
-              MO Center= -8.5D-16,  2.6D-15, -6.4D-01, r^2= 3.5D+00
+              MO Center=  1.0D-15, -2.7D-15, -6.4D-01, r^2= 3.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     25      1.413238  2 H  s                 27     -1.413238  3 H  s          
@@ -1013,7 +881,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2      0.161010  1 O  px         
 
  Vector   17  Occ=0.000000D+00  E= 1.026892D+00  Symmetry=b1
-              MO Center=  6.6D-15, -3.3D-16, -4.4D-02, r^2= 1.6D+00
+              MO Center=  1.1D-14,  3.1D-16, -4.4D-02, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     24      0.838431  2 H  s                 26     -0.838431  3 H  s          
@@ -1052,17 +920,17 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.877629      0.000000      0.000000
 
      2   2 0 0     -3.102096      0.000000      4.089800
-     2   1 1 0      0.000000      0.000000      0.000000
-     2   1 0 1     -0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000      0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000
      2   0 2 0     -5.470686      0.000000      0.000000
      2   0 1 1      0.000000      0.000000      0.000000
      2   0 0 2     -4.501355      0.000000      1.960718
 
 
- Parallel integral file used       6 records with       0 large values
+ Parallel integral file used       4 records with       0 large values
 
 
- Task  times  cpu:        0.1s     wall:        0.1s
+ Task  times  cpu:        0.0s     wall:        0.0s
 
 
                                 NWChem Input Module

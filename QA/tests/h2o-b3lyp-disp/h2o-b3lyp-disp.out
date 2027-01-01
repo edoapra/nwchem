@@ -74,9 +74,9 @@ task dft energy
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:47 2026
+    date            = Thu Dec 31 16:04:18 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -211,8 +211,6 @@ task dft energy
 
 
 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                       Basis "ao basis" -> "" (spherical)
                       -----
   O (Oxygen)
@@ -395,7 +393,7 @@ task dft energy
 
  Integral file          = ./h2o-b3lyp-disp.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74078
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -405,9 +403,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o-b3lyp-disp.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =     12        Max. recs in file   =    395056
+ Max. records in memory =     12        Max. recs in file   =    393962
 
- Grid integrated density:      10.000000328639
+ Grid integrated density:      10.000000328420
  Requested integration accuracy:   0.10E-13
 
            Memory utilization after 1st SCF pass: 
@@ -416,10 +414,10 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1    -76.3704231294 -8.56D+01  3.60D-02  3.57D-01     0.1
- Grid integrated density:      10.000000426460
+ d= 0,ls=0.0,diis     1    -76.3704231293 -8.56D+01  3.60D-02  3.57D-01     0.1
+ Grid integrated density:      10.000000426271
  Requested integration accuracy:   0.10E-13
- d= 0,ls=0.0,diis     2    -76.3662670611  4.16D-03  1.91D-02  4.46D-01     0.1
+ d= 0,ls=0.0,diis     2    -76.3662670610  4.16D-03  1.91D-02  4.46D-01     0.1
  Grid integrated density:      10.000000250849
  Requested integration accuracy:   0.10E-13
  d= 0,ls=0.0,diis     3    -76.4059718513 -3.97D-02  2.37D-03  9.35D-03     0.1
@@ -493,7 +491,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     11     -0.035902  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.864881D-02
-              MO Center=  1.7D-10, -1.4D-12, -6.0D-01, r^2= 2.4D+00
+              MO Center=  1.7D-10, -1.3D-12, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.117888  1 O  s                 16     -0.950131  2 H  s          
@@ -520,7 +518,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      3      0.166947  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.711337D-01
-              MO Center= -1.2D-10, -1.6D-12, -2.1D-01, r^2= 1.3D+00
+              MO Center= -1.2D-10, -1.5D-12, -2.1D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.713987  1 O  pz                15      0.710982  2 H  s          
@@ -546,7 +544,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.086880  1 O  s                  1      0.071207  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.070360D+00
-              MO Center= -1.8D-11, -2.4D-13,  8.7D-02, r^2= 1.5D+00
+              MO Center= -1.8D-11, -2.3D-13,  8.7D-02, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.637473  1 O  px                 3     -0.993508  1 O  px         
@@ -670,7 +668,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./h2o-b3lyp-disp.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74080
+ Max. records in memory =      3        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -678,7 +676,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid integrated density:      10.000000259706
  Requested integration accuracy:   0.10E-13
- SCF residual:    2.9055225974299316E-006
+ SCF residual:    2.9055226472226562E-006
 
 
 Iterative solution of linear equations
@@ -722,23 +720,23 @@ Iterative solution of linear equations
  Y vector of derivative dipole (au) [debye/angstrom]
  d_dipole_y/<atom=   1,x> =     0.0000     [    0.0000]
  d_dipole_y/<atom=   1,y> =    -0.7368     [   -3.5388]
- d_dipole_y/<atom=   1,z> =     0.0000     [    0.0000]
- d_dipole_y/<atom=   2,x> =     0.0000     [    0.0000]
+ d_dipole_y/<atom=   1,z> =    -0.0000     [   -0.0000]
+ d_dipole_y/<atom=   2,x> =    -0.0000     [   -0.0000]
  d_dipole_y/<atom=   2,y> =     0.3684     [    1.7694]
- d_dipole_y/<atom=   2,z> =    -0.0000     [   -0.0000]
- d_dipole_y/<atom=   3,x> =    -0.0000     [   -0.0000]
+ d_dipole_y/<atom=   2,z> =     0.0000     [    0.0000]
+ d_dipole_y/<atom=   3,x> =     0.0000     [    0.0000]
  d_dipole_y/<atom=   3,y> =     0.3684     [    1.7694]
- d_dipole_y/<atom=   3,z> =    -0.0000     [   -0.0000]
+ d_dipole_y/<atom=   3,z> =     0.0000     [    0.0000]
   
  Z vector of derivative dipole (au) [debye/angstrom]
- d_dipole_z/<atom=   1,x> =    -0.0000     [   -0.0000]
- d_dipole_z/<atom=   1,y> =    -0.0000     [   -0.0000]
+ d_dipole_z/<atom=   1,x> =     0.0000     [    0.0000]
+ d_dipole_z/<atom=   1,y> =     0.0000     [    0.0000]
  d_dipole_z/<atom=   1,z> =    -0.3579     [   -1.7191]
  d_dipole_z/<atom=   2,x> =    -0.0909     [   -0.4367]
- d_dipole_z/<atom=   2,y> =     0.0000     [    0.0000]
+ d_dipole_z/<atom=   2,y> =    -0.0000     [   -0.0000]
  d_dipole_z/<atom=   2,z> =     0.1790     [    0.8596]
  d_dipole_z/<atom=   3,x> =     0.0909     [    0.4367]
- d_dipole_z/<atom=   3,y> =     0.0000     [    0.0000]
+ d_dipole_z/<atom=   3,y> =    -0.0000     [   -0.0000]
  d_dipole_z/<atom=   3,z> =     0.1790     [    0.8596]
   
   
@@ -750,11 +748,11 @@ Iterative solution of linear equations
     1    0.7044   0.0000  -0.0000  -0.3522  -0.0000  -0.2777  -0.3522   0.0000
     2    0.0000  -0.0130  -0.0000  -0.0000   0.0065  -0.0000   0.0000   0.0065
     3   -0.0000  -0.0000   0.4706  -0.2076  -0.0000  -0.2353   0.2076  -0.0000
-    4   -0.3522  -0.0000  -0.2076   0.3837   0.0000   0.2427  -0.0315  -0.0000
-    5   -0.0000   0.0065  -0.0000   0.0000  -0.0063   0.0000  -0.0000  -0.0002
-    6   -0.2777  -0.0000  -0.2353   0.2427   0.0000   0.2221   0.0350  -0.0000
-    7   -0.3522   0.0000   0.2076  -0.0315  -0.0000   0.0350   0.3837  -0.0000
-    8    0.0000   0.0065  -0.0000  -0.0000  -0.0002  -0.0000  -0.0000  -0.0063
+    4   -0.3522  -0.0000  -0.2076   0.3837   0.0000   0.2427  -0.0315   0.0000
+    5   -0.0000   0.0065  -0.0000   0.0000  -0.0063   0.0000   0.0000  -0.0002
+    6   -0.2777  -0.0000  -0.2353   0.2427   0.0000   0.2221   0.0350   0.0000
+    7   -0.3522   0.0000   0.2076  -0.0315   0.0000   0.0350   0.3837  -0.0000
+    8    0.0000   0.0065  -0.0000   0.0000  -0.0002   0.0000  -0.0000  -0.0063
     9    0.2777  -0.0000  -0.2353  -0.0350   0.0000   0.0132  -0.2427   0.0000
 
               9      
@@ -790,11 +788,11 @@ Iterative solution of linear equations
     1    0.7044   0.0000  -0.0000  -0.3522  -0.0000  -0.2777  -0.3522   0.0000
     2    0.0000  -0.0130  -0.0000  -0.0000   0.0065  -0.0000   0.0000   0.0065
     3   -0.0000  -0.0000   0.4706  -0.2076  -0.0000  -0.2353   0.2076  -0.0000
-    4   -0.3522  -0.0000  -0.2076   0.3834   0.0000   0.2427  -0.0312  -0.0000
-    5   -0.0000   0.0065  -0.0000   0.0000  -0.0063   0.0000  -0.0000  -0.0001
-    6   -0.2777  -0.0000  -0.2353   0.2427   0.0000   0.2220   0.0350  -0.0000
-    7   -0.3522   0.0000   0.2076  -0.0312  -0.0000   0.0350   0.3834  -0.0000
-    8    0.0000   0.0065  -0.0000  -0.0000  -0.0001  -0.0000  -0.0000  -0.0063
+    4   -0.3522  -0.0000  -0.2076   0.3834   0.0000   0.2427  -0.0312   0.0000
+    5   -0.0000   0.0065  -0.0000   0.0000  -0.0063   0.0000   0.0000  -0.0001
+    6   -0.2777  -0.0000  -0.2353   0.2427   0.0000   0.2220   0.0350   0.0000
+    7   -0.3522   0.0000   0.2076  -0.0312   0.0000   0.0350   0.3834  -0.0000
+    8    0.0000   0.0065  -0.0000   0.0000  -0.0001   0.0000  -0.0000  -0.0063
     9    0.2777  -0.0000  -0.2353  -0.0350   0.0000   0.0133  -0.2427   0.0000
 
               9      
@@ -842,14 +840,14 @@ Iterative solution of linear equations
                1            2            3            4            5            6            7            8            9
    ----- ----- ----- ----- -----
     1    4.40383D+01
-    2    1.00837D-08 -8.09799D-01
-    3   -1.97698D-08 -1.45447D-08  2.94239D+01
-    4   -8.77210D+01 -9.14531D-10 -5.17176D+01  3.80377D+02
-    5   -1.04972D-09  1.61306D+00 -5.43154D-10  2.17495D-09 -6.27743D+00
-    6   -6.91559D+01 -5.52322D-10 -5.86100D+01  2.40768D+02  3.70379D-09  2.20319D+02
-    7   -8.77210D+01  8.02841D-10  5.17176D+01 -3.09133D+01 -1.24102D-10  3.47354D+01  3.80377D+02
-    8    7.82361D-10  1.61306D+00 -3.66909D-10 -1.55486D-09 -1.48691D-01 -3.17331D-10 -2.12996D-09 -6.27743D+00
-    9    6.91559D+01 -5.91919D-10 -5.86100D+01 -3.47353D+01  1.11426D-10  1.31727D+01 -2.40768D+02  2.50584D-09  2.20319D+02
+    2    9.91627D-09 -8.09799D-01
+    3   -1.66693D-08 -1.45801D-08  2.94239D+01
+    4   -8.77210D+01 -1.03737D-09 -5.17176D+01  3.80377D+02
+    5   -1.01737D-09  1.61306D+00 -1.02766D-09  4.95383D-09 -6.27743D+00
+    6   -6.91559D+01 -7.91913D-10 -5.86100D+01  2.40768D+02  4.18364D-09  2.20319D+02
+    7   -8.77210D+01  7.11861D-10  5.17176D+01 -3.09133D+01  5.55165D-11  3.47354D+01  3.80377D+02
+    8    8.20624D-10  1.61306D+00 -8.50997D-10  1.21417D-09 -1.48691D-01  4.12335D-10 -5.04780D-09 -6.27743D+00
+    9    6.91559D+01 -5.45666D-10 -5.86100D+01 -3.47353D+01  1.68446D-11  1.31727D+01 -2.40768D+02  2.41840D-09  2.20319D+02
 
 
 
@@ -862,15 +860,15 @@ Iterative solution of linear equations
  
  Frequency       -437.27     -414.88     -402.43       -3.30       -2.37        0.51
  
-           1     0.00000    -0.04936     0.00000     0.23563    -0.00105     0.00000
+           1     0.00000    -0.04936    -0.00000     0.23563    -0.00106     0.00000
            2    -0.08365     0.00000    -0.00000    -0.00000    -0.00001     0.23563
-           3    -0.00000    -0.00000    -0.00000    -0.00105    -0.23563    -0.00001
-           4     0.00000     0.39166    -0.00000     0.23564    -0.00105     0.00000
-           5     0.66377     0.00000     0.70436    -0.00000    -0.00001     0.23563
-           6    -0.00000    -0.56867     0.00000    -0.00106    -0.23563    -0.00001
-           7     0.00000     0.39166    -0.00000     0.23564    -0.00105     0.00000
-           8     0.66377    -0.00000    -0.70436    -0.00000    -0.00001     0.23563
-           9    -0.00000     0.56867    -0.00000    -0.00105    -0.23563    -0.00001
+           3    -0.00000    -0.00000    -0.00000    -0.00106    -0.23563    -0.00001
+           4    -0.00000     0.39166     0.00000     0.23564    -0.00106     0.00000
+           5     0.66377    -0.00000     0.70436    -0.00000    -0.00001     0.23563
+           6    -0.00000    -0.56867    -0.00000    -0.00107    -0.23563    -0.00001
+           7     0.00000     0.39166     0.00000     0.23564    -0.00106     0.00000
+           8     0.66377     0.00000    -0.70436    -0.00000    -0.00001     0.23563
+           9    -0.00000     0.56867     0.00000    -0.00105    -0.23563    -0.00001
 
                     7           8           9
  
@@ -883,7 +881,7 @@ Iterative solution of linear equations
            5     0.00000    -0.00000     0.00000
            6     0.53952    -0.38666     0.41561
            7     0.41030     0.57251     0.53591
-           8     0.00000    -0.00000    -0.00000
+           8    -0.00000    -0.00000    -0.00000
            9     0.53952    -0.38666    -0.41561
 
 
@@ -892,15 +890,15 @@ Iterative solution of linear equations
  Normal Eigenvalue ||         Derivative Dipole Moments (debye/angs)
   Mode   [cm**-1]  ||      [d/dqX]             [d/dqY]           [d/dqZ]
  ------ ---------- || ------------------ ------------------ -----------------
-    1     -437.272 ||       0.000               2.645             0.000
-    2     -414.876 ||       1.559              -0.000             0.000
-    3     -402.429 ||      -0.000               0.000            -0.000
+    1     -437.272 ||      -0.000               2.645            -0.000
+    2     -414.876 ||       1.559               0.000             0.000
+    3     -402.429 ||       0.000               0.000            -0.000
     4       -3.299 ||       0.000              -0.000            -0.000
     5       -2.368 ||       0.000               0.000            -0.000
     6        0.512 ||      -0.000              -0.000             0.000
     7     1675.428 ||      -0.000              -0.000             1.403
-    8     3874.088 ||      -0.000               0.000            -0.248
-    9     4005.498 ||       0.755              -0.000             0.000
+    8     3874.088 ||      -0.000              -0.000            -0.248
+    9     4005.498 ||       0.755               0.000             0.000
  ----------------------------------------------------------------------------
 
 
@@ -929,7 +927,7 @@ Iterative solution of linear equations
         Vibrational analysis via the FX method 
   --- with translations and rotations projected out ---
   --- via the Eckart algorithm                      ---
- Projected Nuclear Hessian trans-rot subspace norm:4.8178D-33
+ Projected Nuclear Hessian trans-rot subspace norm:9.6327D-33
                          (should be close to zero!) 
 
           --------------------------------------------------------
@@ -940,14 +938,14 @@ Iterative solution of linear equations
                1            2            3            4            5            6            7            8            9
    ----- ----- ----- ----- -----
     1    4.42501D+01
-    2   -1.61610D-24  0.00000D+00
-    3    8.80345D-08  4.84830D-24  2.94240D+01
-    4   -8.81420D+01  4.42629D-24 -5.17176D+01  3.81216D+02
-    5   -3.24427D-24  2.16031D-16  5.10532D-24  6.91312D-24  0.00000D+00
-    6   -6.82330D+01 -5.53286D-24 -5.86098D+01  2.38930D+02 -4.80913D-24  2.21959D+02
-    7   -8.81420D+01  5.33166D-24  5.17176D+01 -3.00747D+01  5.76094D-24  3.28972D+01  3.81216D+02
-    8   -2.92990D-24  2.16031D-16  5.19334D-24  6.36208D-24  0.00000D+00 -5.96132D-24  5.15980D-24  0.00000D+00
-    9    6.82330D+01 -1.19711D-23 -5.86098D+01 -3.28972D+01 -1.51538D-23  1.15308D+01 -2.38930D+02 -1.52289D-23  2.21959D+02
+    2   -3.23220D-24  0.00000D+00
+    3    8.68702D-08  6.46441D-24  2.94240D+01
+    4   -8.81420D+01  4.22509D-24 -5.17176D+01  3.81216D+02
+    5   -3.06822D-24  2.16031D-16  5.17291D-24  6.81293D-24  0.00000D+00
+    6   -6.82330D+01 -4.72808D-24 -5.86098D+01  2.38930D+02 -5.61065D-24  2.21959D+02
+    7   -8.81420D+01  4.02390D-24  5.17176D+01 -3.00747D+01  5.71710D-24  3.28972D+01  3.81216D+02
+    8   -2.89846D-24  2.16031D-16  5.14304D-24  6.66265D-24  0.00000D+00 -5.91122D-24  4.85923D-24  0.00000D+00
+    9    6.82330D+01 -1.31783D-23 -5.86098D+01 -3.28972D+01 -1.51005D-23  1.15308D+01 -2.38930D+02 -1.48282D-23  2.21959D+02
 
  center of mass
  --------------
@@ -992,17 +990,17 @@ Iterative solution of linear equations
 
                     1           2           3           4           5           6
  
- P.Frequency        0.00        0.00        0.00        0.00        0.00        0.00
+ P.Frequency       -0.00       -0.00        0.00        0.00        0.00        0.00
  
-           1     0.00000     0.00000     0.00000     0.23574    -0.01758     0.04553
-           2     0.25004     0.00000     0.00000     0.00000     0.00000     0.00000
-           3     0.00000     0.00000     0.00000    -0.00000    -0.21981    -0.08488
-           4     0.00000     0.00000     0.00000     0.23481     0.14110    -0.36540
-           5     0.00000     0.99611     0.00000     0.00000     0.00000     0.00000
-           6     0.00000     0.00000     0.00000     0.00119    -0.42479     0.44594
-           7     0.00000     0.00000     0.00000     0.23481     0.14110    -0.36540
-           8     0.00000     0.00000     0.99611     0.00000     0.00000     0.00000
-           9     0.00000     0.00000     0.00000    -0.00120    -0.01483    -0.61571
+           1     0.23574    -0.01758     0.00000     0.00000     0.00000     0.04553
+           2     0.00000     0.00000     0.25004     0.00000     0.00000     0.00000
+           3    -0.00000    -0.21981     0.00000     0.00000     0.00000    -0.08488
+           4     0.23481     0.14110     0.00000     0.00000     0.00000    -0.36540
+           5     0.00000     0.00000     0.00000     0.99611     0.00000     0.00000
+           6     0.00119    -0.42479     0.00000     0.00000     0.00000     0.44594
+           7     0.23481     0.14110     0.00000     0.00000     0.00000    -0.36540
+           8     0.00000     0.00000     0.00000     0.00000     0.99611     0.00000
+           9    -0.00120    -0.01483     0.00000     0.00000     0.00000    -0.61571
 
                     7           8           9
  
@@ -1024,15 +1022,15 @@ Iterative solution of linear equations
  Normal Eigenvalue ||    Projected Derivative Dipole Moments (debye/angs)
   Mode   [cm**-1]  ||      [d/dqX]             [d/dqY]           [d/dqZ]
  ------ ---------- || ------------------ ------------------ -----------------
-    1        0.000 ||      -0.000              -0.885            -0.000
-    2        0.000 ||       0.000               1.763             0.000
-    3        0.000 ||       0.000               1.763             0.000
-    4        0.000 ||      -0.003               0.000             0.000
-    5        0.000 ||       0.562               0.000            -0.000
+    1       -0.000 ||      -0.003               0.000             0.000
+    2       -0.000 ||       0.562               0.000            -0.000
+    3        0.000 ||      -0.000              -0.885             0.000
+    4        0.000 ||       0.000               1.763            -0.000
+    5        0.000 ||       0.000               1.763            -0.000
     6        0.000 ||       1.454              -0.000             0.000
-    7     1675.421 ||      -0.000              -0.000             1.403
-    8     3874.086 ||      -0.000               0.000            -0.248
-    9     4001.067 ||       0.756              -0.000            -0.000
+    7     1675.421 ||      -0.000               0.000             1.403
+    8     3874.086 ||      -0.000              -0.000            -0.248
+    9     4001.067 ||       0.756               0.000            -0.000
  ----------------------------------------------------------------------------
 
 
@@ -1043,11 +1041,11 @@ Iterative solution of linear equations
  Normal Eigenvalue ||           Projected Infra Red Intensities
   Mode   [cm**-1]  || [atomic units] [(debye/angs)**2] [(KM/mol)] [arbitrary]
  ------ ---------- || -------------- ----------------- ---------- -----------
-    1        0.000 ||    0.033936           0.783        33.083       5.859
-    2        0.000 ||    0.134648           3.106       131.262      23.246
-    3        0.000 ||    0.134648           3.106       131.262      23.246
-    4        0.000 ||    0.000000           0.000         0.000       0.000
-    5        0.000 ||    0.013668           0.315        13.324       2.360
+    1       -0.000 ||    0.000000           0.000         0.000       0.000
+    2       -0.000 ||    0.013668           0.315        13.324       2.360
+    3        0.000 ||    0.033936           0.783        33.083       5.859
+    4        0.000 ||    0.134648           3.106       131.262      23.246
+    5        0.000 ||    0.134648           3.106       131.262      23.246
     6        0.000 ||    0.091658           2.115        89.353      15.824
     7     1675.421 ||    0.085287           1.968        83.142      14.724
     8     3874.086 ||    0.002676           0.062         2.609       0.462
@@ -1184,7 +1182,7 @@ h2o b3lyp + disp and b3lyp without
 
  Integral file          = ./h2o-b3lyp-disp.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74080
+ Max. records in memory =      3        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1194,9 +1192,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o-b3lyp-disp.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395067
+ Max. records in memory =      8        Max. recs in file   =    393952
 
- Grid integrated density:      10.000000259718
+ Grid integrated density:      10.000000259728
  Requested integration accuracy:   0.10E-13
 
            Memory utilization after 1st SCF pass: 
@@ -1206,18 +1204,18 @@ File balance: exchanges=     0  moved=     0  time=   0.0
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
  d= 0,ls=0.0,diis     1    -76.4067749554 -8.56D+01  1.08D-07  4.22D-12     1.0
- Grid integrated density:      10.000000259706
+ Grid integrated density:      10.000000259705
  Requested integration accuracy:   0.10E-13
- d= 0,ls=0.0,diis     2    -76.4067749554  8.30D-12  6.65D-08  5.84D-12     1.1
+ d= 0,ls=0.0,diis     2    -76.4067749554 -5.00D-11  6.65D-08  5.84D-12     1.0
 
 
          Total DFT energy =      -76.406774955416
-      One electron energy =     -123.149371985491
-           Coulomb energy =       46.909210980829
-    Exchange-Corr. energy =       -9.363812390952
+      One electron energy =     -123.149371985457
+           Coulomb energy =       46.909210980791
+    Exchange-Corr. energy =       -9.363812390947
  Nuclear repulsion energy =        9.197198440198
 
- Numeric. integr. density =       10.000000259706
+ Numeric. integr. density =       10.000000259705
 
      Total iterative time =      0.0s
 
@@ -1238,13 +1236,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-1.912721D+01  Symmetry=a1
-              MO Center= -8.7D-19,  5.2D-31,  1.2D-01, r^2= 1.5D-02
+              MO Center=  9.1D-19,  1.7D-30,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995042  1 O  s                  2      0.027944  1 O  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.001290D+00  Symmetry=a1
-              MO Center= -7.1D-17, -2.2D-17, -9.1D-02, r^2= 5.0D-01
+              MO Center= -4.8D-17, -1.7D-17, -9.1D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.464716  1 O  s                  6      0.463445  1 O  s          
@@ -1253,7 +1251,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.062779  1 O  pz         
 
  Vector    3  Occ=2.000000D+00  E=-5.223372D-01  Symmetry=b1
-              MO Center=  3.6D-16, -2.8D-23, -1.1D-01, r^2= 7.8D-01
+              MO Center=  2.1D-16, -1.8D-23, -1.1D-01, r^2= 7.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.518393  1 O  px                 7      0.267175  1 O  px         
@@ -1262,7 +1260,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.041268  1 O  d  1       
 
  Vector    4  Occ=2.000000D+00  E=-3.700007D-01  Symmetry=a1
-              MO Center=  9.6D-17, -3.0D-16,  2.0D-01, r^2= 6.8D-01
+              MO Center= -1.1D-16, -4.2D-16,  2.0D-01, r^2= 6.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.553722  1 O  pz                 9      0.382309  1 O  pz         
@@ -1272,14 +1270,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.083112  1 O  s                 12     -0.035845  1 O  d  0       
 
  Vector    5  Occ=2.000000D+00  E=-2.908637D-01  Symmetry=b2
-              MO Center=  4.0D-17,  2.6D-15,  9.6D-02, r^2= 6.0D-01
+              MO Center=  9.2D-17,  3.0D-15,  9.6D-02, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.643876  1 O  py                 8      0.506788  1 O  py         
     11     -0.035902  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 6.864877D-02  Symmetry=a1
-              MO Center= -8.6D-15,  8.7D-17, -6.0D-01, r^2= 2.4D+00
+              MO Center= -7.3D-16, -7.0D-17, -6.0D-01, r^2= 2.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.117889  1 O  s                 16     -0.950131  2 H  s          
@@ -1289,7 +1287,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090223  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E= 1.531664D-01  Symmetry=b1
-              MO Center=  7.0D-15, -2.4D-23, -5.7D-01, r^2= 2.5D+00
+              MO Center=  5.2D-16, -2.5D-32, -5.7D-01, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.302769  2 H  s                 18     -1.302769  3 H  s          
@@ -1297,7 +1295,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.101843  2 H  s                 17     -0.101843  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 7.815217D-01  Symmetry=b1
-              MO Center=  7.6D-15, -3.6D-22, -1.2D-01, r^2= 1.6D+00
+              MO Center=  7.3D-15,  4.3D-21, -1.2D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.842244  2 H  s                 17     -0.842244  3 H  s          
@@ -1306,7 +1304,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      3      0.166947  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 8.711337D-01  Symmetry=a1
-              MO Center= -8.1D-15, -3.0D-15, -2.1D-01, r^2= 1.3D+00
+              MO Center= -8.2D-15, -3.1D-15, -2.1D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.713986  1 O  pz                15      0.710983  2 H  s          
@@ -1316,13 +1314,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.156582  1 O  s                  1      0.035012  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 8.918142D-01  Symmetry=b2
-              MO Center= -6.4D-18, -1.8D-18,  1.1D-01, r^2= 1.1D+00
+              MO Center= -5.3D-18,  1.9D-18,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.038259  1 O  py                 4      0.959903  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 9.328280D-01  Symmetry=a1
-              MO Center= -9.2D-16,  1.5D-15,  2.1D-01, r^2= 1.3D+00
+              MO Center= -1.0D-15,  1.5D-15,  2.1D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.119897  1 O  pz                 5     -0.651211  1 O  pz         
@@ -1332,7 +1330,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.086879  1 O  s                  1      0.071207  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.070360D+00  Symmetry=b1
-              MO Center=  2.7D-16, -8.6D-32,  8.7D-02, r^2= 1.5D+00
+              MO Center=  4.2D-16,  8.7D-31,  8.7D-02, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.637473  1 O  px                 3     -0.993508  1 O  px         
@@ -1340,7 +1338,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15     -0.030585  2 H  s                 17      0.030585  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 1.384534D+00  Symmetry=a1
-              MO Center= -3.1D-16, -3.2D-17, -1.8D-01, r^2= 1.2D+00
+              MO Center=  7.4D-16, -4.3D-17, -1.8D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.539220  1 O  s                  2     -1.597932  1 O  s          
@@ -1350,7 +1348,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      5      0.202810  1 O  pz                 1      0.064074  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.730368D+00  Symmetry=a1
-              MO Center= -1.9D-16,  2.7D-16,  1.7D-01, r^2= 6.2D-01
+              MO Center= -1.2D-16,  2.6D-16,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.986522  1 O  d  0               6     -0.261002  1 O  s          
@@ -1360,19 +1358,19 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.050714  3 H  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.743737D+00  Symmetry=a2
-              MO Center=  1.1D-16,  4.2D-22,  1.2D-01, r^2= 6.1D-01
+              MO Center= -7.9D-16, -4.3D-21,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   16  Occ=0.000000D+00  E= 1.779782D+00  Symmetry=b2
-              MO Center= -1.5D-16, -1.1D-15,  1.4D-01, r^2= 6.1D-01
+              MO Center=  7.1D-16, -1.1D-15,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999224  1 O  d -1               8      0.035067  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 2.302393D+00  Symmetry=a1
-              MO Center= -5.3D-15,  1.5D-17,  2.5D-03, r^2= 8.3D-01
+              MO Center= -4.8D-15,  4.7D-18,  2.5D-03, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.389473  1 O  s                 14      1.079347  1 O  d  2       
@@ -1382,7 +1380,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.129537  3 H  s                  5      0.045099  1 O  pz         
 
  Vector   18  Occ=0.000000D+00  E= 2.599420D+00  Symmetry=b1
-              MO Center=  7.2D-15, -1.9D-26,  6.5D-02, r^2= 8.7D-01
+              MO Center=  6.3D-15, -1.6D-26,  6.5D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.285408  1 O  d  1              15      0.949302  2 H  s          
@@ -1407,15 +1405,15 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         -----         ----         -------
      0   0 0 0     -0.000000     -5.000000     -5.000000     10.000000
 
-     1   1 0 0      0.000000      0.000000      0.000000      0.000000
+     1   1 0 0     -0.000000     -0.000000     -0.000000      0.000000
      1   0 1 0      0.000000      0.000000      0.000000      0.000000
      1   0 0 1     -0.815587     -0.407793     -0.407793      0.000000
 
      2   2 0 0     -3.152373     -3.621086     -3.621086      4.089800
      2   1 1 0      0.000000      0.000000      0.000000      0.000000
-     2   1 0 1      0.000000      0.000000      0.000000      0.000000
+     2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -5.335806     -2.667903     -2.667903      0.000000
-     2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
+     2   0 1 1      0.000000      0.000000      0.000000      0.000000
      2   0 0 2     -4.444700     -3.202709     -3.202709      1.960718
 
 
@@ -1442,7 +1440,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        26	        54
+	maximum number of blocks	        26	        61
 	current total bytes		         0	         0
 	maximum total bytes		   2765472	  65517352
 	maximum total K-bytes		      2766	     65518

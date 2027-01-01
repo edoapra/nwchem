@@ -71,9 +71,9 @@ task dft
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:19 2026
+    date            = Thu Dec 31 16:03:50 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -257,30 +257,6 @@ task dft
                   test5 M05-2X/6-31+G*  NH2 + CH3 TS single point
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31++gss                                                                                                                                                                                          
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   C (Carbon)
@@ -456,13 +432,13 @@ task dft
  HOMO         =      -0.273790
  LUMO         =      -0.194572
 
-   Time after variat. SCF:      0.1
-   Time prior to 1st pass:      0.1
+   Time after variat. SCF:      0.0
+   Time prior to 1st pass:      0.0
  Local filesystem for scratch_dir
 
  Integral file          = ./dft_m05nh2ch3.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =     22        Max. records in file   =  74084
+ Max. records in memory =     22        Max. records in file   =  73871
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -475,7 +451,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
 
  Grid_pts file          = ./dft_m05nh2ch3.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =     25        Max. recs in file   =    395087
+ Max. records in memory =     25        Max. recs in file   =    393952
 
 
            Memory utilization after 1st SCF pass: 
@@ -484,32 +460,32 @@ File balance: exchanges=     3  moved=     9  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1    -95.6564564214 -1.29D+02  3.01D-03  4.65D-02     0.4
+ d= 0,ls=0.0,diis     1    -95.6564564210 -1.29D+02  3.01D-03  4.65D-02     0.4
                                                      3.56D-03  3.64D-02
- d= 0,ls=0.0,diis     2    -95.6814980306 -2.50D-02  6.66D-04  1.88D-03     0.7
+ d= 0,ls=0.0,diis     2    -95.6814980303 -2.50D-02  6.66D-04  1.88D-03     0.7
                                                      9.43D-04  4.57D-03
- d= 0,ls=0.0,diis     3    -95.6832538859 -1.76D-03  5.42D-04  1.69D-03     1.0
+ d= 0,ls=0.0,diis     3    -95.6832538861 -1.76D-03  5.42D-04  1.69D-03     1.0
                                                      3.32D-04  4.42D-04
- d= 0,ls=0.0,diis     4    -95.6838412053 -5.87D-04  1.50D-04  9.80D-05     1.3
+ d= 0,ls=0.0,diis     4    -95.6838412056 -5.87D-04  1.50D-04  9.80D-05     1.3
                                                      2.17D-04  2.21D-04
- d= 0,ls=0.0,diis     5    -95.6839567574 -1.16D-04  7.70D-05  1.76D-05     1.6
+ d= 0,ls=0.0,diis     5    -95.6839567576 -1.16D-04  7.70D-05  1.76D-05     1.5
                                                      8.16D-05  1.72D-05
   Resetting Diis
- d= 0,ls=0.0,diis     6    -95.6839718633 -1.51D-05  3.05D-05  2.90D-06     1.9
+ d= 0,ls=0.0,diis     6    -95.6839718636 -1.51D-05  3.05D-05  2.90D-06     1.9
                                                      2.34D-05  1.41D-06
- d= 0,ls=0.0,diis     7    -95.6839738730 -2.01D-06  1.13D-05  1.49D-07     2.2
+ d= 0,ls=0.0,diis     7    -95.6839738732 -2.01D-06  1.13D-05  1.49D-07     2.2
                                                      6.48D-06  1.13D-07
- d= 0,ls=0.0,diis     8    -95.6839740326 -1.60D-07  2.19D-06  3.21D-08     2.5
+ d= 0,ls=0.0,diis     8    -95.6839740328 -1.60D-07  2.19D-06  3.21D-08     2.5
                                                      3.60D-06  6.76D-08
 
 
-         Total DFT energy =      -95.683974032576
-      One electron energy =     -194.163783139752
-           Coulomb energy =       79.057763092646
-    Exchange-Corr. energy =      -14.037510791162
+         Total DFT energy =      -95.683974032780
+      One electron energy =     -194.163783140077
+           Coulomb energy =       79.057763093060
+    Exchange-Corr. energy =      -14.037510791455
  Nuclear repulsion energy =       33.459556805692
 
- Numeric. integr. density =       18.000000026349
+ Numeric. integr. density =       18.000000027240
 
      Total iterative time =      2.4s
 
@@ -853,7 +829,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center= -4.0D-01,  1.4D+00,  3.0D-02, r^2= 2.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    38      1.706851  3 H  s                 44     -1.681366  4 H  s          
+    38      1.706851  3 H  s                 44     -1.681367  4 H  s          
      9     -1.207132  1 C  pz                37     -0.749023  3 H  s          
     43      0.737921  4 H  s                  5      0.643374  1 C  pz         
     39     -0.551798  3 H  s                 45      0.521885  4 H  s          
@@ -903,7 +879,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center=  1.1D-01,  1.6D-01,  6.8D-04, r^2= 3.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     6      4.341780  1 C  s                 56     -3.769568  6 H  s          
+     6      4.341780  1 C  s                 56     -3.769567  6 H  s          
     28      3.321260  2 N  s                 57     -2.800539  6 H  s          
      2     -1.639355  1 C  s                 10     -1.418805  1 C  s          
      8     -0.899606  1 C  py                20      0.849497  2 N  s          
@@ -1041,7 +1017,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center= -3.3D-02, -2.6D-01,  8.8D-04, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    56      2.357886  6 H  s                  6     -2.063634  1 C  s          
+    56      2.357886  6 H  s                  6     -2.063635  1 C  s          
     24     -1.667862  2 N  s                 10     -1.366205  1 C  s          
     26     -1.057228  2 N  py                 8      0.945215  1 C  py         
     36      0.697470  2 N  d  2              55      0.635015  6 H  s          
@@ -1121,7 +1097,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center= -6.7D-02,  5.0D-01,  5.4D-04, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    24      1.115905  2 N  s                 10     -0.891929  1 C  s          
+    24      1.115906  2 N  s                 10     -0.891929  1 C  s          
      6     -0.758927  1 C  s                 56     -0.715602  6 H  s          
      2     -0.667925  1 C  s                 59      0.668065  6 H  py         
     26      0.583374  2 N  py                50      0.581987  5 H  s          
@@ -1143,7 +1119,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
   ----- ------------  ---------------      ----- ------------  ---------------
     17      1.134057  1 C  d  1               5      0.941577  1 C  pz         
     42      0.869854  3 H  pz                48      0.840647  4 H  pz         
-    43      0.715262  4 H  s                 37     -0.707915  3 H  s          
+    43      0.715262  4 H  s                 37     -0.707914  3 H  s          
      9      0.608492  1 C  pz                46      0.469917  4 H  px         
     38     -0.457518  3 H  s                 44      0.459462  4 H  s          
 
@@ -1155,7 +1131,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
      3      0.938629  1 C  px                49     -0.835010  5 H  s          
      7      0.617190  1 C  px                50     -0.559460  5 H  s          
     18      0.552817  1 C  d  2              14      0.496883  1 C  d -2       
-    51      0.491923  5 H  s                 42     -0.425115  3 H  pz         
+    51      0.491923  5 H  s                 42     -0.425116  3 H  pz         
 
  Vector   66  Occ=0.000000D+00  E= 3.558435D+00
               MO Center= -4.6D-03, -3.0D-01,  4.1D-04, r^2= 2.1D+00
@@ -1390,7 +1366,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
     39      2.798819  3 H  s                 45     -2.549744  4 H  s          
     38     -1.659506  3 H  s                 44      1.653113  4 H  s          
      9      1.542117  1 C  pz                13     -1.343477  1 C  pz         
-    57     -0.722453  6 H  s                  5      0.346596  1 C  pz         
+    57     -0.722452  6 H  s                  5      0.346596  1 C  pz         
     31     -0.174090  2 N  pz                12     -0.171234  1 C  py         
 
  Vector   24  Occ=0.000000D+00  E= 2.752968D-01
@@ -1497,7 +1473,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center=  2.2D-01,  1.3D-01, -8.4D-03, r^2= 4.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    50      1.247141  5 H  s                 57     -1.219519  6 H  s          
+    50      1.247141  5 H  s                 57     -1.219518  6 H  s          
     25     -0.863606  2 N  px                29      0.812796  2 N  px         
     63      0.813448  7 H  s                 38     -0.780036  3 H  s          
     44     -0.783501  4 H  s                  7     -0.737117  1 C  px         
@@ -1507,7 +1483,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center= -3.8D-01,  1.3D+00,  1.2D-02, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    44     -1.660951  4 H  s                 38      1.643206  3 H  s          
+    44     -1.660950  4 H  s                 38      1.643206  3 H  s          
      9     -1.168257  1 C  pz                43      0.737001  4 H  s          
     37     -0.728305  3 H  s                  5      0.639927  1 C  pz         
     39     -0.537180  3 H  s                 45      0.520700  4 H  s          
@@ -1705,7 +1681,7 @@ File balance: exchanges=     3  moved=     9  time=   0.0
               MO Center=  1.2D-01,  6.6D-01, -1.5D-02, r^2= 2.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    56      0.805669  6 H  s                 53     -0.648225  5 H  py         
+    56      0.805668  6 H  s                 53     -0.648225  5 H  py         
      6     -0.617011  1 C  s                 24     -0.613953  2 N  s          
     10     -0.558961  1 C  s                 26     -0.545670  2 N  py         
     50      0.545050  5 H  s                 14      0.517656  1 C  d -2       
@@ -1930,7 +1906,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        21	        53
+	maximum number of blocks	        21	        62
 	current total bytes		         0	         0
 	maximum total bytes		  14017296	  22515176
 	maximum total K-bytes		     14018	     22516

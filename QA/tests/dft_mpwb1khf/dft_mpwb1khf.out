@@ -67,9 +67,9 @@ task dft  optimize
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:22 2026
+    date            = Thu Dec 31 16:03:53 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -284,22 +284,6 @@ task dft  optimize
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   F (Fluorine)
@@ -478,7 +462,7 @@ task dft  optimize
 
  Integral file          = ./dft_mpwb1khf.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -488,7 +472,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./dft_mpwb1khf.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395087
+ Max. records in memory =      8        Max. recs in file   =    393962
 
 
            Memory utilization after 1st SCF pass: 
@@ -539,7 +523,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.995239  1 F  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.311909D+00  Symmetry=a1
-              MO Center=  5.1D-34, -2.0D-34, -2.5D-02, r^2= 3.7D-01
+              MO Center=  4.9D-34,  2.0D-34, -2.5D-02, r^2= 3.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.532158  1 F  s                  2      0.501789  1 F  s          
@@ -547,7 +531,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      5     -0.077014  1 F  pz                 9     -0.054931  1 F  pz         
 
  Vector    3  Occ=2.000000D+00  E=-6.105644D-01  Symmetry=a1
-              MO Center= -2.2D-17,  6.0D-17, -1.7D-02, r^2= 6.2D-01
+              MO Center= -3.9D-17,  3.8D-17, -1.7D-02, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.559681  1 F  pz                 9      0.337571  1 F  pz         
@@ -557,25 +541,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16     -0.032422  1 F  d  0              13      0.029664  1 F  pz         
 
  Vector    4  Occ=2.000000D+00  E=-4.870215D-01  Symmetry=e
-              MO Center= -9.7D-17, -7.8D-17,  8.4D-02, r^2= 4.9D-01
+              MO Center=  4.2D-17, -1.5D-16,  8.4D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      0.631184  1 F  py                 8      0.410494  1 F  py         
-     3      0.207871  1 F  px                 7      0.135190  1 F  px         
-    12      0.091362  1 F  py                11      0.030089  1 F  px         
-    15     -0.025560  1 F  d -1       
+     4      0.663513  1 F  py                 8      0.431520  1 F  py         
+    12      0.096041  1 F  py                 3      0.036797  1 F  px         
+    15     -0.026869  1 F  d -1       
 
  Vector    5  Occ=2.000000D+00  E=-4.870215D-01  Symmetry=e
-              MO Center=  6.9D-18,  1.6D-18,  8.4D-02, r^2= 4.9D-01
+              MO Center= -6.8D-17, -4.6D-17,  8.4D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.631184  1 F  px                 7      0.410494  1 F  px         
-     4     -0.207871  1 F  py                 8     -0.135190  1 F  py         
-    11      0.091362  1 F  px                12     -0.030089  1 F  py         
-    17      0.025560  1 F  d  1       
+     3      0.663513  1 F  px                 7      0.431520  1 F  px         
+    11      0.096041  1 F  px                 4     -0.036797  1 F  py         
+    17      0.026869  1 F  d  1       
 
  Vector    6  Occ=0.000000D+00  E= 7.587004D-02  Symmetry=a1
-              MO Center=  9.3D-16, -6.5D-16, -8.7D-01, r^2= 1.7D+00
+              MO Center=  1.9D-15, -4.0D-16, -8.7D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      0.974173  2 H  s                  6     -0.720533  1 F  s          
@@ -585,7 +567,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13     -0.045161  1 F  pz         
 
  Vector    7  Occ=0.000000D+00  E= 2.312720D-01  Symmetry=a1
-              MO Center= -7.7D-17,  3.4D-17,  8.5D-01, r^2= 2.8D+00
+              MO Center=  8.7D-14, -2.5D-14,  8.5D-01, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.273699  1 F  s                 13      0.686778  1 F  pz         
@@ -595,23 +577,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.048295  1 F  s          
 
  Vector    8  Occ=0.000000D+00  E= 2.373466D-01  Symmetry=e
-              MO Center=  3.1D-15, -2.1D-15,  9.8D-02, r^2= 3.8D+00
+              MO Center= -8.6D-14,  2.6D-14,  9.8D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      1.009151  1 F  px                12     -0.631455  1 F  py         
-     7     -0.370844  1 F  px                 8      0.232048  1 F  py         
-     3     -0.203530  1 F  px                 4      0.127355  1 F  py         
+    11      1.140274  1 F  px                 7     -0.419029  1 F  px         
+    12     -0.341900  1 F  py                 3     -0.229976  1 F  px         
+     8      0.125642  1 F  py                 4      0.068956  1 F  py         
 
  Vector    9  Occ=0.000000D+00  E= 2.373466D-01  Symmetry=e
-              MO Center= -7.0D-16, -1.1D-15,  9.8D-02, r^2= 3.8D+00
+              MO Center=  2.8D-16,  9.3D-16,  9.8D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      1.009151  1 F  py                11      0.631455  1 F  px         
-     8     -0.370844  1 F  py                 7     -0.232048  1 F  px         
-     4     -0.203530  1 F  py                 3     -0.127355  1 F  px         
+    12      1.140274  1 F  py                 8     -0.419029  1 F  py         
+    11      0.341900  1 F  px                 4     -0.229976  1 F  py         
+     7     -0.125642  1 F  px                 3     -0.068956  1 F  px         
 
  Vector   10  Occ=0.000000D+00  E= 2.808262D-01  Symmetry=a1
-              MO Center= -3.2D-15,  3.5D-15, -4.1D-02, r^2= 3.9D+00
+              MO Center= -3.6D-15, -1.4D-15, -4.1D-02, r^2= 3.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      3.069326  2 H  s                 10     -2.748165  1 F  s          
@@ -620,7 +602,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      5      0.083072  1 F  pz                 2     -0.025860  1 F  s          
 
  Vector   11  Occ=0.000000D+00  E= 9.854591D-01  Symmetry=a1
-              MO Center= -3.4D-18,  1.1D-17, -8.3D-01, r^2= 1.3D+00
+              MO Center= -1.4D-17, -5.9D-18, -8.3D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      2.781030  2 H  s                 10     -1.598507  1 F  s          
@@ -630,25 +612,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.155763  1 F  pz                 1     -0.042397  1 F  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.546167D+00  Symmetry=e
-              MO Center=  2.8D-19,  3.3D-19,  4.9D-02, r^2= 1.3D+00
+              MO Center=  1.1D-16, -5.7D-17,  4.9D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.077334  1 F  py                 7      0.918639  1 F  px         
-     4     -0.727941  1 F  py                 3     -0.620713  1 F  px         
-    12     -0.497573  1 F  py                11     -0.424279  1 F  px         
-    15     -0.088537  1 F  d -1              17      0.075495  1 F  d  1       
+     8      1.385036  1 F  py                 4     -0.935852  1 F  py         
+    12     -0.639687  1 F  py                 7     -0.293637  1 F  px         
+     3      0.198407  1 F  px                11      0.135618  1 F  px         
+    15     -0.113825  1 F  d -1       
 
  Vector   13  Occ=0.000000D+00  E= 1.546167D+00  Symmetry=e
-              MO Center= -1.7D-17, -9.0D-18,  4.9D-02, r^2= 1.3D+00
+              MO Center= -2.5D-19, -5.2D-20,  4.9D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     7      1.077334  1 F  px                 8     -0.918639  1 F  py         
-     3     -0.727941  1 F  px                 4      0.620713  1 F  py         
-    11     -0.497573  1 F  px                12      0.424279  1 F  py         
-    17      0.088537  1 F  d  1              15      0.075495  1 F  d -1       
+     7      1.385036  1 F  px                 3     -0.935852  1 F  px         
+    11     -0.639687  1 F  px                 8      0.293637  1 F  py         
+     4     -0.198407  1 F  py                12     -0.135618  1 F  py         
+    17      0.113825  1 F  d  1       
 
  Vector   14  Occ=0.000000D+00  E= 1.607608D+00  Symmetry=a1
-              MO Center= -8.5D-17, -3.7D-17,  4.0D-01, r^2= 1.2D+00
+              MO Center= -7.9D-17, -3.7D-17,  4.0D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.459886  1 F  pz                13     -0.877839  1 F  pz         
@@ -657,35 +639,35 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.303877  1 F  d  0               2     -0.067037  1 F  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.856575D+00  Symmetry=e
-              MO Center=  3.7D-18,  7.1D-17,  1.6D-01, r^2= 6.2D-01
+              MO Center=  7.2D-18,  7.0D-17,  1.6D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    15      0.976051  1 F  d -1              17     -0.181824  1 F  d  1       
-     8      0.175336  1 F  py                 4     -0.092126  1 F  py         
-    12     -0.074682  1 F  py                 7      0.032662  1 F  px         
+    15      0.988734  1 F  d -1               8      0.177614  1 F  py         
+     4     -0.093323  1 F  py                17     -0.090221  1 F  d  1       
+    12     -0.075652  1 F  py         
 
  Vector   16  Occ=0.000000D+00  E= 1.856575D+00  Symmetry=e
-              MO Center= -5.3D-17, -5.5D-17,  1.6D-01, r^2= 6.2D-01
+              MO Center=  1.1D-16, -1.3D-16,  1.6D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    17      0.976051  1 F  d  1              15      0.181824  1 F  d -1       
-     7     -0.175336  1 F  px                 3      0.092126  1 F  px         
-    11      0.074682  1 F  px                 8      0.032662  1 F  py         
+    17      0.988734  1 F  d  1               7     -0.177614  1 F  px         
+     3      0.093323  1 F  px                15      0.090221  1 F  d -1       
+    11      0.075652  1 F  px         
 
  Vector   17  Occ=0.000000D+00  E= 1.918639D+00  Symmetry=b2
-              MO Center=  1.1D-16,  1.9D-17,  9.8D-02, r^2= 6.1D-01
+              MO Center= -1.8D-16,  1.9D-16,  9.8D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.000000  1 F  d -2       
 
  Vector   18  Occ=0.000000D+00  E= 1.918639D+00  Symmetry=b1
-              MO Center=  3.0D-16,  1.4D-16,  9.8D-02, r^2= 6.1D-01
+              MO Center=  5.2D-17,  6.0D-18,  9.8D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      1.000000  1 F  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 1.928467D+00  Symmetry=a1
-              MO Center= -2.1D-16,  2.3D-16,  1.6D-01, r^2= 1.1D+00
+              MO Center= -9.1D-17,  1.1D-16,  1.6D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.158595  1 F  s                  2     -1.572930  1 F  s          
@@ -695,7 +677,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.088191  2 H  s                  1      0.087685  1 F  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.637216D+00  Symmetry=a1
-              MO Center=  1.1D-17,  3.9D-18, -2.2D-01, r^2= 7.9D-01
+              MO Center=  2.9D-17,  2.5D-17, -2.2D-01, r^2= 7.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.433160  2 H  s                  6     -1.136192  1 F  s          
@@ -727,7 +709,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.843348     -0.421674     -0.421674     -0.000000
 
      2   2 0 0     -4.382771     -2.191386     -2.191386      0.000000
-     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
+     2   1 1 0      0.000000      0.000000      0.000000      0.000000
      2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -4.382771     -2.191386     -2.191386      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
@@ -736,22 +718,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Parallel integral file used       4 records with       0 large values
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
             General Information
             -------------------
@@ -873,22 +839,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -999,7 +949,7 @@ test4 MPWB1K/6-31+G* HF optimization
 
  Integral file          = ./dft_mpwb1khf.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1009,7 +959,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./dft_mpwb1khf.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395087
+ Max. records in memory =      8        Max. recs in file   =    393962
 
 
            Memory utilization after 1st SCF pass: 
@@ -1023,7 +973,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
  d= 0,ls=0.0,diis     3   -100.4035135218 -3.33D-04  7.53D-04  1.54D-03     0.1
  d= 0,ls=0.0,diis     4   -100.4036355010 -1.22D-04  7.99D-05  1.10D-05     0.1
  d= 0,ls=0.0,diis     5   -100.4036365966 -1.10D-06  1.44D-05  5.71D-08     0.1
- d= 0,ls=0.0,diis     6   -100.4036366136 -1.70D-08  5.77D-07  1.50D-10     0.1
+ d= 0,ls=0.0,diis     6   -100.4036366136 -1.70D-08  5.77D-07  1.50D-10     0.2
 
 
          Total DFT energy =     -100.403636613617
@@ -1060,7 +1010,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.995218  1 F  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.341190D+00  Symmetry=a1
-              MO Center=  7.1D-34,  8.7D-34, -9.5D-02, r^2= 3.7D-01
+              MO Center= -3.7D-17,  9.8D-17, -9.5D-02, r^2= 3.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.516449  1 F  s                  2      0.496551  1 F  s          
@@ -1069,7 +1019,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     20     -0.048895  2 H  s                 10      0.036391  1 F  s          
 
  Vector    3  Occ=2.000000D+00  E=-6.356029D-01  Symmetry=a1
-              MO Center=  9.6D-17, -9.2D-17, -3.3D-03, r^2= 5.7D-01
+              MO Center= -1.4D-16,  5.5D-17, -3.3D-03, r^2= 5.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.567370  1 F  pz                 9      0.323268  1 F  pz         
@@ -1079,25 +1029,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.034716  1 F  pz                16     -0.032172  1 F  d  0       
 
  Vector    4  Occ=2.000000D+00  E=-4.956802D-01  Symmetry=e
-              MO Center= -1.3D-16, -2.1D-16,  3.7D-02, r^2= 4.9D-01
+              MO Center=  1.9D-16, -5.1D-17,  3.7D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      0.632743  1 F  py                 8      0.413799  1 F  py         
-     3      0.202534  1 F  px                 7      0.132453  1 F  px         
-    12      0.087915  1 F  py                15     -0.029679  1 F  d -1       
-    11      0.028141  1 F  px         
+     3      0.639433  1 F  px                 7      0.418175  1 F  px         
+     4     -0.180302  1 F  py                 8     -0.117914  1 F  py         
+    11      0.088845  1 F  px                17      0.029993  1 F  d  1       
+    12     -0.025052  1 F  py         
 
  Vector    5  Occ=2.000000D+00  E=-4.956802D-01  Symmetry=e
-              MO Center= -9.1D-17, -4.6D-17,  3.7D-02, r^2= 4.9D-01
+              MO Center= -1.1D-16, -2.2D-16,  3.7D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.632743  1 F  px                 7      0.413799  1 F  px         
-     4     -0.202534  1 F  py                 8     -0.132453  1 F  py         
-    11      0.087915  1 F  px                17      0.029679  1 F  d  1       
-    12     -0.028141  1 F  py         
+     4      0.639433  1 F  py                 8      0.418175  1 F  py         
+     3      0.180302  1 F  px                 7      0.117914  1 F  px         
+    12      0.088845  1 F  py                15     -0.029993  1 F  d -1       
+    11      0.025052  1 F  px         
 
  Vector    6  Occ=0.000000D+00  E= 1.024932D-01  Symmetry=a1
-              MO Center= -1.6D-15,  3.5D-16, -8.5D-01, r^2= 2.0D+00
+              MO Center=  6.0D-16, -4.2D-17, -8.5D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.812233  1 F  s                 10     -0.743772  1 F  s          
@@ -1107,7 +1057,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.074094  1 F  s          
 
  Vector    7  Occ=0.000000D+00  E= 2.316967D-01  Symmetry=a1
-              MO Center= -3.5D-14, -7.6D-15,  8.9D-01, r^2= 2.8D+00
+              MO Center=  9.7D-15, -1.3D-15,  8.9D-01, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      0.943368  1 F  pz                10      0.910772  1 F  s          
@@ -1117,23 +1067,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.032252  2 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 2.359128D-01  Symmetry=e
-              MO Center=  2.8D-14, -1.1D-14,  5.3D-02, r^2= 3.8D+00
+              MO Center= -8.9D-15,  3.4D-15,  5.3D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      1.101608  1 F  px                12     -0.451205  1 F  py         
-     7     -0.403139  1 F  px                 3     -0.220772  1 F  px         
-     8      0.165121  1 F  py                 4      0.090425  1 F  py         
+    11      1.112719  1 F  px                12     -0.423063  1 F  py         
+     7     -0.407205  1 F  px                 3     -0.222998  1 F  px         
+     8      0.154822  1 F  py                 4      0.084785  1 F  py         
 
  Vector    9  Occ=0.000000D+00  E= 2.359128D-01  Symmetry=e
-              MO Center=  8.1D-15,  2.0D-14,  5.3D-02, r^2= 3.8D+00
+              MO Center=  1.8D-16,  4.7D-16,  5.3D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      1.101608  1 F  py                11      0.451205  1 F  px         
-     8     -0.403139  1 F  py                 4     -0.220772  1 F  py         
-     7     -0.165121  1 F  px                 3     -0.090425  1 F  px         
+    12      1.112719  1 F  py                11      0.423063  1 F  px         
+     8     -0.407205  1 F  py                 4     -0.222998  1 F  py         
+     7     -0.154822  1 F  px                 3     -0.084785  1 F  px         
 
  Vector   10  Occ=0.000000D+00  E= 2.914388D-01  Symmetry=a1
-              MO Center=  1.2D-15, -7.5D-16, -2.7D-01, r^2= 3.6D+00
+              MO Center= -1.6D-15, -2.5D-15, -2.7D-01, r^2= 3.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      3.772459  2 H  s                 10     -3.181859  1 F  s          
@@ -1142,7 +1092,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6     -0.071814  1 F  s                  2     -0.030373  1 F  s          
 
  Vector   11  Occ=0.000000D+00  E= 1.103931D+00  Symmetry=a1
-              MO Center= -2.1D-18, -1.2D-17, -7.3D-01, r^2= 1.2D+00
+              MO Center=  1.2D-17, -2.7D-17, -7.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      2.991777  2 H  s                 10     -1.826069  1 F  s          
@@ -1152,25 +1102,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.118963  1 F  pz                 1     -0.044643  1 F  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.540531D+00  Symmetry=e
-              MO Center=  1.3D-19,  9.5D-19, -2.8D-04, r^2= 1.3D+00
+              MO Center=  2.3D-16, -3.1D-16, -2.8D-04, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.400186  1 F  py                 4     -0.947572  1 F  py         
-    12     -0.647359  1 F  py                 7      0.189629  1 F  px         
-     3     -0.128331  1 F  px                15     -0.127696  1 F  d -1       
-    11     -0.087673  1 F  px         
+     8      1.062376  1 F  py                 7      0.931578  1 F  px         
+     4     -0.718960  1 F  py                 3     -0.630443  1 F  px         
+    12     -0.491177  1 F  py                11     -0.430704  1 F  px         
+    15     -0.096888  1 F  d -1              17      0.084960  1 F  d  1       
 
  Vector   13  Occ=0.000000D+00  E= 1.540531D+00  Symmetry=e
-              MO Center= -7.0D-17, -7.9D-17, -2.8D-04, r^2= 1.3D+00
+              MO Center=  1.1D-19, -9.5D-20, -2.8D-04, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     7      1.400186  1 F  px                 3     -0.947572  1 F  px         
-    11     -0.647359  1 F  px                 8     -0.189629  1 F  py         
-     4      0.128331  1 F  py                17      0.127696  1 F  d  1       
-    12      0.087673  1 F  py         
+     7      1.062376  1 F  px                 8     -0.931578  1 F  py         
+     3     -0.718960  1 F  px                 4      0.630443  1 F  py         
+    11     -0.491177  1 F  px                12      0.430704  1 F  py         
+    17      0.096888  1 F  d  1              15      0.084960  1 F  d -1       
 
  Vector   14  Occ=0.000000D+00  E= 1.571168D+00  Symmetry=a1
-              MO Center= -4.0D-17, -5.6D-17,  2.7D-01, r^2= 1.2D+00
+              MO Center= -4.0D-17,  8.6D-18,  2.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.520331  1 F  pz                 5     -0.827521  1 F  pz         
@@ -1180,35 +1130,33 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2      0.047678  1 F  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.839472D+00  Symmetry=e
-              MO Center=  1.4D-16, -5.9D-17,  1.2D-01, r^2= 6.2D-01
+              MO Center= -1.5D-16, -2.5D-17,  1.2D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    17      0.988832  1 F  d  1               7     -0.198204  1 F  px         
-     3      0.102470  1 F  px                11      0.085412  1 F  px         
-    15      0.068019  1 F  d -1       
+    17      0.991059  1 F  d  1               7     -0.198651  1 F  px         
+     3      0.102701  1 F  px                11      0.085605  1 F  px         
 
  Vector   16  Occ=0.000000D+00  E= 1.839472D+00  Symmetry=e
-              MO Center= -9.0D-17,  1.3D-16,  1.2D-01, r^2= 6.2D-01
+              MO Center= -3.0D-17,  6.8D-17,  1.2D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    15      0.988832  1 F  d -1               8      0.198204  1 F  py         
-     4     -0.102470  1 F  py                12     -0.085412  1 F  py         
-    17     -0.068019  1 F  d  1       
+    15      0.991059  1 F  d -1               8      0.198651  1 F  py         
+     4     -0.102701  1 F  py                12     -0.085605  1 F  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.909949D+00  Symmetry=b2
-              MO Center=  1.6D-16,  2.5D-16,  5.3D-02, r^2= 6.1D-01
+              MO Center=  1.1D-16,  7.4D-17,  5.3D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.000000  1 F  d -2       
 
  Vector   18  Occ=0.000000D+00  E= 1.909949D+00  Symmetry=b1
-              MO Center=  4.2D-18, -3.3D-17,  5.3D-02, r^2= 6.1D-01
+              MO Center= -8.8D-17,  3.5D-16,  5.3D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      1.000000  1 F  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 1.913179D+00  Symmetry=a1
-              MO Center= -4.9D-17, -5.4D-17,  1.6D-01, r^2= 1.1D+00
+              MO Center=  5.2D-19, -4.3D-17,  1.6D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.184767  1 F  s                  2     -1.596968  1 F  s          
@@ -1218,7 +1166,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.049017  2 H  s          
 
  Vector   20  Occ=0.000000D+00  E= 2.817014D+00  Symmetry=a1
-              MO Center=  5.7D-18,  6.0D-18, -2.1D-01, r^2= 8.1D-01
+              MO Center=  2.5D-18,  9.7D-18, -2.1D-01, r^2= 8.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.757565  2 H  s                  6     -1.294929  1 F  s          
@@ -1250,7 +1198,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.780146     -0.053073     -0.053073     -0.674000
 
      2   2 0 0     -4.316516     -2.158258     -2.158258      0.000000
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
      2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -4.316516     -2.158258     -2.158258      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
@@ -1316,22 +1264,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -1442,7 +1374,7 @@ test4 MPWB1K/6-31+G* HF optimization
 
  Integral file          = ./dft_mpwb1khf.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1452,7 +1384,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./dft_mpwb1khf.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395087
+ Max. records in memory =      8        Max. recs in file   =    393962
 
 
            Memory utilization after 1st SCF pass: 
@@ -1468,11 +1400,11 @@ File balance: exchanges=     0  moved=     0  time=   0.0
  d= 0,ls=0.0,diis     5   -100.4052073728 -2.30D-07  7.04D-06  1.35D-08     0.2
 
 
-         Total DFT energy =     -100.405207372819
-      One electron energy =     -150.338569063246
+         Total DFT energy =     -100.405207372820
+      One electron energy =     -150.338569063247
            Coulomb energy =       55.590186469024
     Exchange-Corr. energy =      -10.788805120376
- Nuclear repulsion energy =        5.131980341780
+ Nuclear repulsion energy =        5.131980341779
 
  Numeric. integr. density =        9.999999986247
 
@@ -1496,13 +1428,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-2.518389D+01  Symmetry=a1
-              MO Center=  2.6D-41,  9.0D-41,  7.2D-02, r^2= 1.2D-02
+              MO Center= -1.7D-23, -5.0D-23,  7.2D-02, r^2= 1.2D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995228  1 F  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.327741D+00  Symmetry=a1
-              MO Center=  2.0D-34,  3.0D-34, -6.5D-02, r^2= 3.7D-01
+              MO Center=  2.6D-34,  6.2D-34, -6.5D-02, r^2= 3.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.524068  1 F  s                  2      0.498800  1 F  s          
@@ -1511,7 +1443,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     20     -0.035047  2 H  s                 10      0.027936  1 F  s          
 
  Vector    3  Occ=2.000000D+00  E=-6.248061D-01  Symmetry=a1
-              MO Center= -1.3D-17, -1.2D-17, -9.3D-03, r^2= 5.9D-01
+              MO Center= -3.1D-17,  5.0D-17, -9.3D-03, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.564027  1 F  pz                 9      0.329995  1 F  pz         
@@ -1521,25 +1453,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16     -0.032453  1 F  d  0              13      0.032290  1 F  pz         
 
  Vector    4  Occ=2.000000D+00  E=-4.918661D-01  Symmetry=e
-              MO Center= -8.0D-17,  1.4D-16,  5.7D-02, r^2= 4.9D-01
+              MO Center=  7.9D-18, -1.5D-16,  5.7D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      0.635619  1 F  py                 8      0.414759  1 F  py         
-     3     -0.193345  1 F  px                 7     -0.126163  1 F  px         
-    12      0.089982  1 F  py                15     -0.028035  1 F  d -1       
-    11     -0.027371  1 F  px         
+     4      0.658837  1 F  py                 8      0.429909  1 F  py         
+    12      0.093269  1 F  py                 3      0.085600  1 F  px         
+     7      0.055857  1 F  px                15     -0.029059  1 F  d -1       
 
  Vector    5  Occ=2.000000D+00  E=-4.918661D-01  Symmetry=e
-              MO Center= -2.2D-16, -4.7D-17,  5.7D-02, r^2= 4.9D-01
+              MO Center= -5.9D-17, -6.7D-18,  5.7D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.635619  1 F  px                 7      0.414759  1 F  px         
-     4      0.193345  1 F  py                 8      0.126163  1 F  py         
-    11      0.089982  1 F  px                17      0.028035  1 F  d  1       
-    12      0.027371  1 F  py         
+     3      0.658837  1 F  px                 7      0.429909  1 F  px         
+    11      0.093269  1 F  px                 4     -0.085600  1 F  py         
+     8     -0.055857  1 F  py                17      0.029059  1 F  d  1       
 
  Vector    6  Occ=0.000000D+00  E= 9.237273D-02  Symmetry=a1
-              MO Center=  6.7D-17, -1.6D-16, -8.6D-01, r^2= 1.8D+00
+              MO Center=  4.0D-17,  3.8D-17, -8.6D-01, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20     -0.793073  2 H  s                  6      0.781646  1 F  s          
@@ -1549,7 +1479,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.073241  1 F  s          
 
  Vector    7  Occ=0.000000D+00  E= 2.317137D-01  Symmetry=a1
-              MO Center=  9.4D-15,  1.0D-14,  8.8D-01, r^2= 2.8D+00
+              MO Center=  5.2D-15, -3.9D-14,  8.8D-01, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.070020  1 F  s                 13      0.836908  1 F  pz         
@@ -1559,23 +1489,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.041229  2 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 2.365205D-01  Symmetry=e
-              MO Center=  4.9D-16, -4.9D-16,  7.2D-02, r^2= 3.8D+00
+              MO Center= -6.7D-15,  3.7D-14,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12     -0.845216  1 F  py                11      0.838274  1 F  px         
-     8      0.309889  1 F  py                 7     -0.307344  1 F  px         
-     4      0.169903  1 F  py                 3     -0.168508  1 F  px         
+    12      1.174277  1 F  py                 8     -0.430536  1 F  py         
+     4     -0.236050  1 F  py                11     -0.195367  1 F  px         
+     7      0.071629  1 F  px                 3      0.039272  1 F  px         
 
  Vector    9  Occ=0.000000D+00  E= 2.365205D-01  Symmetry=e
-              MO Center= -9.9D-15, -9.8D-15,  7.2D-02, r^2= 3.8D+00
+              MO Center= -2.7D-16, -4.3D-17,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      0.845216  1 F  px                12      0.838274  1 F  py         
-     7     -0.309889  1 F  px                 8     -0.307344  1 F  py         
-     3     -0.169903  1 F  px                 4     -0.168508  1 F  py         
+    11      1.174277  1 F  px                 7     -0.430536  1 F  px         
+     3     -0.236050  1 F  px                12      0.195367  1 F  py         
+     8     -0.071629  1 F  py                 4     -0.039272  1 F  py         
 
  Vector   10  Occ=0.000000D+00  E= 2.850437D-01  Symmetry=a1
-              MO Center=  2.0D-16, -4.7D-17, -1.7D-01, r^2= 3.7D+00
+              MO Center=  1.3D-15,  1.8D-15, -1.7D-01, r^2= 3.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      3.462014  2 H  s                 10     -3.003574  1 F  s          
@@ -1584,7 +1514,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.047977  1 F  s                  2     -0.028169  1 F  s          
 
  Vector   11  Occ=0.000000D+00  E= 1.049473D+00  Symmetry=a1
-              MO Center= -8.3D-18, -3.6D-18, -7.7D-01, r^2= 1.3D+00
+              MO Center=  4.4D-19, -7.0D-18, -7.7D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      2.903259  2 H  s                 10     -1.727402  1 F  s          
@@ -1594,25 +1524,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.136828  1 F  pz                 1     -0.044054  1 F  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.542851D+00  Symmetry=e
-              MO Center= -6.4D-21,  9.7D-20,  2.1D-02, r^2= 1.3D+00
+              MO Center=  1.8D-16, -2.3D-16,  2.1D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.411101  1 F  py                 4     -0.954346  1 F  py         
-    12     -0.652144  1 F  py                15     -0.123642  1 F  d -1       
-     7     -0.092620  1 F  px                 3      0.062640  1 F  px         
-    11      0.042804  1 F  px         
+     8      1.155408  1 F  py                 7      0.815363  1 F  px         
+     4     -0.781417  1 F  py                 3     -0.551441  1 F  px         
+    12     -0.533974  1 F  py                11     -0.376822  1 F  px         
+    15     -0.101238  1 F  d -1              17      0.071443  1 F  d  1       
 
  Vector   13  Occ=0.000000D+00  E= 1.542851D+00  Symmetry=e
-              MO Center= -7.1D-17, -3.6D-17,  2.1D-02, r^2= 1.3D+00
+              MO Center=  1.8D-16, -1.2D-17,  2.1D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     7      1.411101  1 F  px                 3     -0.954346  1 F  px         
-    11     -0.652144  1 F  px                17      0.123642  1 F  d  1       
-     8      0.092620  1 F  py                 4     -0.062640  1 F  py         
-    12     -0.042804  1 F  py         
+     7      1.155408  1 F  px                 8     -0.815363  1 F  py         
+     3     -0.781417  1 F  px                 4      0.551441  1 F  py         
+    11     -0.533974  1 F  px                12      0.376822  1 F  py         
+    17      0.101238  1 F  d  1              15      0.071443  1 F  d -1       
 
  Vector   14  Occ=0.000000D+00  E= 1.587918D+00  Symmetry=a1
-              MO Center= -6.8D-17, -1.5D-17,  3.3D-01, r^2= 1.2D+00
+              MO Center= -4.3D-17, -2.0D-17,  3.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.490648  1 F  pz                13     -0.849271  1 F  pz         
@@ -1621,35 +1551,35 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.291078  1 F  d  0               6     -0.112679  1 F  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.846841D+00  Symmetry=e
-              MO Center= -2.5D-16,  1.9D-17,  1.4D-01, r^2= 6.2D-01
+              MO Center=  2.5D-16, -8.5D-16,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    17      0.988750  1 F  d  1               7     -0.189907  1 F  px         
-     3      0.098972  1 F  px                11      0.081432  1 F  px         
-    15      0.078465  1 F  d -1       
+    17      0.990891  1 F  d  1               7     -0.190318  1 F  px         
+     3      0.099186  1 F  px                11      0.081609  1 F  px         
+    15     -0.043783  1 F  d -1       
 
  Vector   16  Occ=0.000000D+00  E= 1.846841D+00  Symmetry=e
-              MO Center= -6.9D-17,  6.2D-17,  1.4D-01, r^2= 6.2D-01
+              MO Center= -2.9D-17,  5.2D-16,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    15      0.988750  1 F  d -1               8      0.189907  1 F  py         
-     4     -0.098972  1 F  py                12     -0.081432  1 F  py         
-    17     -0.078465  1 F  d  1       
+    15      0.990891  1 F  d -1               8      0.190318  1 F  py         
+     4     -0.099186  1 F  py                12     -0.081609  1 F  py         
+    17      0.043783  1 F  d  1       
 
  Vector   17  Occ=0.000000D+00  E= 1.913703D+00  Symmetry=b2
-              MO Center=  1.1D-16,  1.0D-17,  7.2D-02, r^2= 6.1D-01
+              MO Center=  4.3D-16,  8.6D-16,  7.2D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.000000  1 F  d -2       
 
  Vector   18  Occ=0.000000D+00  E= 1.913703D+00  Symmetry=b1
-              MO Center=  4.7D-16,  7.5D-18,  7.2D-02, r^2= 6.1D-01
+              MO Center= -5.0D-16, -1.2D-16,  7.2D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      1.000000  1 F  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 1.919142D+00  Symmetry=a1
-              MO Center= -5.0D-17,  4.0D-17,  1.6D-01, r^2= 1.1D+00
+              MO Center=  3.7D-17, -3.7D-17,  1.6D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.170672  1 F  s                  2     -1.585692  1 F  s          
@@ -1659,7 +1589,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.067141  2 H  s                 13      0.057815  1 F  pz         
 
  Vector   20  Occ=0.000000D+00  E= 2.738892D+00  Symmetry=a1
-              MO Center=  4.7D-18,  1.4D-17, -2.2D-01, r^2= 8.0D-01
+              MO Center=  2.2D-17,  9.2D-18, -2.2D-01, r^2= 8.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.608919  2 H  s                  6     -1.220320  1 F  s          
@@ -1691,7 +1621,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1   0 0 1     -0.807380     -0.210760     -0.210760     -0.385860
 
      2   2 0 0     -4.345689     -2.172845     -2.172845      0.000000
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
      2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -4.345689     -2.172845     -2.172845      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
@@ -1700,22 +1630,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Parallel integral file used       4 records with       0 large values
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
             General Information
             -------------------
@@ -1837,22 +1751,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -1963,7 +1861,7 @@ test4 MPWB1K/6-31+G* HF optimization
 
  Integral file          = ./dft_mpwb1khf.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1973,7 +1871,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./dft_mpwb1khf.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395087
+ Max. records in memory =      8        Max. recs in file   =    393962
 
 
            Memory utilization after 1st SCF pass: 
@@ -1982,8 +1880,8 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
    convergence    iter        energy       DeltaE   RMS-Dens  Diis-err    time
  ---------------- ----- ----------------- --------- --------- ---------  ------
- d= 0,ls=0.0,diis     1   -100.4052086484 -1.06D+02  1.38D-04  1.00D-05     0.2
- d= 0,ls=0.0,diis     2   -100.4052096026 -9.54D-07  3.99D-05  2.69D-06     0.2
+ d= 0,ls=0.0,diis     1   -100.4052086484 -1.06D+02  1.38D-04  1.00D-05     0.3
+ d= 0,ls=0.0,diis     2   -100.4052096026 -9.54D-07  3.99D-05  2.69D-06     0.3
  d= 0,ls=0.0,diis     3   -100.4052097506 -1.48D-07  1.65D-05  7.38D-07     0.3
  d= 0,ls=0.0,diis     4   -100.4052098096 -5.90D-08  1.69D-06  5.25D-09     0.3
 
@@ -2016,13 +1914,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-2.518383D+01  Symmetry=a1
-              MO Center= -1.8D-23, -5.0D-23,  7.1D-02, r^2= 1.2D-02
+              MO Center=  2.5D-41,  9.1D-41,  7.1D-02, r^2= 1.2D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995228  1 F  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.328356D+00  Symmetry=a1
-              MO Center=  8.1D-34,  3.7D-34, -6.6D-02, r^2= 3.7D-01
+              MO Center=  1.0D-33,  4.4D-34, -6.6D-02, r^2= 3.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.523734  1 F  s                  2      0.498691  1 F  s          
@@ -2031,7 +1929,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     20     -0.035668  2 H  s                 10      0.028307  1 F  s          
 
  Vector    3  Occ=2.000000D+00  E=-6.253226D-01  Symmetry=a1
-              MO Center= -7.8D-18, -1.0D-16, -9.0D-03, r^2= 5.9D-01
+              MO Center=  1.1D-32,  1.4D-32, -9.0D-03, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.564185  1 F  pz                 9      0.329692  1 F  pz         
@@ -2041,25 +1939,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.032402  1 F  pz                16     -0.032446  1 F  d  0       
 
  Vector    4  Occ=2.000000D+00  E=-4.920460D-01  Symmetry=e
-              MO Center= -3.2D-18,  8.4D-17,  5.6D-02, r^2= 4.9D-01
+              MO Center=  8.5D-17,  1.5D-17,  5.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      0.639506  1 F  py                 8      0.417343  1 F  py         
-     3      0.180061  1 F  px                 7      0.117508  1 F  px         
-    12      0.090453  1 F  py                15     -0.028291  1 F  d -1       
-    11      0.025468  1 F  px         
+     3      0.610048  1 F  px                 7      0.398119  1 F  px         
+     4     -0.263119  1 F  py                 8     -0.171712  1 F  py         
+    11      0.086286  1 F  px                12     -0.037216  1 F  py         
+    17      0.026988  1 F  d  1       
 
  Vector    5  Occ=2.000000D+00  E=-4.920460D-01  Symmetry=e
-              MO Center= -1.1D-16,  4.5D-17,  5.6D-02, r^2= 4.9D-01
+              MO Center= -8.1D-17, -1.2D-17,  5.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.639506  1 F  px                 7      0.417343  1 F  px         
-     4     -0.180061  1 F  py                 8     -0.117508  1 F  py         
-    11      0.090453  1 F  px                17      0.028291  1 F  d  1       
-    12     -0.025468  1 F  py         
+     4      0.610048  1 F  py                 8      0.398119  1 F  py         
+     3      0.263119  1 F  px                 7      0.171712  1 F  px         
+    12      0.086286  1 F  py                11      0.037216  1 F  px         
+    15     -0.026988  1 F  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 9.290990D-02  Symmetry=a1
-              MO Center=  4.8D-16,  4.2D-16, -8.6D-01, r^2= 1.8D+00
+              MO Center= -1.6D-17,  2.2D-17, -8.6D-01, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.783482  1 F  s                 20     -0.784793  2 H  s          
@@ -2069,7 +1967,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.073304  1 F  s          
 
  Vector    7  Occ=0.000000D+00  E= 2.317205D-01  Symmetry=a1
-              MO Center=  3.0D-14,  4.5D-15,  8.8D-01, r^2= 2.8D+00
+              MO Center=  2.2D-17, -7.5D-17,  8.8D-01, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.062157  1 F  s                 13      0.842366  1 F  pz         
@@ -2079,23 +1977,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.040781  2 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 2.364909D-01  Symmetry=e
-              MO Center= -1.4D-16, -1.8D-15,  7.2D-02, r^2= 3.8D+00
+              MO Center= -4.4D-15,  6.7D-16,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      1.187043  1 F  py                 8     -0.435178  1 F  py         
-     4     -0.238583  1 F  py                11      0.089574  1 F  px         
-     7     -0.032838  1 F  px         
+    11      1.176090  1 F  px                 7     -0.431163  1 F  px         
+     3     -0.236381  1 F  px                12     -0.184139  1 F  py         
+     8      0.067507  1 F  py                 4      0.037010  1 F  py         
 
  Vector    9  Occ=0.000000D+00  E= 2.364909D-01  Symmetry=e
-              MO Center= -2.9D-14,  2.2D-15,  7.2D-02, r^2= 3.8D+00
+              MO Center= -1.5D-15, -9.4D-15,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      1.187043  1 F  px                 7     -0.435178  1 F  px         
-     3     -0.238583  1 F  px                12     -0.089574  1 F  py         
-     8      0.032838  1 F  py         
+    12      1.176090  1 F  py                 8     -0.431163  1 F  py         
+     4     -0.236381  1 F  py                11      0.184139  1 F  px         
+     7     -0.067507  1 F  px                 3     -0.037010  1 F  px         
 
  Vector   10  Occ=0.000000D+00  E= 2.852842D-01  Symmetry=a1
-              MO Center= -2.1D-15, -5.4D-15, -1.7D-01, r^2= 3.7D+00
+              MO Center=  5.8D-15,  8.7D-15, -1.7D-01, r^2= 3.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      3.476772  2 H  s                 10     -3.012545  1 F  s          
@@ -2104,7 +2002,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.042761  1 F  s                  2     -0.028264  1 F  s          
 
  Vector   11  Occ=0.000000D+00  E= 1.051974D+00  Symmetry=a1
-              MO Center= -3.3D-17,  5.4D-18, -7.7D-01, r^2= 1.2D+00
+              MO Center=  3.3D-18,  5.3D-18, -7.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      2.907616  2 H  s                 10     -1.732128  1 F  s          
@@ -2114,25 +2012,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.136063  1 F  pz                 1     -0.044098  1 F  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.542736D+00  Symmetry=e
-              MO Center= -2.4D-17, -2.5D-17,  2.0D-02, r^2= 1.3D+00
+              MO Center=  2.1D-16, -9.1D-17,  2.0D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.331406  1 F  py                 4     -0.900476  1 F  py         
-    12     -0.615325  1 F  py                 7      0.476419  1 F  px         
-     3     -0.322219  1 F  px                11     -0.220183  1 F  px         
-    15     -0.116905  1 F  d -1              17      0.041832  1 F  d  1       
+     7      1.301593  1 F  px                 3     -0.880312  1 F  px         
+    11     -0.601546  1 F  px                 8     -0.552698  1 F  py         
+     4      0.373809  1 F  py                12      0.255436  1 F  py         
+    17      0.114287  1 F  d  1              15      0.048530  1 F  d -1       
 
  Vector   13  Occ=0.000000D+00  E= 1.542736D+00  Symmetry=e
-              MO Center=  1.9D-16, -1.0D-16,  2.0D-02, r^2= 1.3D+00
+              MO Center= -5.1D-17, -3.1D-17,  2.0D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     7      1.331406  1 F  px                 3     -0.900476  1 F  px         
-    11     -0.615325  1 F  px                 8     -0.476419  1 F  py         
-     4      0.322219  1 F  py                12      0.220183  1 F  py         
-    17      0.116905  1 F  d  1              15      0.041832  1 F  d -1       
+     8      1.301593  1 F  py                 4     -0.880312  1 F  py         
+    12     -0.601546  1 F  py                 7      0.552698  1 F  px         
+     3     -0.373809  1 F  px                11     -0.255436  1 F  px         
+    15     -0.114287  1 F  d -1              17      0.048530  1 F  d  1       
 
  Vector   14  Occ=0.000000D+00  E= 1.587149D+00  Symmetry=a1
-              MO Center= -5.9D-17, -1.3D-18,  3.3D-01, r^2= 1.2D+00
+              MO Center= -5.9D-17, -2.6D-18,  3.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.491936  1 F  pz                13     -0.847889  1 F  pz         
@@ -2141,35 +2039,37 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.290427  1 F  d  0               6     -0.117004  1 F  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.846487D+00  Symmetry=e
-              MO Center=  1.1D-17,  7.4D-17,  1.4D-01, r^2= 6.2D-01
+              MO Center=  1.4D-16, -6.1D-17,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    15      0.962613  1 F  d -1              17     -0.238936  1 F  d  1       
-     8      0.185298  1 F  py                 4     -0.096537  1 F  py         
-    12     -0.079475  1 F  py                 7      0.045994  1 F  px         
+    17      0.956773  1 F  d  1              15      0.261341  1 F  d -1       
+     7     -0.184173  1 F  px                 3      0.095951  1 F  px         
+    11      0.078993  1 F  px                 8      0.050307  1 F  py         
+     4     -0.026209  1 F  py         
 
  Vector   16  Occ=0.000000D+00  E= 1.846487D+00  Symmetry=e
-              MO Center=  7.9D-16, -4.0D-16,  1.4D-01, r^2= 6.2D-01
+              MO Center= -7.0D-17,  5.4D-17,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    17      0.962613  1 F  d  1              15      0.238936  1 F  d -1       
-     7     -0.185298  1 F  px                 3      0.096537  1 F  px         
-    11      0.079475  1 F  px                 8      0.045994  1 F  py         
+    15      0.956773  1 F  d -1              17     -0.261341  1 F  d  1       
+     8      0.184173  1 F  py                 4     -0.095951  1 F  py         
+    12     -0.078993  1 F  py                 7      0.050307  1 F  px         
+     3     -0.026209  1 F  px         
 
  Vector   17  Occ=0.000000D+00  E= 1.913524D+00  Symmetry=b2
-              MO Center= -1.1D-16,  6.8D-16,  7.1D-02, r^2= 6.1D-01
+              MO Center=  9.3D-17,  3.0D-16,  7.1D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.000000  1 F  d -2       
 
  Vector   18  Occ=0.000000D+00  E= 1.913524D+00  Symmetry=b1
-              MO Center= -7.1D-16, -1.7D-16,  7.1D-02, r^2= 6.1D-01
+              MO Center= -2.5D-16, -1.8D-16,  7.1D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      1.000000  1 F  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 1.918830D+00  Symmetry=a1
-              MO Center=  9.0D-17,  1.4D-17,  1.6D-01, r^2= 1.1D+00
+              MO Center=  1.5D-17,  8.6D-17,  1.6D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.171235  1 F  s                  2     -1.586198  1 F  s          
@@ -2179,7 +2079,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.066316  2 H  s                 13      0.054900  1 F  pz         
 
  Vector   20  Occ=0.000000D+00  E= 2.742620D+00  Symmetry=a1
-              MO Center=  2.5D-17,  1.2D-17, -2.2D-01, r^2= 8.1D-01
+              MO Center=  1.3D-17,  1.5D-17, -2.2D-01, r^2= 8.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.615733  2 H  s                  6     -1.223672  1 F  s          
@@ -2204,14 +2104,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
      L   x y z        total         alpha         beta         nuclear
      -   - - -        -----         -----         ----         -------
-     0   0 0 0     -0.000000     -5.000000     -5.000000     10.000000
+     0   0 0 0      0.000000     -5.000000     -5.000000     10.000000
 
      1   1 0 0     -0.000000     -0.000000     -0.000000      0.000000
      1   0 1 0     -0.000000     -0.000000     -0.000000      0.000000
      1   0 0 1     -0.806067     -0.203146     -0.203146     -0.399775
 
      2   2 0 0     -4.344304     -2.172152     -2.172152      0.000000
-     2   1 1 0      0.000000      0.000000      0.000000      0.000000
+     2   1 1 0     -0.000000     -0.000000     -0.000000      0.000000
      2   1 0 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 2 0     -4.344304     -2.172152     -2.172152      0.000000
      2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
@@ -2277,22 +2177,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -2317,22 +2201,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
          Total DFT energy =   -100.405209809559
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
             General Information
             -------------------
@@ -2454,22 +2322,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -2580,7 +2432,7 @@ test4 MPWB1K/6-31+G* HF optimization
 
  Integral file          = ./dft_mpwb1khf.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73873
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2590,7 +2442,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./dft_mpwb1khf.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      8        Max. recs in file   =    395087
+ Max. records in memory =      8        Max. recs in file   =    393962
 
 
            Memory utilization after 1st SCF pass: 
@@ -2631,13 +2483,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        ------------------------------------
 
  Vector    1  Occ=2.000000D+00  E=-2.518390D+01  Symmetry=a1
-              MO Center= -1.7D-23, -5.0D-23,  7.2D-02, r^2= 1.2D-02
+              MO Center= -1.8D-23, -5.0D-23,  7.2D-02, r^2= 1.2D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995228  1 F  s          
 
  Vector    2  Occ=2.000000D+00  E=-1.328273D+00  Symmetry=a1
-              MO Center=  1.5D-17,  2.2D-17, -6.6D-02, r^2= 3.7D-01
+              MO Center= -2.6D-17, -7.7D-17, -6.6D-02, r^2= 3.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.523788  1 F  s                  2      0.498714  1 F  s          
@@ -2646,7 +2498,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     20     -0.035567  2 H  s                 10      0.028246  1 F  s          
 
  Vector    3  Occ=2.000000D+00  E=-6.252571D-01  Symmetry=a1
-              MO Center= -9.8D-17, -1.6D-16, -9.1D-03, r^2= 5.9D-01
+              MO Center=  2.7D-32,  2.6D-32, -9.1D-03, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.564171  1 F  pz                 9      0.329742  1 F  pz         
@@ -2656,25 +2508,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.032381  1 F  pz                16     -0.032447  1 F  d  0       
 
  Vector    4  Occ=2.000000D+00  E=-4.920362D-01  Symmetry=e
-              MO Center= -8.3D-17, -1.2D-16,  5.6D-02, r^2= 4.9D-01
+              MO Center= -2.2D-17,  3.7D-18,  5.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     4      0.571477  1 F  py                 8      0.372934  1 F  py         
-     3      0.338840  1 F  px                 7      0.221120  1 F  px         
-    12      0.080838  1 F  py                11      0.047931  1 F  px         
-    15     -0.025268  1 F  d -1       
+     3      0.643253  1 F  px                 7      0.419773  1 F  px         
+     4     -0.166204  1 F  py                 8     -0.108462  1 F  py         
+    11      0.090991  1 F  px                17      0.028442  1 F  d  1       
 
  Vector    5  Occ=2.000000D+00  E=-4.920362D-01  Symmetry=e
-              MO Center= -1.7D-16,  6.0D-17,  5.6D-02, r^2= 4.9D-01
+              MO Center=  4.4D-17, -1.2D-16,  5.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     3      0.571477  1 F  px                 7      0.372934  1 F  px         
-     4     -0.338840  1 F  py                 8     -0.221120  1 F  py         
-    11      0.080838  1 F  px                12     -0.047931  1 F  py         
-    17      0.025268  1 F  d  1       
+     4      0.643253  1 F  py                 8      0.419773  1 F  py         
+     3      0.166204  1 F  px                 7      0.108462  1 F  px         
+    12      0.090991  1 F  py                15     -0.028442  1 F  d -1       
 
  Vector    6  Occ=0.000000D+00  E= 9.281570D-02  Symmetry=a1
-              MO Center=  1.9D-16,  3.8D-16, -8.6D-01, r^2= 1.8D+00
+              MO Center= -4.5D-16, -8.0D-16, -8.6D-01, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.783168  1 F  s                 20     -0.786195  2 H  s          
@@ -2684,7 +2534,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.073294  1 F  s          
 
  Vector    7  Occ=0.000000D+00  E= 2.317168D-01  Symmetry=a1
-              MO Center=  8.0D-17, -7.3D-15,  8.8D-01, r^2= 2.8D+00
+              MO Center=  9.9D-15, -2.6D-15,  8.8D-01, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.063543  1 F  s                 13      0.841406  1 F  pz         
@@ -2694,21 +2544,23 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.040861  2 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 2.364934D-01  Symmetry=e
-              MO Center= -9.7D-17,  9.6D-15,  7.2D-02, r^2= 3.8D+00
+              MO Center= -1.0D-14,  3.3D-15,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    12      1.190353  1 F  py                 8     -0.436391  1 F  py         
-     4     -0.239254  1 F  py         
+    11      1.134464  1 F  px                 7     -0.415902  1 F  px         
+    12     -0.360668  1 F  py                 3     -0.228021  1 F  px         
+     8      0.132223  1 F  py                 4      0.072492  1 F  py         
 
  Vector    9  Occ=0.000000D+00  E= 2.364934D-01  Symmetry=e
-              MO Center=  6.8D-17, -3.6D-18,  7.2D-02, r^2= 3.8D+00
+              MO Center=  4.6D-16,  1.4D-15,  7.2D-02, r^2= 3.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    11      1.190353  1 F  px                 7     -0.436391  1 F  px         
-     3     -0.239254  1 F  px         
+    12      1.134464  1 F  py                 8     -0.415902  1 F  py         
+    11      0.360668  1 F  px                 4     -0.228021  1 F  py         
+     7     -0.132223  1 F  px                 3     -0.072492  1 F  px         
 
  Vector   10  Occ=0.000000D+00  E= 2.852418D-01  Symmetry=a1
-              MO Center=  4.5D-17, -2.6D-15, -1.7D-01, r^2= 3.7D+00
+              MO Center=  6.2D-16, -1.3D-15, -1.7D-01, r^2= 3.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      3.474293  2 H  s                 10     -3.011024  1 F  s          
@@ -2717,7 +2569,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.043625  1 F  s                  2     -0.028250  1 F  s          
 
  Vector   11  Occ=0.000000D+00  E= 1.051548D+00  Symmetry=a1
-              MO Center= -1.5D-17,  1.2D-17, -7.7D-01, r^2= 1.2D+00
+              MO Center= -8.1D-18,  3.5D-17, -7.7D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      2.906896  2 H  s                 10     -1.731345  1 F  s          
@@ -2727,25 +2579,25 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9      0.136212  1 F  pz                 1     -0.044090  1 F  s          
 
  Vector   12  Occ=0.000000D+00  E= 1.542740D+00  Symmetry=e
-              MO Center=  4.2D-17,  2.4D-16,  2.0D-02, r^2= 1.3D+00
+              MO Center= -1.1D-16, -8.9D-17,  2.0D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     8      1.092581  1 F  py                 7     -0.897732  1 F  px         
-     4     -0.738942  1 F  py                 3      0.607161  1 F  px         
-    12     -0.504949  1 F  py                11      0.414898  1 F  px         
-    15     -0.095899  1 F  d -1              17     -0.078797  1 F  d  1       
+     8      1.154828  1 F  py                 7     -0.816105  1 F  px         
+     4     -0.781041  1 F  py                 3      0.551954  1 F  px         
+    12     -0.533718  1 F  py                11      0.377173  1 F  px         
+    15     -0.101363  1 F  d -1              17     -0.071632  1 F  d  1       
 
  Vector   13  Occ=0.000000D+00  E= 1.542740D+00  Symmetry=e
-              MO Center= -9.8D-17, -5.6D-17,  2.0D-02, r^2= 1.3D+00
+              MO Center=  5.2D-19,  3.7D-19,  2.0D-02, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-     7      1.092581  1 F  px                 8      0.897732  1 F  py         
-     3     -0.738942  1 F  px                 4     -0.607161  1 F  py         
-    11     -0.504949  1 F  px                12     -0.414898  1 F  py         
-    17      0.095899  1 F  d  1              15     -0.078797  1 F  d -1       
+     7      1.154828  1 F  px                 8      0.816105  1 F  py         
+     3     -0.781041  1 F  px                 4     -0.551954  1 F  py         
+    11     -0.533718  1 F  px                12     -0.377173  1 F  py         
+    17      0.101363  1 F  d  1              15     -0.071632  1 F  d -1       
 
  Vector   14  Occ=0.000000D+00  E= 1.587263D+00  Symmetry=a1
-              MO Center= -6.9D-17, -9.0D-18,  3.3D-01, r^2= 1.2D+00
+              MO Center= -9.0D-17, -3.7D-17,  3.3D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.491723  1 F  pz                13     -0.848132  1 F  pz         
@@ -2754,33 +2606,37 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.290537  1 F  d  0               6     -0.116269  1 F  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.846535D+00  Symmetry=e
-              MO Center= -2.5D-16,  9.2D-16,  1.4D-01, r^2= 6.2D-01
+              MO Center=  1.6D-16, -3.3D-16,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    17      0.991771  1 F  d  1               7     -0.190837  1 F  px         
-     3      0.099428  1 F  px                11      0.081848  1 F  px         
+    17      0.933729  1 F  d  1              15      0.334479  1 F  d -1       
+     7     -0.179669  1 F  px                 3      0.093609  1 F  px         
+    11      0.077058  1 F  px                 8      0.064361  1 F  py         
+     4     -0.033532  1 F  py                12     -0.027603  1 F  py         
 
  Vector   16  Occ=0.000000D+00  E= 1.846535D+00  Symmetry=e
-              MO Center= -6.3D-17,  7.4D-17,  1.4D-01, r^2= 6.2D-01
+              MO Center=  7.8D-16,  4.1D-16,  1.4D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    15      0.991771  1 F  d -1               8      0.190837  1 F  py         
-     4     -0.099428  1 F  py                12     -0.081848  1 F  py         
+    15      0.933729  1 F  d -1              17     -0.334479  1 F  d  1       
+     8      0.179669  1 F  py                 4     -0.093609  1 F  py         
+    12     -0.077058  1 F  py                 7      0.064361  1 F  px         
+     3     -0.033532  1 F  px                11     -0.027603  1 F  px         
 
  Vector   17  Occ=0.000000D+00  E= 1.913541D+00  Symmetry=b2
-              MO Center=  2.6D-16, -9.1D-16,  7.2D-02, r^2= 6.1D-01
+              MO Center= -8.6D-16,  1.5D-17,  7.2D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     14      1.000000  1 F  d -2       
 
  Vector   18  Occ=0.000000D+00  E= 1.913541D+00  Symmetry=b1
-              MO Center=  2.6D-16, -1.8D-16,  7.2D-02, r^2= 6.1D-01
+              MO Center=  4.3D-17,  1.9D-16,  7.2D-02, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     18      1.000000  1 F  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 1.918867D+00  Symmetry=a1
-              MO Center= -1.3D-17,  1.4D-17,  1.6D-01, r^2= 1.1D+00
+              MO Center=  1.8D-17,  9.5D-18,  1.6D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.171145  1 F  s                  2     -1.586112  1 F  s          
@@ -2790,7 +2646,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     19     -0.066455  2 H  s                 13      0.055391  1 F  pz         
 
  Vector   20  Occ=0.000000D+00  E= 2.741990D+00  Symmetry=a1
-              MO Center= -3.1D-18,  9.4D-18, -2.2D-01, r^2= 8.0D-01
+              MO Center=  9.8D-18,  1.8D-17, -2.2D-01, r^2= 8.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     19      1.614599  2 H  s                  6     -1.223113  1 F  s          
@@ -2817,7 +2673,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      -   - - -        -----         -----         ----         -------
      0   0 0 0      0.000000     -5.000000     -5.000000     10.000000
 
-     1   1 0 0     -0.000000     -0.000000     -0.000000      0.000000
+     1   1 0 0      0.000000      0.000000      0.000000      0.000000
      1   0 1 0     -0.000000     -0.000000     -0.000000      0.000000
      1   0 0 1     -0.806334     -0.204439     -0.204439     -0.397457
 
@@ -2888,22 +2744,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                        test4 MPWB1K/6-31+G* HF optimization
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
 
  Summary of "ao basis" -> "ao basis" (spherical)
@@ -2928,22 +2768,6 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
          Total DFT energy =   -100.405209904137
 
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31+gs                                                                                                                                                                                            
 
             General Information
             -------------------
@@ -3143,7 +2967,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
 
- Task  times  cpu:        0.3s     wall:        0.3s
+ Task  times  cpu:        0.4s     wall:        0.4s
 
 
                                 NWChem Input Module
@@ -3163,7 +2987,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        25	        57
+	maximum number of blocks	        25	        66
 	current total bytes		         0	         0
 	maximum total bytes		   2372392	  22510376
 	maximum total K-bytes		      2373	     22511

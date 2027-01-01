@@ -38,9 +38,9 @@
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Wed Dec 30 21:17:27 2026
+    date            = Thu Dec 31 16:09:07 2026
 
-    compiled        = Wed_Dec_30_21:11:22_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -179,54 +179,6 @@
                                TDHF/aug-cc-pVDZ CO+
 
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
                       Basis "ao basis" -> "ao basis" (spherical)
                       -----
   C (Carbon)
@@ -315,54 +267,6 @@
  O                        aug-cc-pVDZ                9       23   4s3p2d
 
 
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
                       Basis "cd basis" -> "cd basis" (spherical)
                       -----
   C (Carbon)
@@ -584,7 +488,7 @@
 
  Grid_pts file          = ./ritddft_co.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    402028
+ Max. records in memory =      5        Max. recs in file   =    393942
 
 
            Memory utilization after 1st SCF pass: 
@@ -595,7 +499,7 @@
  ---------------- ----- ----------------- --------- --------- ---------  ------
  d= 0,ls=0.0,diis     1   -112.3977189396 -1.34D+02  3.44D-02  1.03D+00     0.1
                                                      3.44D-02  9.46D-01
- d= 0,ls=0.0,diis     2   -107.2470257565  5.15D+00  2.95D-02  8.72D+00     0.1
+ d= 0,ls=0.0,diis     2   -107.2470257561  5.15D+00  2.95D-02  8.72D+00     0.1
                                                      3.14D-02  7.79D+00
  d= 0,ls=0.0,diis     3   -112.8044491593 -5.56D+00  3.49D-03  6.46D-02     0.1
                                                      2.46D-03  4.59D-02
@@ -608,7 +512,7 @@
                                                      5.14D-05  1.63D-04
  d= 0,ls=0.0,diis     7   -112.8360851579 -9.52D-05  8.77D-05  3.83D-06     0.2
                                                      6.23D-05  1.90D-06
- d= 0,ls=0.0,diis     8   -112.8360640356  2.11D-05  5.54D-05  5.57D-05     0.2
+ d= 0,ls=0.0,diis     8   -112.8360640356  2.11D-05  5.54D-05  5.57D-05     0.3
                                                      6.15D-05  5.90D-05
  d= 0,ls=0.0,diis     9   -112.8360868886 -2.29D-05  8.46D-06  6.37D-08     0.3
                                                      9.45D-06  5.04D-08
@@ -617,9 +521,9 @@
 
 
          Total DFT energy =     -112.836087029456
-      One electron energy =     -189.923405880949
-           Coulomb energy =       69.394989687732
-    Exchange-Corr. energy =      -13.474760796227
+      One electron energy =     -189.923405881406
+           Coulomb energy =       69.394989688254
+    Exchange-Corr. energy =      -13.474760796292
  Nuclear repulsion energy =       21.167089959988
 
  Numeric. integr. density =       13.000000617268
@@ -632,13 +536,13 @@
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.932307D+01
-              MO Center=  5.1D-01,  5.9D-16,  4.8D-17, r^2= 1.5D-02
+              MO Center=  5.1D-01,  6.3D-16,  2.3D-17, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     24      1.005249  2 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.054372D+01
-              MO Center= -6.9D-01, -4.3D-15, -3.3D-17, r^2= 2.8D-02
+              MO Center= -6.9D-01, -4.4D-15, -3.7D-17, r^2= 2.8D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      1.007936  1 C  s          
@@ -653,7 +557,7 @@
     27     -0.053765  2 O  s                 18      0.034056  1 C  d  2       
 
  Vector    4  Occ=1.000000D+00  E=-9.183182D-01
-              MO Center=  6.5D-03, -1.5D-13,  2.0D-15, r^2= 1.2D+00
+              MO Center=  6.5D-03, -1.5D-13,  9.5D-16, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.445478  1 C  s                 26     -0.424378  2 O  s          
@@ -663,7 +567,7 @@
      4      0.033476  1 C  s                 34      0.026403  2 O  px         
 
  Vector    5  Occ=1.000000D+00  E=-7.984036D-01
-              MO Center= -4.2D-01,  3.2D-12,  3.5D-14, r^2= 1.3D+00
+              MO Center= -4.2D-01,  3.1D-12, -3.0D-14, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.549425  1 C  px                28     -0.429474  2 O  px         
@@ -673,23 +577,23 @@
     27     -0.048597  2 O  s          
 
  Vector    6  Occ=1.000000D+00  E=-7.896298D-01
-              MO Center=  9.6D-02, -2.1D-12, -2.6D-17, r^2= 8.3D-01
+              MO Center=  9.6D-02, -2.0D-12, -1.0D-13, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    29      0.546446  2 O  py                 6      0.419454  1 C  py         
-    32      0.301503  2 O  py                 9      0.116066  1 C  py         
-    14      0.033489  1 C  d -2       
+    29      0.545500  2 O  py                 6      0.418728  1 C  py         
+    32      0.300981  2 O  py                 9      0.115865  1 C  py         
+    14      0.033431  1 C  d -2              30      0.032144  2 O  pz         
 
  Vector    7  Occ=1.000000D+00  E=-7.896298D-01
-              MO Center=  9.6D-02, -2.7D-13, -3.4D-14, r^2= 8.3D-01
+              MO Center=  9.6D-02, -2.8D-13,  1.3D-13, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    30      0.546446  2 O  pz                 7      0.419454  1 C  pz         
-    33      0.301503  2 O  pz                10      0.116066  1 C  pz         
-    17     -0.033489  1 C  d  1       
+    30      0.545500  2 O  pz                 7      0.418728  1 C  pz         
+    33      0.300981  2 O  pz                10      0.115865  1 C  pz         
+    17     -0.033431  1 C  d  1              29     -0.032144  2 O  py         
 
  Vector    8  Occ=0.000000D+00  E=-4.987925D-01
-              MO Center= -3.4D-01, -5.3D-13, -7.0D-16, r^2= 1.1D+00
+              MO Center= -3.4D-01, -5.3D-13, -3.0D-18, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      0.662407  1 C  pz                30     -0.472095  2 O  pz         
@@ -698,7 +602,7 @@
     22      0.026269  1 C  d  1       
 
  Vector    9  Occ=0.000000D+00  E=-4.987925D-01
-              MO Center= -3.4D-01, -1.0D-11, -5.8D-16, r^2= 1.1D+00
+              MO Center= -3.4D-01, -1.0D-11,  6.0D-16, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.662407  1 C  py                29     -0.472095  2 O  py         
@@ -707,7 +611,7 @@
     19     -0.026269  1 C  d -2       
 
  Vector   10  Occ=0.000000D+00  E=-1.550089D-01
-              MO Center= -6.1D-02,  3.3D-11, -2.6D-14, r^2= 3.4D+00
+              MO Center= -6.1D-02,  3.3D-11,  1.9D-14, r^2= 3.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26      0.505518  2 O  s                 27     -0.489895  2 O  s          
@@ -717,7 +621,7 @@
     11     -0.177742  1 C  px                31     -0.144986  2 O  px         
 
  Vector   11  Occ=0.000000D+00  E=-8.394138D-02
-              MO Center= -1.5D+00, -7.3D-09, -1.7D-13, r^2= 4.0D+00
+              MO Center= -1.5D+00, -7.3D-09,  1.1D-13, r^2= 4.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      1.141771  1 C  s                 27     -1.015935  2 O  s          
@@ -727,7 +631,7 @@
     31      0.311605  2 O  px                28      0.189774  2 O  px         
 
  Vector   12  Occ=0.000000D+00  E=-4.256024D-02
-              MO Center=  9.4D-02,  1.2D-08,  1.9D-13, r^2= 5.8D+00
+              MO Center=  9.4D-02,  1.2D-08, -1.1D-17, r^2= 5.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      0.734879  2 O  py                 6     -0.361418  1 C  py         
@@ -736,7 +640,7 @@
     42      0.065895  2 O  d -2              19     -0.061410  1 C  d -2       
 
  Vector   13  Occ=0.000000D+00  E=-4.256024D-02
-              MO Center=  9.4D-02, -1.0D-09, -1.3D-13, r^2= 5.8D+00
+              MO Center=  9.4D-02, -1.0D-09, -5.5D-14, r^2= 5.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      0.734878  2 O  pz                 7     -0.361418  1 C  pz         
@@ -745,7 +649,7 @@
     45     -0.065895  2 O  d  1              22      0.061410  1 C  d  1       
 
  Vector   14  Occ=0.000000D+00  E=-1.944094D-02
-              MO Center=  1.4D+00, -5.1D-09,  1.5D-14, r^2= 4.5D+00
+              MO Center=  1.4D+00, -5.1D-09,  1.3D-15, r^2= 4.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     34      1.145448  2 O  px                 4      0.897629  1 C  s          
@@ -755,7 +659,7 @@
      5     -0.145790  1 C  px                21     -0.143817  1 C  d  0       
 
  Vector   15  Occ=0.000000D+00  E= 3.580314D-02
-              MO Center= -6.1D-01,  1.6D-10, -3.6D-15, r^2= 3.0D+00
+              MO Center= -6.1D-01,  1.6D-10, -3.4D-15, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     21      0.777951  1 C  d  0              23      0.449150  1 C  d  2       
@@ -763,14 +667,14 @@
     18      0.049599  1 C  d  2              46      0.044911  2 O  d  2       
 
  Vector   16  Occ=0.000000D+00  E= 3.581282D-02
-              MO Center= -6.1D-01,  2.8D-10, -2.4D-15, r^2= 3.0D+00
+              MO Center= -6.1D-01,  2.8D-10, -6.5D-15, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      0.898288  1 C  d -1              15      0.099207  1 C  d -1       
     43      0.089836  2 O  d -1       
 
  Vector   17  Occ=0.000000D+00  E= 5.974919D-02
-              MO Center= -6.8D-01, -5.7D-08, -1.4D-12, r^2= 6.1D+00
+              MO Center= -6.8D-01, -5.7D-08,  1.6D-12, r^2= 6.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     34     -1.132800  2 O  px                11      1.099260  1 C  px         
@@ -780,7 +684,7 @@
     25      0.149351  2 O  s                  2     -0.147605  1 C  s          
 
  Vector   18  Occ=0.000000D+00  E= 6.102742D-02
-              MO Center= -7.9D-01,  6.8D-10,  1.6D-12, r^2= 6.6D+00
+              MO Center= -7.9D-01,  6.8D-10, -1.5D-12, r^2= 6.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      1.243173  2 O  pz                13     -1.021986  1 C  pz         
@@ -789,7 +693,7 @@
     30     -0.248195  2 O  pz                45      0.027336  2 O  d  1       
 
  Vector   19  Occ=0.000000D+00  E= 6.102742D-02
-              MO Center= -7.9D-01,  5.4D-08, -1.9D-13, r^2= 6.6D+00
+              MO Center= -7.9D-01,  5.4D-08, -2.6D-14, r^2= 6.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      1.243173  2 O  py                12     -1.021986  1 C  py         
@@ -798,7 +702,7 @@
     29     -0.248195  2 O  py                42     -0.027336  2 O  d -2       
 
  Vector   20  Occ=0.000000D+00  E= 1.569944D-01
-              MO Center=  6.0D-01,  4.5D-09, -9.0D-14, r^2= 9.2D+00
+              MO Center=  6.0D-01,  4.5D-09,  2.7D-14, r^2= 9.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      5.581451  2 O  s                  4     -3.714315  1 C  s          
@@ -808,7 +712,7 @@
      8     -0.243872  1 C  px                 5     -0.169498  1 C  px         
 
  Vector   21  Occ=0.000000D+00  E= 2.042320D-01
-              MO Center= -8.2D-01,  1.2D-10, -1.1D-13, r^2= 7.5D+00
+              MO Center= -8.2D-01,  1.2D-10,  8.4D-14, r^2= 7.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      1.646364  2 O  pz                13     -1.449638  1 C  pz         
@@ -818,7 +722,7 @@
      7     -0.025749  1 C  pz         
 
  Vector   22  Occ=0.000000D+00  E= 2.042320D-01
-              MO Center= -8.2D-01, -5.8D-09,  2.7D-14, r^2= 7.5D+00
+              MO Center= -8.2D-01, -5.8D-09, -3.1D-15, r^2= 7.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      1.646364  2 O  py                12     -1.449638  1 C  py         
@@ -828,7 +732,7 @@
      6     -0.025749  1 C  py         
 
  Vector   23  Occ=0.000000D+00  E= 2.827489D-01
-              MO Center= -1.5D+00,  2.4D-09,  4.9D-14, r^2= 6.0D+00
+              MO Center= -1.5D+00,  2.4D-09, -3.8D-14, r^2= 6.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     34      1.502596  2 O  px                11     -1.160527  1 C  px         
@@ -838,7 +742,7 @@
     21      0.525241  1 C  d  0               3      0.406674  1 C  s          
 
  Vector   24  Occ=0.000000D+00  E= 2.968057D-01
-              MO Center= -3.4D-01, -1.9D-10, -9.9D-14, r^2= 6.0D+00
+              MO Center= -3.4D-01, -1.9D-10,  1.2D-13, r^2= 6.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.839534  1 C  pz                 7     -0.734296  1 C  pz         
@@ -848,7 +752,7 @@
     17     -0.060709  1 C  d  1       
 
  Vector   25  Occ=0.000000D+00  E= 2.968057D-01
-              MO Center= -3.4D-01,  1.7D-09, -1.7D-13, r^2= 6.0D+00
+              MO Center= -3.4D-01,  1.7D-09,  2.0D-14, r^2= 6.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.839534  1 C  py                 6     -0.734296  1 C  py         
@@ -858,7 +762,7 @@
     14      0.060709  1 C  d -2       
 
  Vector   26  Occ=0.000000D+00  E= 3.385241D-01
-              MO Center= -9.0D-01, -1.1D-09,  5.0D-13, r^2= 6.3D+00
+              MO Center= -9.0D-01, -1.1D-09, -2.6D-13, r^2= 6.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      4.172853  2 O  s                  4     -3.274481  1 C  s          
@@ -868,7 +772,7 @@
     31     -0.556092  2 O  px                 2     -0.407860  1 C  s          
 
  Vector   27  Occ=0.000000D+00  E= 5.135623D-01
-              MO Center=  4.5D-01,  5.7D-10,  1.4D-15, r^2= 4.1D+00
+              MO Center=  4.5D-01,  5.7D-10,  1.9D-16, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      4.214953  1 C  s                 27     -3.769795  2 O  s          
@@ -878,7 +782,7 @@
      1     -0.418828  1 C  s                 44      0.370428  2 O  d  0       
 
  Vector   28  Occ=0.000000D+00  E= 5.338972D-01
-              MO Center=  2.9D-01,  2.5D-11,  3.6D-15, r^2= 2.2D+00
+              MO Center=  2.9D-01,  2.5D-11,  2.5D-15, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     44      0.951180  2 O  d  0              46      0.549164  2 O  d  2       
@@ -886,14 +790,14 @@
     16      0.028430  1 C  d  0       
 
  Vector   29  Occ=0.000000D+00  E= 5.339019D-01
-              MO Center=  2.9D-01,  1.5D-10,  3.9D-15, r^2= 2.2D+00
+              MO Center=  2.9D-01,  1.5D-10, -4.7D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     43      1.098328  2 O  d -1              20     -0.616977  1 C  d -1       
     15      0.032816  1 C  d -1       
 
  Vector   30  Occ=0.000000D+00  E= 6.336725D-01
-              MO Center=  7.2D-01, -6.4D-11, -6.0D-15, r^2= 3.0D+00
+              MO Center=  7.2D-01, -6.4D-11, -1.2D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      1.332828  2 O  pz                45      0.998961  2 O  d  1       
@@ -903,7 +807,7 @@
     17     -0.198018  1 C  d  1              40      0.031747  2 O  d  1       
 
  Vector   31  Occ=0.000000D+00  E= 6.336725D-01
-              MO Center=  7.2D-01, -1.5D-09, -4.5D-16, r^2= 3.0D+00
+              MO Center=  7.2D-01, -1.5D-09, -4.4D-15, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      1.332828  2 O  py                42     -0.998961  2 O  d -2       
@@ -913,7 +817,7 @@
     14      0.198018  1 C  d -2              37     -0.031747  2 O  d -2       
 
  Vector   32  Occ=0.000000D+00  E= 8.802942D-01
-              MO Center=  7.6D-01,  3.9D-10, -1.0D-14, r^2= 3.9D+00
+              MO Center=  7.6D-01,  3.9D-10,  1.2D-14, r^2= 3.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      7.249299  2 O  s                  3     -6.529283  1 C  s          
@@ -923,7 +827,7 @@
      2      0.912065  1 C  s                 23     -0.678744  1 C  d  2       
 
  Vector   33  Occ=0.000000D+00  E= 9.267625D-01
-              MO Center= -1.9D-01,  2.8D-13, -3.2D-14, r^2= 2.0D+00
+              MO Center= -1.9D-01,  2.8D-13, -1.7D-13, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     33      1.860264  2 O  pz                22      1.183516  1 C  d  1       
@@ -933,7 +837,7 @@
     13     -0.061916  1 C  pz                40      0.039507  2 O  d  1       
 
  Vector   34  Occ=0.000000D+00  E= 9.267625D-01
-              MO Center= -1.9D-01,  1.2D-09,  5.9D-14, r^2= 2.0D+00
+              MO Center= -1.9D-01,  1.2D-09,  1.6D-13, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     32      1.860264  2 O  py                19     -1.183516  1 C  d -2       
@@ -943,7 +847,7 @@
     12     -0.061916  1 C  py                37     -0.039507  2 O  d -2       
 
  Vector   35  Occ=0.000000D+00  E= 9.627850D-01
-              MO Center= -6.3D-01,  2.6D-11, -3.2D-16, r^2= 1.5D+00
+              MO Center= -6.3D-01,  2.6D-11,  3.1D-15, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.003624  1 C  d  0              18      0.579443  1 C  d  2       
@@ -951,14 +855,14 @@
     44     -0.152693  2 O  d  0              46     -0.088157  2 O  d  2       
 
  Vector   36  Occ=0.000000D+00  E= 9.627891D-01
-              MO Center= -6.3D-01,  5.4D-11, -5.8D-16, r^2= 1.5D+00
+              MO Center= -6.3D-01,  5.4D-11, -2.4D-15, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      1.158885  1 C  d -1              20     -0.589883  1 C  d -1       
     43     -0.176305  2 O  d -1              38      0.025602  2 O  d -1       
 
  Vector   37  Occ=0.000000D+00  E= 1.251582D+00
-              MO Center= -3.4D-01, -1.7D-11, -1.0D-15, r^2= 2.1D+00
+              MO Center= -3.4D-01, -1.7D-11, -5.3D-15, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     33      1.558252  2 O  pz                45      1.394342  2 O  d  1       
@@ -968,7 +872,7 @@
     36      0.074209  2 O  pz                40     -0.039881  2 O  d  1       
 
  Vector   38  Occ=0.000000D+00  E= 1.251582D+00
-              MO Center= -3.4D-01,  3.4D-10,  6.4D-15, r^2= 2.1D+00
+              MO Center= -3.4D-01,  3.4D-10,  2.6D-15, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     32      1.558252  2 O  py                42     -1.394342  2 O  d -2       
@@ -978,7 +882,7 @@
     35      0.074209  2 O  py                37      0.039881  2 O  d -2       
 
  Vector   39  Occ=0.000000D+00  E= 1.344347D+00
-              MO Center= -6.0D-01,  7.1D-11,  1.6D-15, r^2= 1.9D+00
+              MO Center= -6.0D-01,  7.1D-11, -3.9D-16, r^2= 1.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      2.048316  1 C  s                 27     -1.570830  2 O  s          
@@ -988,7 +892,7 @@
     34      0.846544  2 O  px                 8      0.703212  1 C  px         
 
  Vector   40  Occ=0.000000D+00  E= 1.419522D+00
-              MO Center=  4.1D-02, -2.1D-11, -1.9D-15, r^2= 2.1D+00
+              MO Center=  4.1D-02, -2.1D-11, -1.1D-16, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26     -3.840098  2 O  s                  3      3.549872  1 C  s          
@@ -998,7 +902,7 @@
     25      0.799940  2 O  s                 44     -0.622411  2 O  d  0       
 
  Vector   41  Occ=0.000000D+00  E= 2.151965D+00
-              MO Center=  1.3D-01, -1.3D-11,  2.2D-16, r^2= 1.7D+00
+              MO Center=  1.3D-01, -1.3D-11,  7.5D-16, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26      5.979297  2 O  s                  3     -4.881638  1 C  s          
@@ -1008,7 +912,7 @@
     24     -1.089026  2 O  s                 46      1.083342  2 O  d  2       
 
  Vector   42  Occ=0.000000D+00  E= 2.721922D+00
-              MO Center=  5.0D-01,  1.9D-13,  6.3D-16, r^2= 7.2D-01
+              MO Center=  5.0D-01,  1.8D-13, -2.5D-16, r^2= 7.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     39      1.024215  2 O  d  0              44     -0.614236  2 O  d  0       
@@ -1017,34 +921,34 @@
     16     -0.042327  1 C  d  0       
 
  Vector   43  Occ=0.000000D+00  E= 2.721923D+00
-              MO Center=  5.0D-01,  1.4D-12,  6.0D-16, r^2= 7.2D-01
+              MO Center=  5.0D-01,  1.4D-12, -4.5D-16, r^2= 7.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     38      1.182662  2 O  d -1              43     -0.709259  2 O  d -1       
     20      0.208364  1 C  d -1              15     -0.048876  1 C  d -1       
 
  Vector   44  Occ=0.000000D+00  E= 2.822799D+00
-              MO Center=  5.2D-01, -3.2D-13,  2.4D-16, r^2= 9.0D-01
+              MO Center=  5.2D-01, -3.2D-13,  1.6D-15, r^2= 9.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    40      1.227575  2 O  d  1              45     -0.875453  2 O  d  1       
-    10      0.609552  1 C  pz                36     -0.491759  2 O  pz         
-    22     -0.469909  1 C  d  1              33     -0.377041  2 O  pz         
+    40      1.227575  2 O  d  1              45     -0.875454  2 O  d  1       
+    10      0.609553  1 C  pz                36     -0.491760  2 O  pz         
+    22     -0.469909  1 C  d  1              33     -0.377042  2 O  pz         
     17      0.220429  1 C  d  1              13      0.184997  1 C  pz         
     30      0.087871  2 O  pz                 7      0.031069  1 C  pz         
 
  Vector   45  Occ=0.000000D+00  E= 2.822799D+00
-              MO Center=  5.2D-01, -3.2D-12,  1.5D-15, r^2= 9.0D-01
+              MO Center=  5.2D-01, -3.2D-12, -2.1D-16, r^2= 9.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    37      1.227575  2 O  d -2              42     -0.875453  2 O  d -2       
-     9     -0.609552  1 C  py                35      0.491759  2 O  py         
-    19     -0.469909  1 C  d -2              32      0.377041  2 O  py         
+    37      1.227575  2 O  d -2              42     -0.875454  2 O  d -2       
+     9     -0.609553  1 C  py                35      0.491760  2 O  py         
+    19     -0.469909  1 C  d -2              32      0.377042  2 O  py         
     14      0.220429  1 C  d -2              12     -0.184997  1 C  py         
     29     -0.087871  2 O  py                 6     -0.031069  1 C  py         
 
  Vector   46  Occ=0.000000D+00  E= 3.055846D+00
-              MO Center=  4.9D-01, -4.1D-12, -6.8D-15, r^2= 9.3D-01
+              MO Center=  4.9D-01, -4.1D-12, -5.1D-16, r^2= 9.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26      3.311499  2 O  s                  3     -2.518600  1 C  s          
@@ -1058,19 +962,19 @@
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.932216D+01
-              MO Center=  5.1D-01,  6.4D-16,  5.1D-18, r^2= 1.5D-02
+              MO Center=  5.1D-01,  6.4D-16, -3.0D-19, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     24      1.005234  2 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.052583D+01
-              MO Center= -6.9D-01, -1.4D-15,  3.9D-17, r^2= 2.8D-02
+              MO Center= -6.9D-01, -1.4D-15,  1.3D-17, r^2= 2.8D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      1.007534  1 C  s          
 
  Vector    3  Occ=1.000000D+00  E=-1.432421D+00
-              MO Center=  1.7D-01, -7.0D-13,  1.7D-15, r^2= 4.3D-01
+              MO Center=  1.7D-01, -7.0D-13,  1.2D-15, r^2= 4.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     25      0.432200  2 O  s                 26      0.362585  2 O  s          
@@ -1080,7 +984,7 @@
     31     -0.025554  2 O  px         
 
  Vector    4  Occ=1.000000D+00  E=-8.831036D-01
-              MO Center=  4.0D-01,  7.2D-13,  9.2D-16, r^2= 8.5D-01
+              MO Center=  4.0D-01,  7.2D-13,  1.5D-15, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     28      0.456811  2 O  px                26      0.448268  2 O  s          
@@ -1090,23 +994,23 @@
      8     -0.043717  1 C  px                 4     -0.035069  1 C  s          
 
  Vector    5  Occ=1.000000D+00  E=-7.829970D-01
-              MO Center=  1.9D-01, -1.6D-14,  3.3D-16, r^2= 7.7D-01
+              MO Center=  1.9D-01, -1.3D-13, -1.1D-14, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    29      0.581946  2 O  py                 6      0.356307  1 C  py         
-    32      0.319296  2 O  py                 9      0.098053  1 C  py         
-    14      0.049631  1 C  d -2       
+    30      0.581092  2 O  pz                 7      0.355784  1 C  pz         
+    33      0.318827  2 O  pz                10      0.097909  1 C  pz         
+    17     -0.049558  1 C  d  1              29     -0.031528  2 O  py         
 
  Vector    6  Occ=1.000000D+00  E=-7.829970D-01
-              MO Center=  1.9D-01, -1.3D-13, -2.7D-16, r^2= 7.7D-01
+              MO Center=  1.9D-01, -1.5D-14,  1.1D-14, r^2= 7.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
-    30      0.581946  2 O  pz                 7      0.356307  1 C  pz         
-    33      0.319296  2 O  pz                10      0.098053  1 C  pz         
-    17     -0.049631  1 C  d  1       
+    29      0.581092  2 O  py                 6      0.355784  1 C  py         
+    32      0.318827  2 O  py                 9      0.097909  1 C  py         
+    14      0.049558  1 C  d -2              30      0.031528  2 O  pz         
 
  Vector    7  Occ=0.000000D+00  E=-6.763845D-01
-              MO Center= -7.8D-01, -7.2D-14,  2.0D-16, r^2= 1.1D+00
+              MO Center= -7.8D-01, -7.2D-14,  1.2D-16, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5     -0.467162  1 C  px                 3      0.460050  1 C  s          
@@ -1116,7 +1020,7 @@
     26      0.035439  2 O  s                 16      0.029314  1 C  d  0       
 
  Vector    8  Occ=0.000000D+00  E=-4.567591D-01
-              MO Center= -4.0D-01,  6.2D-13, -3.6D-15, r^2= 1.1D+00
+              MO Center= -4.0D-01,  6.2D-13, -4.4D-17, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      0.681600  1 C  pz                30     -0.437400  2 O  pz         
@@ -1124,7 +1028,7 @@
     36     -0.068198  2 O  pz         
 
  Vector    9  Occ=0.000000D+00  E=-4.567591D-01
-              MO Center= -4.0D-01, -2.9D-12,  2.4D-15, r^2= 1.1D+00
+              MO Center= -4.0D-01, -2.9D-12, -1.0D-15, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.681600  1 C  py                29     -0.437400  2 O  py         
@@ -1132,7 +1036,7 @@
     35     -0.068198  2 O  py         
 
  Vector   10  Occ=0.000000D+00  E=-1.307374D-01
-              MO Center=  1.5D-01, -7.2D-09,  3.1D-15, r^2= 4.1D+00
+              MO Center=  1.5D-01, -7.2D-09,  3.7D-14, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.635395  1 C  s                 26     -0.597190  2 O  s          
@@ -1142,7 +1046,7 @@
     23     -0.103085  1 C  d  2               2     -0.090176  1 C  s          
 
  Vector   11  Occ=0.000000D+00  E=-8.141228D-02
-              MO Center= -1.8D+00, -4.2D-09,  5.9D-14, r^2= 4.7D+00
+              MO Center= -1.8D+00, -4.2D-09, -7.8D-14, r^2= 4.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.879328  1 C  s                  4     -0.757093  1 C  s          
@@ -1152,7 +1056,7 @@
     28      0.170153  2 O  px                34      0.148837  2 O  px         
 
  Vector   12  Occ=0.000000D+00  E=-4.658063D-02
-              MO Center= -6.9D-02, -4.2D-10, -5.1D-14, r^2= 6.6D+00
+              MO Center= -6.9D-02, -4.2D-10,  5.8D-14, r^2= 6.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      0.524874  2 O  pz                13      0.491883  1 C  pz         
@@ -1161,7 +1065,7 @@
     45     -0.062511  2 O  d  1       
 
  Vector   13  Occ=0.000000D+00  E=-4.658063D-02
-              MO Center= -6.9D-02,  6.8D-10,  2.5D-16, r^2= 6.6D+00
+              MO Center= -6.9D-02,  6.8D-10, -7.2D-16, r^2= 6.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      0.524874  2 O  py                12      0.491883  1 C  py         
@@ -1170,7 +1074,7 @@
     42      0.062511  2 O  d -2       
 
  Vector   14  Occ=0.000000D+00  E= 8.986694D-04
-              MO Center=  1.3D+00,  3.2D-10, -7.9D-15, r^2= 4.9D+00
+              MO Center=  1.3D+00,  3.2D-10,  6.2D-15, r^2= 4.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     34      1.382468  2 O  px                 4      0.867315  1 C  s          
@@ -1180,7 +1084,7 @@
     21     -0.121458  1 C  d  0               5     -0.075274  1 C  px         
 
  Vector   15  Occ=0.000000D+00  E= 4.930403D-02
-              MO Center= -6.1D-01, -3.7D-09,  1.7D-13, r^2= 8.4D+00
+              MO Center= -6.1D-01, -3.7D-09, -2.0D-13, r^2= 8.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      1.530855  2 O  pz                13     -1.306828  1 C  pz         
@@ -1189,7 +1093,7 @@
      7      0.186371  1 C  pz         
 
  Vector   16  Occ=0.000000D+00  E= 4.930403D-02
-              MO Center= -6.1D-01,  4.0D-09,  6.4D-15, r^2= 8.4D+00
+              MO Center= -6.1D-01,  4.0D-09, -5.5D-14, r^2= 8.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      1.530855  2 O  py                12     -1.306828  1 C  py         
@@ -1198,14 +1102,14 @@
      6      0.186371  1 C  py         
 
  Vector   17  Occ=0.000000D+00  E= 5.001080D-02
-              MO Center= -5.9D-01,  4.2D-09,  1.6D-14, r^2= 3.0D+00
+              MO Center= -5.9D-01,  4.2D-09,  4.9D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     20      0.896409  1 C  d -1              43      0.110387  2 O  d -1       
     15      0.083130  1 C  d -1       
 
  Vector   18  Occ=0.000000D+00  E= 5.001258D-02
-              MO Center= -5.9D-01,  4.0D-09, -2.1D-14, r^2= 3.0D+00
+              MO Center= -5.9D-01,  4.0D-09,  5.8D-14, r^2= 3.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     21      0.776311  1 C  d  0              23      0.448203  1 C  d  2       
@@ -1213,7 +1117,7 @@
     46      0.055195  2 O  d  2              18      0.041566  1 C  d  2       
 
  Vector   19  Occ=0.000000D+00  E= 5.795533D-02
-              MO Center= -9.2D-01, -8.7D-09, -1.6D-13, r^2= 6.7D+00
+              MO Center= -9.2D-01, -8.7D-09,  1.2D-13, r^2= 6.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      1.337730  1 C  px                34     -1.031949  2 O  px         
@@ -1223,7 +1127,7 @@
     26      0.236847  2 O  s                  2     -0.234236  1 C  s          
 
  Vector   20  Occ=0.000000D+00  E= 1.451383D-01
-              MO Center=  6.5D-01, -1.7D-09,  4.0D-15, r^2= 8.9D+00
+              MO Center=  6.5D-01, -1.7D-09,  2.2D-14, r^2= 8.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      5.998802  2 O  s                  4     -3.976455  1 C  s          
@@ -1233,7 +1137,7 @@
      5     -0.209424  1 C  px                28     -0.194882  2 O  px         
 
  Vector   21  Occ=0.000000D+00  E= 2.161821D-01
-              MO Center= -1.1D+00,  2.3D-12,  2.6D-14, r^2= 6.1D+00
+              MO Center= -1.1D+00,  2.3D-12, -1.4D-14, r^2= 6.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36     -1.328611  2 O  pz                22     -1.319809  1 C  d  1       
@@ -1243,7 +1147,7 @@
     45      0.039623  2 O  d  1              40      0.027243  2 O  d  1       
 
  Vector   22  Occ=0.000000D+00  E= 2.161821D-01
-              MO Center= -1.1D+00,  1.4D-10,  4.5D-15, r^2= 6.1D+00
+              MO Center= -1.1D+00,  1.4D-10, -4.6D-15, r^2= 6.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35     -1.328611  2 O  py                19      1.319809  1 C  d -2       
@@ -1253,7 +1157,7 @@
     42     -0.039623  2 O  d -2              37     -0.027243  2 O  d -2       
 
  Vector   23  Occ=0.000000D+00  E= 3.009731D-01
-              MO Center= -1.0D-01, -6.8D-11,  3.3D-14, r^2= 4.8D+00
+              MO Center= -1.0D-01, -6.8D-11, -4.8D-14, r^2= 4.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.921634  1 C  pz                36     -0.876073  2 O  pz         
@@ -1263,7 +1167,7 @@
     17     -0.055324  1 C  d  1       
 
  Vector   24  Occ=0.000000D+00  E= 3.009731D-01
-              MO Center= -1.0D-01, -5.0D-09, -8.0D-15, r^2= 4.8D+00
+              MO Center= -1.0D-01, -5.0D-09,  6.8D-15, r^2= 4.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.921634  1 C  py                35     -0.876073  2 O  py         
@@ -1273,7 +1177,7 @@
     14      0.055324  1 C  d -2       
 
  Vector   25  Occ=0.000000D+00  E= 3.057400D-01
-              MO Center= -1.2D+00,  6.4D-10, -4.3D-14, r^2= 4.9D+00
+              MO Center= -1.2D+00,  6.4D-10,  5.7D-14, r^2= 4.9D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      2.490418  2 O  s                  8     -1.656183  1 C  px         
@@ -1283,7 +1187,7 @@
     46      0.274634  2 O  d  2              26      0.256363  2 O  s          
 
  Vector   26  Occ=0.000000D+00  E= 3.399656D-01
-              MO Center= -6.0D-01,  1.7D-08, -2.6D-14, r^2= 5.6D+00
+              MO Center= -6.0D-01,  1.7D-08, -1.0D-14, r^2= 5.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27      3.678289  2 O  s                  8     -3.005400  1 C  px         
@@ -1293,14 +1197,14 @@
     31     -0.617944  2 O  px                 2     -0.343996  1 C  s          
 
  Vector   27  Occ=0.000000D+00  E= 5.338202D-01
-              MO Center=  2.7D-01,  1.1D-12,  1.9D-16, r^2= 2.2D+00
+              MO Center=  2.7D-01,  1.1D-12,  2.9D-15, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     43      1.094977  2 O  d -1              20     -0.633519  1 C  d -1       
     15      0.035639  1 C  d -1       
 
  Vector   28  Occ=0.000000D+00  E= 5.338210D-01
-              MO Center=  2.7D-01, -2.4D-11,  1.1D-15, r^2= 2.2D+00
+              MO Center=  2.7D-01, -2.4D-11, -2.3D-15, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     44      0.948278  2 O  d  0              21     -0.548645  1 C  d  0       
@@ -1308,7 +1212,7 @@
     16      0.030862  1 C  d  0       
 
  Vector   29  Occ=0.000000D+00  E= 5.479271D-01
-              MO Center=  2.8D-01, -4.6D-10, -4.2D-16, r^2= 4.1D+00
+              MO Center=  2.8D-01, -4.6D-10,  1.0D-15, r^2= 4.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      3.880364  1 C  s                 27     -3.331343  2 O  s          
@@ -1318,7 +1222,7 @@
      5      0.447580  1 C  px                 1     -0.420284  1 C  s          
 
  Vector   30  Occ=0.000000D+00  E= 6.427868D-01
-              MO Center=  7.6D-01,  7.1D-12,  1.7D-15, r^2= 2.8D+00
+              MO Center=  7.6D-01,  7.1D-12, -3.9D-16, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     36      1.290189  2 O  pz                45      0.997129  2 O  d  1       
@@ -1328,7 +1232,7 @@
     17     -0.150461  1 C  d  1              40      0.030441  2 O  d  1       
 
  Vector   31  Occ=0.000000D+00  E= 6.427868D-01
-              MO Center=  7.6D-01,  7.7D-11, -1.2D-17, r^2= 2.8D+00
+              MO Center=  7.6D-01,  7.7D-11, -3.6D-15, r^2= 2.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     35      1.290189  2 O  py                42     -0.997129  2 O  d -2       
@@ -1338,7 +1242,7 @@
     14      0.150461  1 C  d -2              37     -0.030441  2 O  d -2       
 
  Vector   32  Occ=0.000000D+00  E= 8.946441D-01
-              MO Center=  7.6D-01, -1.0D-09, -4.4D-15, r^2= 3.7D+00
+              MO Center=  7.6D-01, -1.0D-09,  4.0D-15, r^2= 3.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     27     -7.033533  2 O  s                  3      6.401169  1 C  s          
@@ -1348,7 +1252,7 @@
      2     -0.938137  1 C  s                 23      0.650125  1 C  d  2       
 
  Vector   33  Occ=0.000000D+00  E= 9.398936D-01
-              MO Center= -1.8D-01,  7.2D-13, -9.0D-14, r^2= 2.0D+00
+              MO Center= -1.8D-01,  7.1D-13,  1.6D-14, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     33      1.951440  2 O  pz                22      1.218744  1 C  d  1       
@@ -1358,7 +1262,7 @@
     13     -0.083081  1 C  pz                40      0.040290  2 O  d  1       
 
  Vector   34  Occ=0.000000D+00  E= 9.398936D-01
-              MO Center= -1.8D-01,  1.4D-09,  9.2D-14, r^2= 2.0D+00
+              MO Center= -1.8D-01,  1.4D-09, -1.9D-14, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     32      1.951440  2 O  py                19     -1.218744  1 C  d -2       
@@ -1368,14 +1272,14 @@
     12     -0.083081  1 C  py                37     -0.040290  2 O  d -2       
 
  Vector   35  Occ=0.000000D+00  E= 1.003936D+00
-              MO Center= -6.3D-01,  1.8D-11,  3.4D-16, r^2= 1.5D+00
+              MO Center= -6.3D-01,  1.8D-11,  5.8D-17, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      1.160012  1 C  d -1              20     -0.574418  1 C  d -1       
     43     -0.179765  2 O  d -1              38      0.027099  2 O  d -1       
 
  Vector   36  Occ=0.000000D+00  E= 1.003937D+00
-              MO Center= -6.3D-01,  1.8D-11, -1.2D-15, r^2= 1.5D+00
+              MO Center= -6.3D-01,  1.8D-11, -1.7D-16, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.004599  1 C  d  0              18      0.580006  1 C  d  2       
@@ -1383,7 +1287,7 @@
     44     -0.155679  2 O  d  0              46     -0.089882  2 O  d  2       
 
  Vector   37  Occ=0.000000D+00  E= 1.309920D+00
-              MO Center= -4.2D-01, -5.8D-12,  6.0D-15, r^2= 2.0D+00
+              MO Center= -4.2D-01, -5.8D-12,  4.2D-15, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     33      1.441481  2 O  pz                17      1.402134  1 C  d  1       
@@ -1393,7 +1297,7 @@
     36      0.067299  2 O  pz                40     -0.053098  2 O  d  1       
 
  Vector   38  Occ=0.000000D+00  E= 1.309920D+00
-              MO Center= -4.2D-01,  5.5D-10, -6.8D-15, r^2= 2.0D+00
+              MO Center= -4.2D-01,  5.5D-10, -5.1D-15, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     32     -1.441481  2 O  py                14      1.402134  1 C  d -2       
@@ -1403,7 +1307,7 @@
     35     -0.067299  2 O  py                37     -0.053098  2 O  d -2       
 
  Vector   39  Occ=0.000000D+00  E= 1.395798D+00
-              MO Center= -1.7D-01, -9.9D-12, -5.9D-16, r^2= 2.2D+00
+              MO Center= -1.7D-01, -9.9D-12, -5.1D-16, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      2.125971  1 C  s                 31      1.575112  2 O  px         
@@ -1413,7 +1317,7 @@
     27     -0.912332  2 O  s                 44      0.781794  2 O  d  0       
 
  Vector   40  Occ=0.000000D+00  E= 1.461359D+00
-              MO Center= -4.3D-01, -1.3D-11, -7.0D-16, r^2= 2.0D+00
+              MO Center= -4.3D-01, -1.3D-11, -2.4D-16, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      4.283620  1 C  s                 26     -4.051824  2 O  s          
@@ -1423,7 +1327,7 @@
     16     -0.627415  1 C  d  0              28      0.621148  2 O  px         
 
  Vector   41  Occ=0.000000D+00  E= 2.166181D+00
-              MO Center=  1.2D-01, -2.0D-11, -7.0D-16, r^2= 1.7D+00
+              MO Center=  1.2D-01, -2.0D-11, -1.6D-16, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26      5.923771  2 O  s                  3     -4.838170  1 C  s          
@@ -1433,7 +1337,7 @@
     24     -1.086352  2 O  s                 46      1.083201  2 O  d  2       
 
  Vector   42  Occ=0.000000D+00  E= 2.712722D+00
-              MO Center=  5.0D-01, -4.2D-13, -5.1D-16, r^2= 7.2D-01
+              MO Center=  5.0D-01, -4.2D-13, -3.5D-17, r^2= 7.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     39      1.024168  2 O  d  0              44     -0.615458  2 O  d  0       
@@ -1442,34 +1346,34 @@
     16     -0.043423  1 C  d  0              18     -0.025070  1 C  d  2       
 
  Vector   43  Occ=0.000000D+00  E= 2.712722D+00
-              MO Center=  5.0D-01,  1.9D-14, -2.1D-16, r^2= 7.2D-01
+              MO Center=  5.0D-01,  1.8D-14, -4.8D-18, r^2= 7.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     38      1.182607  2 O  d -1              43     -0.710669  2 O  d -1       
     20      0.210017  1 C  d -1              15     -0.050140  1 C  d -1       
 
  Vector   44  Occ=0.000000D+00  E= 2.833008D+00
-              MO Center=  5.1D-01, -1.0D-13, -1.4D-14, r^2= 9.0D-01
+              MO Center=  5.1D-01, -1.0D-13,  2.4D-15, r^2= 9.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     40      1.227102  2 O  d  1              45     -0.867857  2 O  d  1       
     10      0.603361  1 C  pz                36     -0.492349  2 O  pz         
-    22     -0.470527  1 C  d  1              33     -0.369672  2 O  pz         
+    22     -0.470528  1 C  d  1              33     -0.369672  2 O  pz         
     17      0.232203  1 C  d  1              13      0.186586  1 C  pz         
     30      0.087636  2 O  pz                 7      0.031386  1 C  pz         
 
  Vector   45  Occ=0.000000D+00  E= 2.833008D+00
-              MO Center=  5.1D-01,  3.4D-11,  1.4D-14, r^2= 9.0D-01
+              MO Center=  5.1D-01,  3.4D-11, -2.7D-15, r^2= 9.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     37      1.227102  2 O  d -2              42     -0.867857  2 O  d -2       
      9     -0.603361  1 C  py                35      0.492349  2 O  py         
-    19     -0.470527  1 C  d -2              32      0.369672  2 O  py         
+    19     -0.470528  1 C  d -2              32      0.369672  2 O  py         
     14      0.232203  1 C  d -2              12     -0.186586  1 C  py         
     29     -0.087636  2 O  py                 6     -0.031386  1 C  py         
 
  Vector   46  Occ=0.000000D+00  E= 3.073986D+00
-              MO Center=  4.8D-01, -2.0D-11, -6.1D-16, r^2= 9.4D-01
+              MO Center=  4.8D-01, -2.0D-11, -2.2D-16, r^2= 9.4D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     26      3.308978  2 O  s                  3     -2.544785  1 C  s          
@@ -1484,7 +1388,7 @@
 
 
    alpha      1      2      3      4      5      6      7      8      9     10
-    beta      1      2      3      4      7      5      6      8      9     10
+    beta      1      2      3      4      7      6      5      8      9     10
  overlap   1.000  1.000  1.000  0.955  0.951  0.996  0.996  0.995  0.995  0.977
 
 
@@ -1536,107 +1440,11 @@
 
      2   2 0 0     -3.774261    -13.046840     -8.358275     17.630855
      2   1 1 0      0.000000      0.000000      0.000000      0.000000
-     2   1 0 1      0.000000      0.000000     -0.000000      0.000000
+     2   1 0 1      0.000000      0.000000      0.000000      0.000000
      2   0 2 0     -6.063439     -3.370011     -2.693428      0.000000
-     2   0 1 1     -0.000000      0.000000     -0.000000      0.000000
+     2   0 1 1     -0.000000     -0.000000     -0.000000      0.000000
      2   0 0 2     -6.063439     -3.370011     -2.693428      0.000000
 
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  basis: oldlib  F
-  basis: oldlib  F
-  basis: oldlib  F
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/aug-cc-pvdz                                                                                                                                                                                        
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  read_sphere TRUE & fn/Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/
-  read_sphere TRUE & oldlib F
-  read_sphere TRUE setting spherical T
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/cc-pvdz-ri                                                                                                                                                                                             
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
-  basis: oldlib  T
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
- opened: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries/aug-cc-pvdz-ri_diffuse                                                                                                                                                                                 
                                 NWChem TDDFT Module
                                 -------------------
 
@@ -1708,11 +1516,11 @@
   Iter   NTrls   NConv    DeltaV     DeltaE      Time   
   ----  ------  ------  ---------  ---------  --------- 
     1      5       0     0.66E+00   0.10+100        0.3
-    2     10       0     0.18E+00   0.15E+00        0.3
-    3     20       0     0.94E-01   0.18E-01        0.6
-    4     30       0     0.24E-01   0.29E-02        0.6
+    2     10       0     0.18E+00   0.15E+00        0.4
+    3     20       0     0.94E-01   0.18E-01        0.7
+    4     30       0     0.24E-01   0.29E-02        0.7
     5     40       0     0.25E-02   0.15E-03        0.7
-    6     48       3     0.37E-03   0.25E-05        0.5
+    6     48       3     0.37E-03   0.25E-05        0.6
     7     52       5     0.65E-04   0.46E-07        0.3
   ----  ------  ------  ---------  ---------  --------- 
   Convergence criterion met
@@ -1724,34 +1532,8 @@
   Root   1         a              0.090663132 a.u.                2.4671 eV 
   <S2> =   0.7777
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y -0.00020   Z -0.23376
-     Transition Moments   XX -0.00000  XY  0.00018  XZ  0.20925
-     Transition Moments   YY  0.00000  YZ  0.00000  ZZ  0.00000
-     Dipole Oscillator Strength                    0.0033027069
-     Electric Quadrupole                           0.0000000002
-     Magnetic Dipole                               0.0000000084
-     Total Oscillator Strength                     0.0033027155
-
-          sigma_e =   1.0138 Angstrom
-          sigma_h =   0.8878 Angstrom
-         |d_h->e| =   0.9783 Angstrom
-            d_exc =   1.6747 Angstrom
-            d_CD1 =   1.1043 Angstrom
-            d_CD2 =   0.0275 Angstrom
-            d_CD3 =   2.6530 Angstrom
-     Pearson C.C. =  -0.0176
-
-     Occ.    4 alpha a   ---  Virt.    8 alpha a   -0.08132 X
-     Occ.    4 alpha a   ---  Virt.    8 alpha a   -0.05243 Y
-     Occ.    5 alpha a   ---  Virt.    8 alpha a    0.05610 X
-     Occ.    6 beta  a   ---  Virt.    7 beta  a    0.99960 X
-     Occ.    6 beta  a   ---  Virt.    7 beta  a    0.08082 Y
-  ----------------------------------------------------------------------------
-  Root   2         a              0.090663132 a.u.                2.4671 eV 
-  <S2> =   0.7777
-  ----------------------------------------------------------------------------
-     Transition Moments    X -0.00000   Y  0.23376   Z -0.00020
-     Transition Moments   XX  0.00000  XY -0.20925  XZ  0.00018
+     Transition Moments    X -0.00000   Y  0.01721   Z  0.23312
+     Transition Moments   XX  0.00000  XY -0.01540  XZ -0.20868
      Transition Moments   YY -0.00000  YZ -0.00000  ZZ -0.00000
      Dipole Oscillator Strength                    0.0033027069
      Electric Quadrupole                           0.0000000002
@@ -1767,18 +1549,46 @@
             d_CD3 =   2.6530 Angstrom
      Pearson C.C. =  -0.0176
 
-     Occ.    4 alpha a   ---  Virt.    9 alpha a    0.08132 X
-     Occ.    4 alpha a   ---  Virt.    9 alpha a    0.05243 Y
-     Occ.    5 alpha a   ---  Virt.    9 alpha a   -0.05610 X
-     Occ.    5 beta  a   ---  Virt.    7 beta  a   -0.99960 X
-     Occ.    5 beta  a   ---  Virt.    7 beta  a   -0.08082 Y
+     Occ.    4 alpha a   ---  Virt.    8 alpha a    0.08110 X
+     Occ.    4 alpha a   ---  Virt.    8 alpha a    0.05228 Y
+     Occ.    5 alpha a   ---  Virt.    8 alpha a   -0.05595 X
+     Occ.    5 beta  a   ---  Virt.    7 beta  a   -0.99144 X
+     Occ.    5 beta  a   ---  Virt.    7 beta  a   -0.08016 Y
+     Occ.    6 beta  a   ---  Virt.    7 beta  a   -0.12748 X
+  ----------------------------------------------------------------------------
+  Root   2         a              0.090663132 a.u.                2.4671 eV 
+  <S2> =   0.7777
+  ----------------------------------------------------------------------------
+     Transition Moments    X  0.00000   Y -0.23312   Z  0.01721
+     Transition Moments   XX -0.00000  XY  0.20868  XZ -0.01540
+     Transition Moments   YY  0.00000  YZ -0.00000  ZZ  0.00000
+     Dipole Oscillator Strength                    0.0033027069
+     Electric Quadrupole                           0.0000000002
+     Magnetic Dipole                               0.0000000084
+     Total Oscillator Strength                     0.0033027155
+
+          sigma_e =   1.0138 Angstrom
+          sigma_h =   0.8878 Angstrom
+         |d_h->e| =   0.9783 Angstrom
+            d_exc =   1.6747 Angstrom
+            d_CD1 =   1.1043 Angstrom
+            d_CD2 =   0.0275 Angstrom
+            d_CD3 =   2.6530 Angstrom
+     Pearson C.C. =  -0.0176
+
+     Occ.    4 alpha a   ---  Virt.    9 alpha a   -0.08110 X
+     Occ.    4 alpha a   ---  Virt.    9 alpha a   -0.05228 Y
+     Occ.    5 alpha a   ---  Virt.    9 alpha a    0.05595 X
+     Occ.    5 beta  a   ---  Virt.    7 beta  a   -0.12748 X
+     Occ.    6 beta  a   ---  Virt.    7 beta  a    0.99144 X
+     Occ.    6 beta  a   ---  Virt.    7 beta  a    0.08016 Y
   ----------------------------------------------------------------------------
   Root   3         a              0.184901345 a.u.                5.0314 eV 
   <S2> =   1.3294
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.33124   Y -0.00000   Z -0.00000
-     Transition Moments   XX -0.18072  XY -0.00000  XZ  0.00000
-     Transition Moments   YY -0.05996  YZ -0.00000  ZZ -0.05995
+     Transition Moments    X -0.33124   Y  0.00000   Z -0.00000
+     Transition Moments   XX  0.18072  XY  0.00000  XZ  0.00000
+     Transition Moments   YY  0.05996  YZ -0.00000  ZZ  0.05995
      Dipole Oscillator Strength                    0.0135248533
      Electric Quadrupole                           0.0000000002
      Magnetic Dipole                               0.0000000000
@@ -1793,20 +1603,20 @@
             d_CD3 =   2.8663 Angstrom
      Pearson C.C. =  -0.0533
 
-     Occ.    6 alpha a   ---  Virt.    9 alpha a   -0.37141 X
-     Occ.    6 alpha a   ---  Virt.    9 alpha a   -0.08270 Y
-     Occ.    7 alpha a   ---  Virt.    8 alpha a   -0.37141 X
-     Occ.    7 alpha a   ---  Virt.    8 alpha a   -0.08270 Y
-     Occ.    4 beta  a   ---  Virt.    7 beta  a   -0.82582 X
-     Occ.    5 beta  a   ---  Virt.    9 beta  a    0.17384 X
-     Occ.    6 beta  a   ---  Virt.    8 beta  a    0.17384 X
+     Occ.    6 alpha a   ---  Virt.    9 alpha a    0.37076 X
+     Occ.    6 alpha a   ---  Virt.    9 alpha a    0.08256 Y
+     Occ.    7 alpha a   ---  Virt.    8 alpha a    0.37076 X
+     Occ.    7 alpha a   ---  Virt.    8 alpha a    0.08256 Y
+     Occ.    4 beta  a   ---  Virt.    7 beta  a    0.82582 X
+     Occ.    5 beta  a   ---  Virt.    8 beta  a   -0.17359 X
+     Occ.    6 beta  a   ---  Virt.    9 beta  a   -0.17359 X
   ----------------------------------------------------------------------------
   Root   4         a              0.240839141 a.u.                6.5536 eV 
   <S2> =   2.1881
   ----------------------------------------------------------------------------
-     Transition Moments    X -0.24773   Y -0.00000   Z -0.00000
-     Transition Moments   XX  0.17024  XY  0.00000  XZ  0.00000
-     Transition Moments   YY  0.01197  YZ -0.00000  ZZ  0.01196
+     Transition Moments    X -0.24773   Y -0.00000   Z  0.00000
+     Transition Moments   XX  0.17024  XY  0.00000  XZ -0.00000
+     Transition Moments   YY  0.01197  YZ  0.00000  ZZ  0.01196
      Dipole Oscillator Strength                    0.0098536403
      Electric Quadrupole                           0.0000000006
      Magnetic Dipole                               0.0000000000
@@ -1821,20 +1631,20 @@
             d_CD3 =   3.0203 Angstrom
      Pearson C.C. =  -0.0209
 
-     Occ.    6 alpha a   ---  Virt.    9 alpha a   -0.37575 X
-     Occ.    7 alpha a   ---  Virt.    8 alpha a   -0.37575 X
+     Occ.    6 alpha a   ---  Virt.    9 alpha a   -0.37510 X
+     Occ.    7 alpha a   ---  Virt.    8 alpha a   -0.37510 X
      Occ.    4 beta  a   ---  Virt.    7 beta  a    0.52177 X
-     Occ.    5 beta  a   ---  Virt.    9 beta  a    0.47798 X
-     Occ.    5 beta  a   ---  Virt.    9 beta  a    0.07198 Y
-     Occ.    6 beta  a   ---  Virt.    8 beta  a    0.47798 X
-     Occ.    6 beta  a   ---  Virt.    8 beta  a    0.07198 Y
+     Occ.    5 beta  a   ---  Virt.    8 beta  a    0.47729 X
+     Occ.    5 beta  a   ---  Virt.    8 beta  a    0.07188 Y
+     Occ.    6 beta  a   ---  Virt.    9 beta  a    0.47729 X
+     Occ.    6 beta  a   ---  Virt.    9 beta  a    0.07188 Y
   ----------------------------------------------------------------------------
   Root   5         a              0.251846511 a.u.                6.8531 eV 
   <S2> =   2.6586
   ----------------------------------------------------------------------------
-     Transition Moments    X  0.00000   Y  0.00000   Z -0.00000
-     Transition Moments   XX -0.00000  XY  0.00000  XZ  0.00000
-     Transition Moments   YY -0.00001  YZ  0.04219  ZZ  0.00001
+     Transition Moments    X -0.00000   Y -0.00000   Z -0.00000
+     Transition Moments   XX  0.00000  XY -0.00000  XZ  0.00000
+     Transition Moments   YY  0.00000  YZ  0.04219  ZZ -0.00000
      Dipole Oscillator Strength                    0.0000000000
      Electric Quadrupole                           0.0000000002
      Magnetic Dipole                               0.0000000000
@@ -1849,20 +1659,20 @@
             d_CD3 =   1.5002 Angstrom
      Pearson C.C. =   0.0303
 
-     Occ.    6 alpha a   ---  Virt.    8 alpha a   -0.59423 X
-     Occ.    7 alpha a   ---  Virt.    9 alpha a   -0.59423 X
-     Occ.    5 beta  a   ---  Virt.    8 beta  a    0.38812 X
-     Occ.    6 beta  a   ---  Virt.    9 beta  a    0.38812 X
+     Occ.    6 alpha a   ---  Virt.    8 alpha a   -0.59320 X
+     Occ.    7 alpha a   ---  Virt.    9 alpha a   -0.59320 X
+     Occ.    5 beta  a   ---  Virt.    9 beta  a    0.38755 X
+     Occ.    6 beta  a   ---  Virt.    8 beta  a    0.38755 X
 
               Target root =      1
           Target symmetry = none
       Ground state energy =   -112.836087029456
-        Excitation energy =      0.090663132271
-     Excited state energy =   -112.745423897184
+        Excitation energy =      0.090663132256
+     Excited state energy =   -112.745423897200
 
-  stored tddft:energy   -112.74542389718431     
+  stored tddft:energy   -112.74542389719966     
 
- Task  times  cpu:        3.7s     wall:        3.7s
+ Task  times  cpu:        4.1s     wall:        4.1s
 
 
                                 NWChem Input Module
@@ -1882,7 +1692,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        26	        57
+	maximum number of blocks	        26	        62
 	current total bytes		         0	         0
 	maximum total bytes		    524496	  29849960
 	maximum total K-bytes		       525	     29850
@@ -1943,4 +1753,4 @@ MA usage statistics:
    K. Glaesemann, G. Sandrone, M. Stave, H. Taylor, G. Thomas, J. H. van Lenthe,
                                A. T. Wong, Z. Zhang.
 
- Total times  cpu:        3.7s     wall:        3.7s
+ Total times  cpu:        4.2s     wall:        4.2s

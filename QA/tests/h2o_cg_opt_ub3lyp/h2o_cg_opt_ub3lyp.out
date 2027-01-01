@@ -71,9 +71,9 @@ task dft optimize
 
     hostname        = WF11681
     program         = /Users/edo/nwchem/nwchem_bsedefault/bin/MACX64/nwchem
-    date            = Thu Dec 31 15:36:13 2026
+    date            = Thu Dec 31 16:03:43 2026
 
-    compiled        = Thu_Dec_31_15:32:33_2026
+    compiled        = Thu_Dec_31_16:01:52_2026
     source          = /Users/edo/nwchem/nwchem_bsedefault
     nwchem branch   = 7.3.1
     nwchem revision = v7.2.0-beta1-2082-g8ecd61a2d1
@@ -206,8 +206,6 @@ task dft optimize
 
 
 
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
- open: using filestring /Users/edo/nwchem/nwchem_bsedefault/src/basis/libraries.bse/6-31gs                                                                                                                                                                                             
                       Basis "ao basis" -> "" (spherical)
                       -----
   O (Oxygen)
@@ -496,7 +494,7 @@ task dft optimize
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -506,7 +504,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -537,13 +535,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.971081D+01  Symmetry=a1
-              MO Center= -2.5D-18, -8.5D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.4D-18, -4.2D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994924  1 O  s                  2      0.028650  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.544860D+00  Symmetry=a1
-              MO Center= -4.1D-17,  3.7D-15, -6.9D-02, r^2= 4.5D-01
+              MO Center= -9.5D-17,  1.8D-15, -6.9D-02, r^2= 4.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.518577  1 O  s                  6      0.468700  1 O  s          
@@ -553,7 +551,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.028728  3 H  s          
 
  Vector    3  Occ=1.000000D+00  E=-1.016472D+00  Symmetry=b1
-              MO Center=  3.1D-16,  3.2D-17, -6.0D-02, r^2= 6.4D-01
+              MO Center=  3.1D-16, -4.6D-18, -6.0D-02, r^2= 6.4D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.594961  1 O  px                 7      0.289056  1 O  px         
@@ -562,14 +560,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.040975  3 H  s          
 
  Vector    4  Occ=1.000000D+00  E=-8.844110D-01  Symmetry=b2
-              MO Center= -4.2D-18,  4.1D-14,  9.6D-02, r^2= 4.9D-01
+              MO Center=  8.2D-17,  2.0D-14,  9.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.730166  1 O  py                 8      0.408049  1 O  py         
     11     -0.038776  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.763000D-01  Symmetry=a1
-              MO Center=  1.8D-16, -1.1D-14,  2.1D-01, r^2= 5.6D-01
+              MO Center=  3.8D-16, -5.5D-15,  2.1D-01, r^2= 5.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.630680  1 O  pz                 9      0.351858  1 O  pz         
@@ -579,7 +577,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16     -0.040522  2 H  s                 18     -0.040522  3 H  s          
 
  Vector    6  Occ=0.000000D+00  E=-2.774819D-01  Symmetry=a1
-              MO Center= -7.9D-17, -8.9D-14, -6.0D-01, r^2= 2.2D+00
+              MO Center=  3.4D-16, -4.4D-14, -6.0D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.954039  1 O  s                 16     -0.859364  2 H  s          
@@ -589,7 +587,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090201  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-1.972756D-01  Symmetry=b1
-              MO Center= -8.4D-16, -2.8D-18, -5.4D-01, r^2= 2.2D+00
+              MO Center=  1.4D-17, -1.4D-32, -5.4D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.148866  2 H  s                 18     -1.148866  3 H  s          
@@ -597,7 +595,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.214344  2 H  s                 17     -0.214344  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.837913D-01  Symmetry=b1
-              MO Center=  5.2D-15,  1.8D-17, -1.6D-01, r^2= 1.7D+00
+              MO Center= -6.4D-15, -6.3D-17, -1.6D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.804041  2 H  s                 17     -0.804041  3 H  s          
@@ -606,14 +604,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      3      0.129774  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 4.012085D-01  Symmetry=b2
-              MO Center=  7.0D-18,  1.7D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.0D-17,  8.3D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.080442  1 O  py                 4     -0.896045  1 O  py         
     11     -0.028601  1 O  d -1       
 
  Vector   10  Occ=0.000000D+00  E= 4.314684D-01  Symmetry=a1
-              MO Center= -2.3D-15, -1.6D-12, -9.6D-02, r^2= 1.5D+00
+              MO Center=  6.9D-15, -8.1D-13, -9.6D-02, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.727225  1 O  pz                15      0.624908  2 H  s          
@@ -623,7 +621,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.051385  1 O  s          
 
  Vector   11  Occ=0.000000D+00  E= 5.049319D-01  Symmetry=a1
-              MO Center= -1.2D-15,  5.3D-14,  1.1D-01, r^2= 1.4D+00
+              MO Center= -5.2D-15,  2.6D-14,  1.1D-01, r^2= 1.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.065384  1 O  pz                15      0.589929  2 H  s          
@@ -633,14 +631,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.141298  1 O  s                  1      0.063375  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.419773D-01  Symmetry=b1
-              MO Center= -3.5D-15,  9.4D-19,  5.2D-02, r^2= 1.7D+00
+              MO Center=  2.4D-15,  1.6D-18,  5.2D-02, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.707638  1 O  px                16      1.060858  2 H  s          
     18     -1.060858  3 H  s                  3     -0.934580  1 O  px         
 
  Vector   13  Occ=0.000000D+00  E= 9.183250D-01  Symmetry=a1
-              MO Center=  1.1D-15, -4.9D-14, -2.0D-01, r^2= 1.3D+00
+              MO Center=  1.8D-16, -2.4D-14, -2.0D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.572961  1 O  s                  2     -1.578502  1 O  s          
@@ -650,13 +648,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.171630  3 H  s                  1      0.058778  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.214531D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.2D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.9D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.239474D+00  Symmetry=a1
-              MO Center=  5.0D-17,  2.9D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center=  2.9D-17,  1.6D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.992628  1 O  d  0               6     -0.153757  1 O  s          
@@ -666,13 +664,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.039475  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.252865D+00  Symmetry=b2
-              MO Center=  7.6D-17,  1.9D-15,  1.5D-01, r^2= 6.1D-01
+              MO Center=  1.1D-16,  8.6D-16,  1.5D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.998839  1 O  d -1               8      0.046778  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.802783D+00  Symmetry=a1
-              MO Center= -5.9D-15,  5.5D-15, -1.8D-02, r^2= 8.7D-01
+              MO Center= -5.7D-15,  2.7D-15, -1.8D-02, r^2= 8.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.473907  1 O  s                 14      1.067774  1 O  d  2       
@@ -682,7 +680,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     12      0.117855  1 O  d  0               5      0.053047  1 O  pz         
 
  Vector   18  Occ=0.000000D+00  E= 2.134040D+00  Symmetry=b1
-              MO Center=  7.0D-15,  1.3D-17,  5.9D-02, r^2= 8.9D-01
+              MO Center=  7.1D-15, -3.7D-18,  5.9D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.280412  1 O  d  1              15      0.968524  2 H  s          
@@ -695,13 +693,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.968344D+01  Symmetry=a1
-              MO Center= -2.7D-18, -4.4D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.0D-18,  6.8D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995197  1 O  s                  2      0.027077  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.473711D+00  Symmetry=a1
-              MO Center= -3.4D-17,  1.1D-14, -9.1D-02, r^2= 4.7D-01
+              MO Center= -5.2D-17,  7.9D-15, -9.1D-02, r^2= 4.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.489788  1 O  s                  6      0.468465  1 O  s          
@@ -710,7 +708,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.073879  1 O  pz                14      0.025386  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.947608D-01  Symmetry=b1
-              MO Center=  3.7D-16,  2.9D-17, -7.4D-02, r^2= 6.6D-01
+              MO Center=  3.1D-16, -2.2D-17, -7.4D-02, r^2= 6.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.575900  1 O  px                 7      0.283746  1 O  px         
@@ -719,7 +717,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.047973  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.453311D-01  Symmetry=a1
-              MO Center=  2.4D-17, -6.8D-30,  2.3D-01, r^2= 5.7D-01
+              MO Center=  5.5D-16, -6.8D-15,  2.3D-01, r^2= 5.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.615140  1 O  pz                 9      0.357413  1 O  pz         
@@ -729,14 +727,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.044860  3 H  s                 12     -0.037971  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-6.176953D-01  Symmetry=b2
-              MO Center=  1.9D-18,  1.2D-13,  9.6D-02, r^2= 5.8D-01
+              MO Center=  1.0D-16,  6.4D-14,  9.6D-02, r^2= 5.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.653488  1 O  py                 8      0.496253  1 O  py         
     11     -0.037480  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.668391D-01  Symmetry=a1
-              MO Center=  1.2D-17, -8.0D-15, -6.1D-01, r^2= 2.2D+00
+              MO Center= -1.3D-16, -3.9D-15, -6.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.999839  1 O  s                 16     -0.875959  2 H  s          
@@ -746,7 +744,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.093556  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-1.913356D-01  Symmetry=b1
-              MO Center=  5.1D-16, -1.5D-31, -5.4D-01, r^2= 2.3D+00
+              MO Center=  5.9D-16, -1.6D-32, -5.4D-01, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.160759  2 H  s                 18     -1.160759  3 H  s          
@@ -754,7 +752,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.207440  2 H  s                 17     -0.207440  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.825318D-01  Symmetry=b1
-              MO Center=  5.3D-15,  1.9D-17, -1.5D-01, r^2= 1.8D+00
+              MO Center= -6.0D-15, -6.7D-17, -1.5D-01, r^2= 1.8D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.805450  2 H  s                 17     -0.805450  3 H  s          
@@ -763,7 +761,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      3      0.136338  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 4.476243D-01  Symmetry=a1
-              MO Center= -2.4D-15, -1.6D-12, -8.4D-02, r^2= 1.5D+00
+              MO Center=  6.4D-15, -5.2D-13, -8.4D-02, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.749875  1 O  pz                15      0.623947  2 H  s          
@@ -773,13 +771,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.062329  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 4.970302D-01  Symmetry=b2
-              MO Center=  6.3D-18,  1.5D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.6D-17,  4.9D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.042975  1 O  py                 4      0.953414  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.239084D-01  Symmetry=a1
-              MO Center= -1.8D-15,  6.4D-14,  8.0D-02, r^2= 1.4D+00
+              MO Center= -4.3D-15,  4.7D-14,  8.0D-02, r^2= 1.4D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.065204  1 O  pz                15      0.619736  2 H  s          
@@ -789,14 +787,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      6      0.111784  1 O  s                  1      0.069241  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.568729D-01  Symmetry=b1
-              MO Center= -3.2D-15, -1.6D-18,  5.6D-02, r^2= 1.7D+00
+              MO Center=  1.0D-15, -1.7D-16,  5.6D-02, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.698392  1 O  px                16      1.048458  2 H  s          
     18     -1.048458  3 H  s                  3     -0.944127  1 O  px         
 
  Vector   13  Occ=0.000000D+00  E= 9.597289D-01  Symmetry=a1
-              MO Center= -4.6D-16, -7.6D-14, -2.0D-01, r^2= 1.3D+00
+              MO Center= -8.4D-17, -7.8D-14, -2.0D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.564674  1 O  s                  2     -1.578796  1 O  s          
@@ -806,7 +804,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.184795  3 H  s                 12      0.071150  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.264973D+00  Symmetry=a1
-              MO Center= -1.9D-16,  6.4D-16,  1.8D-01, r^2= 6.2D-01
+              MO Center= -1.7D-16,  1.3D-15,  1.8D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.983925  1 O  d  0               6     -0.316506  1 O  s          
@@ -816,19 +814,19 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.064109  3 H  s          
 
  Vector   15  Occ=0.000000D+00  E= 1.280067D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  2.6D-16,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   16  Occ=0.000000D+00  E= 1.317387D+00  Symmetry=b2
-              MO Center=  7.1D-17,  7.3D-16,  1.5D-01, r^2= 6.1D-01
+              MO Center=  1.0D-16, -1.7D-15,  1.5D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.998989  1 O  d -1               8      0.044522  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.860523D+00  Symmetry=a1
-              MO Center= -5.5D-15,  6.3D-15, -7.5D-03, r^2= 8.4D-01
+              MO Center= -4.9D-15, -1.8D-15, -7.5D-03, r^2= 8.4D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.431192  1 O  s                 14      1.072166  1 O  d  2       
@@ -838,7 +836,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.138776  3 H  s                  5      0.051321  1 O  pz         
 
  Vector   18  Occ=0.000000D+00  E= 2.144623D+00  Symmetry=b1
-              MO Center=  7.1D-15,  1.4D-17,  6.0D-02, r^2= 8.9D-01
+              MO Center=  7.2D-15, -4.0D-18,  6.0D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.281132  1 O  d  1              15      0.965650  2 H  s          
@@ -980,9 +978,9 @@ total DFT gradient
                  ----------------------------------------
                  |  Time  |  1-e(secs)   |  2-e(secs)   |
                  ----------------------------------------
-                 |  CPU   |       0.00   |       0.01   |
+                 |  CPU   |       0.00   |       0.00   |
                  ----------------------------------------
-                 |  WALL  |       0.00   |       0.01   |
+                 |  WALL  |       0.00   |       0.00   |
                  ----------------------------------------
   no constraints, skipping    0.0000000000000000     
 
@@ -1155,7 +1153,7 @@ total DFT gradient
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1165,7 +1163,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -1194,13 +1192,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.970110D+01  Symmetry=a1
-              MO Center= -2.0D-18, -1.2D-16,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.0D-17, -5.9D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994947  1 O  s                  2      0.028327  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.496567D+00  Symmetry=a1
-              MO Center= -6.4D-17,  2.2D-15, -3.8D-02, r^2= 4.7D-01
+              MO Center=  1.7D-17, -6.8D-16, -3.8D-02, r^2= 4.7D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.523924  1 O  s                  6      0.492482  1 O  s          
@@ -1209,7 +1207,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.069506  1 O  pz         
 
  Vector    3  Occ=1.000000D+00  E=-9.802200D-01  Symmetry=b1
-              MO Center=  2.8D-16,  3.3D-17, -5.6D-02, r^2= 7.0D-01
+              MO Center=  2.1D-16, -6.0D-18, -5.6D-02, r^2= 7.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.585544  1 O  px                 7      0.304483  1 O  px         
@@ -1218,14 +1216,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.046359  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.636596D-01  Symmetry=b2
-              MO Center=  3.8D-18,  4.0D-14,  1.0D-01, r^2= 5.0D-01
+              MO Center=  9.4D-17,  2.0D-14,  1.0D-01, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.728208  1 O  py                 8      0.410670  1 O  py         
     11     -0.033193  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.442574D-01  Symmetry=a1
-              MO Center=  7.1D-17, -1.7D-15,  1.9D-01, r^2= 6.0D-01
+              MO Center=  7.9D-17, -7.8D-16,  1.9D-01, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.634568  1 O  pz                 9      0.368677  1 O  pz         
@@ -1235,7 +1233,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.048710  3 H  s                 12     -0.038196  1 O  d  0       
 
  Vector    6  Occ=0.000000D+00  E=-3.049030D-01  Symmetry=a1
-              MO Center=  2.2D-16, -3.3D-14, -5.4D-01, r^2= 2.2D+00
+              MO Center= -1.8D-16,  2.1D-14, -5.4D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.831921  1 O  s                 16     -0.784842  2 H  s          
@@ -1245,7 +1243,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.089920  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.272069D-01  Symmetry=b1
-              MO Center=  1.5D-16, -2.4D-18, -5.1D-01, r^2= 2.2D+00
+              MO Center=  2.4D-16, -1.7D-18, -5.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.993375  2 H  s                 18     -0.993375  3 H  s          
@@ -1253,7 +1251,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.229704  2 H  s                 17     -0.229704  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.744820D-01  Symmetry=a1
-              MO Center= -9.0D-15, -1.2D-12, -3.8D-01, r^2= 1.7D+00
+              MO Center=  1.2D-15, -6.1D-13, -3.8D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.762568  2 H  s                 17      0.762568  3 H  s          
@@ -1263,7 +1261,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.123489  1 O  s          
 
  Vector    9  Occ=0.000000D+00  E= 3.899802D-01  Symmetry=b1
-              MO Center=  8.5D-15,  1.3D-17, -3.0D-01, r^2= 2.1D+00
+              MO Center= -4.1D-15, -4.7D-17, -3.0D-01, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.915235  2 H  s                 18     -0.915235  3 H  s          
@@ -1272,14 +1270,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7     -0.066409  1 O  px         
 
  Vector   10  Occ=0.000000D+00  E= 4.127050D-01  Symmetry=b2
-              MO Center=  8.9D-18,  1.6D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.2D-17,  7.5D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.079660  1 O  py                 4     -0.897641  1 O  py         
     11     -0.025886  1 O  d -1       
 
  Vector   11  Occ=0.000000D+00  E= 5.026921D-01  Symmetry=a1
-              MO Center=  2.1D-15, -3.5D-13,  3.2D-01, r^2= 1.2D+00
+              MO Center= -6.5D-16, -1.7D-13,  3.2D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.132684  1 O  pz                 5     -0.777945  1 O  pz         
@@ -1289,7 +1287,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16     -0.045458  2 H  s                 18     -0.045458  3 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.449964D-01  Symmetry=b1
-              MO Center= -4.3D-15,  2.4D-30,  1.8D-01, r^2= 1.6D+00
+              MO Center=  9.9D-16, -9.5D-31,  1.8D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.688646  1 O  px                 3     -0.906498  1 O  px         
@@ -1298,7 +1296,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13     -0.095679  1 O  d  1       
 
  Vector   13  Occ=0.000000D+00  E= 9.024555D-01  Symmetry=a1
-              MO Center=  3.0D-16, -2.6D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  3.9D-16, -1.4D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.391490  1 O  s                  2     -1.568575  1 O  s          
@@ -1308,13 +1306,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.154276  3 H  s                  1      0.064684  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.238105D+00  Symmetry=a2
-              MO Center= -7.9D-17, -5.9D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  5.9D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.278225D+00  Symmetry=a1
-              MO Center=  2.5D-16, -3.0D-15,  1.6D-01, r^2= 6.1D-01
+              MO Center=  2.5D-16, -1.4D-15,  1.6D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.996815  1 O  d  0               6     -0.088838  1 O  s          
@@ -1323,13 +1321,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17      0.027260  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.282162D+00  Symmetry=b2
-              MO Center=  6.7D-17, -9.7D-16,  1.5D-01, r^2= 6.1D-01
+              MO Center=  9.7D-17, -6.1D-16,  1.5D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999114  1 O  d -1               8      0.041617  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.729988D+00  Symmetry=a1
-              MO Center= -7.3D-15,  1.3D-14,  8.3D-03, r^2= 8.5D-01
+              MO Center= -7.1D-15,  6.5D-15,  8.3D-03, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.125708  1 O  s                 14      1.055062  1 O  d  2       
@@ -1339,7 +1337,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.058936  3 H  s          
 
  Vector   18  Occ=0.000000D+00  E= 2.008088D+00  Symmetry=b1
-              MO Center=  8.8D-15,  1.6D-17,  2.7D-02, r^2= 8.9D-01
+              MO Center=  8.5D-15, -4.7D-18,  2.7D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.186452  1 O  d  1              15      0.840699  2 H  s          
@@ -1352,13 +1350,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.967357D+01  Symmetry=a1
-              MO Center= -2.2D-18, -7.6D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.9D-18,  6.1D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995223  1 O  s                  2      0.026768  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.423019D+00  Symmetry=a1
-              MO Center=  1.3D-18,  1.4D-32, -5.8D-02, r^2= 4.9D-01
+              MO Center= -4.6D-17,  6.6D-15, -5.8D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.494893  1 O  s                  6      0.494869  1 O  s          
@@ -1367,7 +1365,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.072913  1 O  pz                14      0.027331  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.590989D-01  Symmetry=b1
-              MO Center=  3.0D-16,  3.0D-17, -7.2D-02, r^2= 7.3D-01
+              MO Center=  3.2D-16, -2.4D-17, -7.2D-02, r^2= 7.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.563840  1 O  px                 7      0.298466  1 O  px         
@@ -1376,7 +1374,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.044945  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.142526D-01  Symmetry=a1
-              MO Center=  5.7D-17, -4.7D-17,  2.0D-01, r^2= 6.1D-01
+              MO Center=  7.7D-17, -1.7D-16,  2.0D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.617538  1 O  pz                 9      0.373889  1 O  pz         
@@ -1386,14 +1384,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.055233  3 H  s                 12     -0.032373  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-5.974463D-01  Symmetry=b2
-              MO Center=  1.0D-17,  1.2D-13,  1.0D-01, r^2= 5.9D-01
+              MO Center=  1.2D-16,  5.7D-14,  1.0D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.650704  1 O  py                 8      0.499533  1 O  py         
     11     -0.031866  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.941687D-01  Symmetry=a1
-              MO Center=  4.1D-16,  3.6D-14, -5.5D-01, r^2= 2.2D+00
+              MO Center=  1.3D-17, -3.5D-15, -5.5D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.877417  1 O  s                 16     -0.799651  2 H  s          
@@ -1403,7 +1401,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.093962  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.207377D-01  Symmetry=b1
-              MO Center=  2.0D-16,  1.1D-18, -5.0D-01, r^2= 2.2D+00
+              MO Center=  5.2D-16, -2.4D-18, -5.0D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.003215  2 H  s                 18     -1.003215  3 H  s          
@@ -1411,7 +1409,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.222971  2 H  s                 17     -0.222971  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.842329D-01  Symmetry=a1
-              MO Center= -9.3D-15, -1.2D-12, -3.9D-01, r^2= 1.7D+00
+              MO Center=  1.4D-16, -5.1D-13, -3.9D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.777512  2 H  s                 17      0.777512  3 H  s          
@@ -1421,7 +1419,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.141905  1 O  s                 12     -0.031330  1 O  d  0       
 
  Vector    9  Occ=0.000000D+00  E= 3.876230D-01  Symmetry=b1
-              MO Center=  8.0D-15,  1.3D-17, -2.9D-01, r^2= 2.1D+00
+              MO Center= -3.5D-15, -5.1D-17, -2.9D-01, r^2= 2.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      0.908205  2 H  s                 18     -0.908205  3 H  s          
@@ -1430,13 +1428,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7     -0.083173  1 O  px         
 
  Vector   10  Occ=0.000000D+00  E= 5.091057D-01  Symmetry=b2
-              MO Center=  7.4D-18,  1.4D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.7D-17,  5.1D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.041593  1 O  py                 4      0.955316  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.195168D-01  Symmetry=a1
-              MO Center=  2.2D-15, -3.5D-13,  3.1D-01, r^2= 1.2D+00
+              MO Center=  6.1D-16,  2.9D-14,  3.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.139552  1 O  pz                 5     -0.789627  1 O  pz         
@@ -1446,7 +1444,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.051048  1 O  s                 16     -0.034711  2 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.603320D-01  Symmetry=b1
-              MO Center= -3.9D-15,  2.2D-30,  1.8D-01, r^2= 1.5D+00
+              MO Center= -1.7D-16, -1.9D-30,  1.8D-01, r^2= 1.5D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.679115  1 O  px                 3     -0.917074  1 O  px         
@@ -1455,7 +1453,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13     -0.095349  1 O  d  1       
 
  Vector   13  Occ=0.000000D+00  E= 9.432153D-01  Symmetry=a1
-              MO Center=  2.1D-16, -5.3D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  1.2D-16, -8.3D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.381848  1 O  s                  2     -1.571996  1 O  s          
@@ -1465,13 +1463,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.160822  3 H  s                 12      0.077059  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.304221D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  8.2D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.311005D+00  Symmetry=a1
-              MO Center=  5.6D-17, -3.7D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center=  6.1D-17, -2.3D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.993477  1 O  d  0               6     -0.239625  1 O  s          
@@ -1480,13 +1478,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.038741  2 H  s                 18      0.038741  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.347257D+00  Symmetry=b2
-              MO Center=  6.2D-17, -1.3D-15,  1.4D-01, r^2= 6.1D-01
+              MO Center=  9.0D-17, -2.1D-15,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999226  1 O  d -1               8      0.039960  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.787043D+00  Symmetry=a1
-              MO Center= -6.7D-15,  1.2D-14,  1.4D-02, r^2= 8.2D-01
+              MO Center= -6.6D-15,  5.9D-16,  1.4D-02, r^2= 8.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.091445  1 O  s                 14      1.061896  1 O  d  2       
@@ -1496,7 +1494,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.058872  3 H  s                 12      0.044052  1 O  d  0       
 
  Vector   18  Occ=0.000000D+00  E= 2.018345D+00  Symmetry=b1
-              MO Center=  9.0D-15,  1.6D-17,  2.8D-02, r^2= 8.9D-01
+              MO Center=  8.5D-15, -5.1D-18,  2.8D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.187253  1 O  d  1              15      0.837388  2 H  s          
@@ -1705,7 +1703,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -1715,7 +1713,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -1728,10 +1726,10 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
          Total DFT energy =      -75.957262790611
-      One electron energy =     -117.249739224383
-           Coulomb energy =       41.551108405242
+      One electron energy =     -117.249739224387
+           Coulomb energy =       41.551108405244
     Exchange-Corr. energy =       -8.933674449683
- Nuclear repulsion energy =        8.675042478212
+ Nuclear repulsion energy =        8.675042478215
 
  Numeric. integr. density =        8.999999635955
 
@@ -1743,13 +1741,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.970391D+01  Symmetry=a1
-              MO Center= -2.1D-18, -1.1D-16,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.0D-17, -5.5D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994942  1 O  s                  2      0.028417  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.508993D+00  Symmetry=a1
-              MO Center= -5.0D-17,  2.8D-15, -4.6D-02, r^2= 4.6D-01
+              MO Center=  5.4D-18, -3.5D-16, -4.6D-02, r^2= 4.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.522444  1 O  s                  6      0.487180  1 O  s          
@@ -1759,7 +1757,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.025744  3 H  s          
 
  Vector    3  Occ=1.000000D+00  E=-9.900898D-01  Symmetry=b1
-              MO Center=  2.7D-16,  3.3D-17, -5.7D-02, r^2= 6.8D-01
+              MO Center=  2.3D-16, -5.6D-18, -5.7D-02, r^2= 6.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.588025  1 O  px                 7      0.300279  1 O  px         
@@ -1768,14 +1766,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.047285  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.692703D-01  Symmetry=b2
-              MO Center=  1.7D-18,  4.0D-14,  1.0D-01, r^2= 5.0D-01
+              MO Center=  9.1D-17,  2.0D-14,  1.0D-01, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.728669  1 O  py                 8      0.410051  1 O  py         
     11     -0.034637  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.529055D-01  Symmetry=a1
-              MO Center=  5.7D-17, -1.9D-15,  1.9D-01, r^2= 5.9D-01
+              MO Center=  5.2D-17, -8.9D-16,  1.9D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.633510  1 O  pz                 9      0.364461  1 O  pz         
@@ -1785,7 +1783,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.046340  3 H  s                 12     -0.039899  1 O  d  0       
 
  Vector    6  Occ=0.000000D+00  E=-2.969564D-01  Symmetry=a1
-              MO Center= -7.1D-17, -1.3D-14, -5.6D-01, r^2= 2.2D+00
+              MO Center= -4.0D-18, -6.4D-15, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.865883  1 O  s                 16     -0.805675  2 H  s          
@@ -1795,7 +1793,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090217  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.192096D-01  Symmetry=b1
-              MO Center=  2.4D-16, -2.3D-19, -5.2D-01, r^2= 2.2D+00
+              MO Center= -2.0D-16, -1.2D-18, -5.2D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.031920  2 H  s                 18     -1.031920  3 H  s          
@@ -1803,7 +1801,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.226017  2 H  s                 17     -0.226017  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.883337D-01  Symmetry=b1
-              MO Center=  8.1D-15,  1.4D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.3D-15, -5.1D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.876046  2 H  s                 18      0.876046  3 H  s          
@@ -1812,7 +1810,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.150552  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 3.889674D-01  Symmetry=a1
-              MO Center= -8.1D-15, -1.3D-12, -3.4D-01, r^2= 1.7D+00
+              MO Center=  1.9D-15, -6.4D-13, -3.4D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.750516  2 H  s                 17      0.750516  3 H  s          
@@ -1822,14 +1820,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.120517  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 4.094547D-01  Symmetry=b2
-              MO Center=  8.3D-18,  1.6D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.1D-17,  7.8D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.079837  1 O  py                 4     -0.897266  1 O  py         
     11     -0.026713  1 O  d -1       
 
  Vector   11  Occ=0.000000D+00  E= 5.014496D-01  Symmetry=a1
-              MO Center=  1.7D-15, -2.8D-13,  3.0D-01, r^2= 1.2D+00
+              MO Center= -1.3D-15, -1.4D-13,  3.0D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.134100  1 O  pz                 5     -0.747645  1 O  pz         
@@ -1839,7 +1837,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.063284  3 H  s                  1      0.051644  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.422980D-01  Symmetry=b1
-              MO Center= -3.9D-15,  1.6D-20,  1.5D-01, r^2= 1.6D+00
+              MO Center=  1.2D-15,  5.0D-18,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.698658  1 O  px                 3     -0.915029  1 O  px         
@@ -1848,7 +1846,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.066535  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.071959D-01  Symmetry=a1
-              MO Center=  7.2D-16, -3.1D-14, -1.9D-01, r^2= 1.3D+00
+              MO Center=  4.9D-16, -1.6D-14, -1.9D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.437787  1 O  s                  2     -1.570603  1 O  s          
@@ -1858,13 +1856,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.159175  3 H  s                  1      0.063013  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.231553D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.2D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  5.7D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.268131D+00  Symmetry=a1
-              MO Center=  2.0D-16, -1.2D-15,  1.7D-01, r^2= 6.1D-01
+              MO Center=  2.0D-16, -4.7D-16,  1.7D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.997103  1 O  d  0               6     -0.105970  1 O  s          
@@ -1873,13 +1871,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.026674  2 H  s                 18      0.026674  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.274345D+00  Symmetry=b2
-              MO Center=  6.9D-17, -2.3D-16,  1.5D-01, r^2= 6.1D-01
+              MO Center=  1.0D-16, -1.9D-16,  1.5D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999043  1 O  d -1               8      0.043090  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.747871D+00  Symmetry=a1
-              MO Center= -7.1D-15,  1.2D-14,  1.3D-03, r^2= 8.5D-01
+              MO Center= -6.8D-15,  5.9D-15,  1.3D-03, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.214271  1 O  s                 14      1.059777  1 O  d  2       
@@ -1889,7 +1887,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.079799  3 H  s          
 
  Vector   18  Occ=0.000000D+00  E= 2.043806D+00  Symmetry=b1
-              MO Center=  8.3D-15,  1.5D-17,  3.5D-02, r^2= 8.9D-01
+              MO Center=  8.3D-15, -4.5D-18,  3.5D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.210788  1 O  d  1              15      0.873978  2 H  s          
@@ -1902,13 +1900,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.967643D+01  Symmetry=a1
-              MO Center= -2.3D-18, -6.8D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.7D-18,  6.2D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995217  1 O  s                  2      0.026854  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.436100D+00  Symmetry=a1
-              MO Center= -2.0D-17,  4.9D-16, -6.6D-02, r^2= 4.9D-01
+              MO Center= -5.9D-17,  7.1D-15, -6.6D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.493473  1 O  s                  6      0.488840  1 O  s          
@@ -1917,7 +1915,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.073709  1 O  pz                14      0.026917  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.688259D-01  Symmetry=b1
-              MO Center=  3.1D-16,  3.0D-17, -7.3D-02, r^2= 7.1D-01
+              MO Center=  6.6D-17,  3.5D-19, -7.3D-02, r^2= 7.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.567086  1 O  px                 7      0.294476  1 O  px         
@@ -1926,7 +1924,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.045748  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.226826D-01  Symmetry=a1
-              MO Center=  1.3D-17, -9.2D-17,  2.1D-01, r^2= 6.0D-01
+              MO Center=  2.7D-18,  3.0D-17,  2.1D-01, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.616944  1 O  pz                 9      0.369777  1 O  pz         
@@ -1936,14 +1934,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.052206  3 H  s                 12     -0.033891  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-6.029387D-01  Symmetry=b2
-              MO Center=  8.1D-18,  1.2D-13,  1.0D-01, r^2= 5.9D-01
+              MO Center=  1.1D-16,  5.7D-14,  1.0D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.651393  1 O  py                 8      0.498723  1 O  py         
     11     -0.033322  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.861496D-01  Symmetry=a1
-              MO Center= -9.1D-17, -9.4D-15, -5.6D-01, r^2= 2.2D+00
+              MO Center=  2.6D-16, -1.1D-14, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.911687  1 O  s                 16     -0.821207  2 H  s          
@@ -1953,7 +1951,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.094081  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.128667D-01  Symmetry=b1
-              MO Center= -4.5D-16,  7.9D-19, -5.1D-01, r^2= 2.2D+00
+              MO Center= -4.3D-16,  2.3D-32, -5.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.042363  2 H  s                 18     -1.042363  3 H  s          
@@ -1961,7 +1959,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.219231  2 H  s                 17     -0.219231  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.862565D-01  Symmetry=b1
-              MO Center=  7.4D-15,  1.5D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.3D-15, -5.5D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.870361  2 H  s                 18      0.870361  3 H  s          
@@ -1970,7 +1968,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.163669  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 4.006262D-01  Symmetry=a1
-              MO Center= -8.0D-15, -1.3D-12, -3.5D-01, r^2= 1.6D+00
+              MO Center=  1.4D-15, -5.2D-13, -3.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.765234  2 H  s                 17      0.765234  3 H  s          
@@ -1980,13 +1978,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.139187  1 O  s                  1      0.030640  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 5.057105D-01  Symmetry=b2
-              MO Center=  7.0D-18,  1.5D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.7D-17,  5.2D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.041930  1 O  py                 4      0.954847  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.184277D-01  Symmetry=a1
-              MO Center= -7.3D-16, -2.9D-13,  2.9D-01, r^2= 1.2D+00
+              MO Center=  4.0D-17,  3.9D-14,  2.9D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.141699  1 O  pz                 5     -0.757339  1 O  pz         
@@ -1996,7 +1994,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16     -0.054415  2 H  s                 18     -0.054415  3 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.575397D-01  Symmetry=b1
-              MO Center= -1.4D-15,  2.8D-30,  1.5D-01, r^2= 1.6D+00
+              MO Center=  3.6D-16, -1.8D-30,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.688800  1 O  px                 3     -0.925189  1 O  px         
@@ -2005,7 +2003,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.062654  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.481162D-01  Symmetry=a1
-              MO Center=  8.1D-16, -5.8D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  1.1D-15, -8.2D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.428435  1 O  s                  2     -1.573349  1 O  s          
@@ -2015,13 +2013,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.167199  3 H  s                 12      0.076390  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.297509D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.0D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.298912D+00  Symmetry=a1
-              MO Center= -1.5D-18, -2.3D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center= -1.1D-18, -1.3D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.991795  1 O  d  0               6     -0.260640  1 O  s          
@@ -2031,13 +2029,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18      0.045412  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.339289D+00  Symmetry=b2
-              MO Center=  6.4D-17,  2.6D-16,  1.5D-01, r^2= 6.1D-01
+              MO Center=  9.3D-17, -2.0D-15,  1.5D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999165  1 O  d -1               8      0.041286  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.805360D+00  Symmetry=a1
-              MO Center= -6.5D-15,  1.1D-14,  8.7D-03, r^2= 8.3D-01
+              MO Center= -6.2D-15,  1.4D-16,  8.7D-03, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.177516  1 O  s                 14      1.065486  1 O  d  2       
@@ -2047,7 +2045,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.079075  3 H  s                 12      0.073896  1 O  d  0       
 
  Vector   18  Occ=0.000000D+00  E= 2.054144D+00  Symmetry=b1
-              MO Center=  8.3D-15,  1.5D-17,  3.6D-02, r^2= 8.9D-01
+              MO Center=  8.0D-15, -4.8D-18,  3.6D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.211564  1 O  d  1              15      0.870800  2 H  s          
@@ -2174,7 +2172,7 @@ DFT CD+XC gradient
 total DFT gradient
      0.000000     0.000000     0.001509
      0.000807     0.000000    -0.000754
-    -0.000807     0.000000    -0.000754
+    -0.000807    -0.000000    -0.000754
 
 
 
@@ -2184,7 +2182,7 @@ total DFT gradient
                  x          y          z           x          y          z
    1 O       0.000000   0.000000   0.226383    0.000000   0.000000   0.001509
    2 H      -1.557594   0.000000  -0.888092    0.000807   0.000000  -0.000754
-   3 H       1.557594   0.000000  -0.888092   -0.000807   0.000000  -0.000754
+   3 H       1.557594   0.000000  -0.888092   -0.000807  -0.000000  -0.000754
 
                  ----------------------------------------
                  |  Time  |  1-e(secs)   |  2-e(secs)   |
@@ -2363,7 +2361,7 @@ total DFT gradient
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2373,7 +2371,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -2383,7 +2381,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                  3      -75.9572769400  2.57D-04  8.81D-05      0.4
 
 
-         Total DFT energy =      -75.957276940030
+         Total DFT energy =      -75.957276940031
       One electron energy =     -117.248876141041
            Coulomb energy =       41.552182716786
     Exchange-Corr. energy =       -8.933683168415
@@ -2399,13 +2397,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.970350D+01  Symmetry=a1
-              MO Center= -2.1D-18, -1.1D-16,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.0D-17, -5.6D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994942  1 O  s                  2      0.028414  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.508422D+00  Symmetry=a1
-              MO Center= -6.2D-17,  2.8D-15, -4.7D-02, r^2= 4.6D-01
+              MO Center=  1.2D-18, -3.6D-16, -4.7D-02, r^2= 4.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.522627  1 O  s                  6      0.487451  1 O  s          
@@ -2415,7 +2413,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.025719  3 H  s          
 
  Vector    3  Occ=1.000000D+00  E=-9.909561D-01  Symmetry=b1
-              MO Center=  2.8D-16,  3.3D-17, -5.9D-02, r^2= 6.8D-01
+              MO Center=  2.4D-16, -5.5D-18, -5.9D-02, r^2= 6.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.587572  1 O  px                 7      0.300067  1 O  px         
@@ -2424,14 +2422,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.047053  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.690093D-01  Symmetry=b2
-              MO Center=  2.0D-18,  4.0D-14,  9.7D-02, r^2= 5.0D-01
+              MO Center=  9.1D-17,  2.0D-14,  9.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.728604  1 O  py                 8      0.410138  1 O  py         
     11     -0.034436  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.516460D-01  Symmetry=a1
-              MO Center=  6.1D-17, -1.8D-15,  1.9D-01, r^2= 5.9D-01
+              MO Center=  5.3D-17, -8.7D-16,  1.9D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.634382  1 O  pz                 9      0.365480  1 O  pz         
@@ -2441,7 +2439,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.046180  3 H  s                 12     -0.039650  1 O  d  0       
 
  Vector    6  Occ=0.000000D+00  E=-2.970230D-01  Symmetry=a1
-              MO Center= -1.1D-16, -1.1D-14, -5.6D-01, r^2= 2.2D+00
+              MO Center= -1.2D-16,  6.5D-16, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.866609  1 O  s                 16     -0.805517  2 H  s          
@@ -2451,7 +2449,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090443  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.186966D-01  Symmetry=b1
-              MO Center= -2.1D-17,  1.2D-20, -5.1D-01, r^2= 2.2D+00
+              MO Center= -3.0D-16, -1.2D-18, -5.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.032015  2 H  s                 18     -1.032015  3 H  s          
@@ -2459,7 +2457,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.224809  2 H  s                 17     -0.224809  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.870678D-01  Symmetry=a1
-              MO Center= -8.2D-15, -1.3D-12, -3.5D-01, r^2= 1.7D+00
+              MO Center=  1.8D-15, -6.3D-13, -3.5D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.755419  2 H  s                 17      0.755419  3 H  s          
@@ -2469,7 +2467,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.120815  1 O  s                  1      0.025243  1 O  s          
 
  Vector    9  Occ=0.000000D+00  E= 3.904513D-01  Symmetry=b1
-              MO Center=  8.1D-15,  1.4D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.1D-15, -5.1D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.875236  2 H  s                 18      0.875236  3 H  s          
@@ -2478,14 +2476,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.145310  1 O  px         
 
  Vector   10  Occ=0.000000D+00  E= 4.096086D-01  Symmetry=b2
-              MO Center=  8.5D-18,  1.6D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.2D-17,  7.7D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.079817  1 O  py                 4     -0.897318  1 O  py         
     11     -0.026482  1 O  d -1       
 
  Vector   11  Occ=0.000000D+00  E= 5.000412D-01  Symmetry=a1
-              MO Center=  1.9D-15, -2.9D-13,  3.0D-01, r^2= 1.2D+00
+              MO Center= -1.1D-15, -1.4D-13,  3.0D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.137723  1 O  pz                 5     -0.756729  1 O  pz         
@@ -2495,7 +2493,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.053419  3 H  s                  1      0.050720  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.432870D-01  Symmetry=b1
-              MO Center= -4.1D-15,  1.8D-19,  1.5D-01, r^2= 1.6D+00
+              MO Center=  1.1D-15, -9.5D-31,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.703323  1 O  px                 3     -0.914107  1 O  px         
@@ -2504,7 +2502,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.071604  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.064047D-01  Symmetry=a1
-              MO Center=  7.3D-16, -3.3D-14, -1.9D-01, r^2= 1.3D+00
+              MO Center=  3.7D-16, -1.7D-14, -1.9D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.439844  1 O  s                  2     -1.573482  1 O  s          
@@ -2514,13 +2512,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.154032  3 H  s                  1      0.063412  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.231077D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.2D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.2D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.269362D+00  Symmetry=a1
-              MO Center=  2.2D-16, -1.9D-15,  1.6D-01, r^2= 6.1D-01
+              MO Center=  2.2D-16, -8.6D-16,  1.6D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.997014  1 O  d  0               6     -0.103482  1 O  s          
@@ -2529,13 +2527,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.026019  2 H  s                 18      0.026019  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.275100D+00  Symmetry=b2
-              MO Center=  6.9D-17, -4.2D-16,  1.4D-01, r^2= 6.1D-01
+              MO Center=  1.0D-16, -3.0D-16,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999056  1 O  d -1               8      0.042760  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.749602D+00  Symmetry=a1
-              MO Center= -7.0D-15,  1.2D-14,  4.9D-04, r^2= 8.5D-01
+              MO Center= -7.0D-15,  5.8D-15,  4.9D-04, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.207115  1 O  s                 14      1.062141  1 O  d  2       
@@ -2545,7 +2543,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.077384  3 H  s          
 
  Vector   18  Occ=0.000000D+00  E= 2.042951D+00  Symmetry=b1
-              MO Center=  8.4D-15,  1.5D-17,  3.2D-02, r^2= 8.9D-01
+              MO Center=  8.1D-15, -4.6D-18,  3.2D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.209491  1 O  d  1              15      0.875183  2 H  s          
@@ -2558,13 +2556,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.967602D+01  Symmetry=a1
-              MO Center= -2.3D-18, -7.0D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.7D-18,  6.3D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995216  1 O  s                  2      0.026852  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.435496D+00  Symmetry=a1
-              MO Center= -1.9D-17,  4.8D-16, -6.8D-02, r^2= 4.9D-01
+              MO Center= -6.2D-17,  7.1D-15, -6.8D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.493694  1 O  s                  6      0.489167  1 O  s          
@@ -2573,7 +2571,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.073188  1 O  pz                14      0.027107  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.697311D-01  Symmetry=b1
-              MO Center=  7.6D-18, -1.9D-20, -7.5D-02, r^2= 7.1D-01
+              MO Center=  4.7D-17,  3.9D-19, -7.5D-02, r^2= 7.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.566659  1 O  px                 7      0.294229  1 O  px         
@@ -2582,7 +2580,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.045517  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.214373D-01  Symmetry=a1
-              MO Center= -5.3D-18, -8.2D-17,  2.1D-01, r^2= 6.0D-01
+              MO Center=  8.6D-18,  2.8D-17,  2.1D-01, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.617860  1 O  pz                 9      0.370891  1 O  pz         
@@ -2592,14 +2590,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.052040  3 H  s                 12     -0.033693  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-6.026984D-01  Symmetry=b2
-              MO Center=  8.4D-18,  1.2D-13,  9.7D-02, r^2= 5.9D-01
+              MO Center=  1.1D-16,  5.7D-14,  9.7D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.651312  1 O  py                 8      0.498820  1 O  py         
     11     -0.033106  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.862169D-01  Symmetry=a1
-              MO Center=  1.5D-17, -7.8D-15, -5.6D-01, r^2= 2.2D+00
+              MO Center= -1.1D-16, -3.7D-15, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.912492  1 O  s                 16     -0.821033  2 H  s          
@@ -2609,7 +2607,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.094331  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.123351D-01  Symmetry=b1
-              MO Center= -1.4D-16, -6.1D-21, -5.1D-01, r^2= 2.3D+00
+              MO Center=  1.2D-16,  2.2D-20, -5.1D-01, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.042535  2 H  s                 18     -1.042535  3 H  s          
@@ -2617,7 +2615,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.217977  2 H  s                 17     -0.217977  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.884192D-01  Symmetry=b1
-              MO Center=  7.8D-15,  1.5D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.2D-15, -5.5D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.869085  2 H  s                 18      0.869085  3 H  s          
@@ -2626,7 +2624,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.159227  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 3.985718D-01  Symmetry=a1
-              MO Center= -8.4D-15, -1.2D-12, -3.6D-01, r^2= 1.6D+00
+              MO Center=  1.1D-15, -5.2D-13, -3.6D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.770157  2 H  s                 17      0.770157  3 H  s          
@@ -2636,13 +2634,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.139500  1 O  s                  1      0.031079  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 5.058793D-01  Symmetry=b2
-              MO Center=  7.1D-18,  1.5D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.7D-17,  5.1D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.041896  1 O  py                 4      0.954902  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.169415D-01  Symmetry=a1
-              MO Center= -4.1D-16, -3.0D-13,  2.9D-01, r^2= 1.2D+00
+              MO Center=  2.8D-16,  3.7D-14,  2.9D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.144809  1 O  pz                 5     -0.766579  1 O  pz         
@@ -2652,7 +2650,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.053689  1 O  s                 16     -0.044580  2 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.585158D-01  Symmetry=b1
-              MO Center= -1.4D-15,  1.4D-19,  1.5D-01, r^2= 1.6D+00
+              MO Center=  3.6D-16, -6.2D-19,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.693438  1 O  px                 3     -0.924325  1 O  px         
@@ -2661,7 +2659,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.067425  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.471693D-01  Symmetry=a1
-              MO Center= -1.2D-16, -6.0D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  8.3D-16, -8.0D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.429838  1 O  s                  2     -1.576189  1 O  s          
@@ -2671,13 +2669,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.161579  3 H  s                 12      0.078068  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.297026D+00  Symmetry=a2
-              MO Center= -7.9D-17, -3.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.0D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.301020D+00  Symmetry=a1
-              MO Center=  4.2D-18, -3.3D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center=  2.0D-17, -1.9D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.992441  1 O  d  0               6     -0.258439  1 O  s          
@@ -2687,13 +2685,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.034067  1 O  d  2       
 
  Vector   16  Occ=0.000000D+00  E= 1.340051D+00  Symmetry=b2
-              MO Center=  6.4D-17,  7.5D-17,  1.4D-01, r^2= 6.1D-01
+              MO Center=  9.3D-17, -2.0D-15,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999177  1 O  d -1               8      0.040961  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.806551D+00  Symmetry=a1
-              MO Center= -6.7D-15,  1.1D-14,  7.5D-03, r^2= 8.3D-01
+              MO Center= -6.1D-15,  3.5D-16,  7.5D-03, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.171355  1 O  s                 14      1.068347  1 O  d  2       
@@ -2703,7 +2701,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.076837  3 H  s                 12      0.060326  1 O  d  0       
 
  Vector   18  Occ=0.000000D+00  E= 2.053300D+00  Symmetry=b1
-              MO Center=  8.4D-15,  1.5D-17,  3.2D-02, r^2= 8.9D-01
+              MO Center=  8.0D-15, -4.9D-18,  3.2D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.210270  1 O  d  1              15      0.872001  2 H  s          
@@ -2745,13 +2743,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
       H                  1.007825
 
 
- Effective nuclear repulsion energy (a.u.)       8.6727326249
+ Effective nuclear repulsion energy (a.u.)       8.6727326248
 
             Nuclear Dipole moment (a.u.) 
             ----------------------------
         X                 Y               Z
  ---------------- ---------------- ----------------
-     0.0000000000     0.0000000000    -0.0155793208
+     0.0000000000     0.0000000000    -0.0155793211
 
       Symmetry information
       --------------------
@@ -2911,7 +2909,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -2921,7 +2919,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -2931,10 +2929,10 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
          Total DFT energy =      -75.957277346821
-      One electron energy =     -117.249644722971
-           Coulomb energy =       41.553457855544
-    Exchange-Corr. energy =       -8.933823104249
- Nuclear repulsion energy =        8.672732624854
+      One electron energy =     -117.249644722976
+           Coulomb energy =       41.553457855567
+    Exchange-Corr. energy =       -8.933823104251
+ Nuclear repulsion energy =        8.672732624839
 
  Numeric. integr. density =        8.999999516694
 
@@ -2946,13 +2944,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.970320D+01  Symmetry=a1
-              MO Center= -2.1D-18, -1.1D-16,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.0D-17, -5.6D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994941  1 O  s                  2      0.028413  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.508227D+00  Symmetry=a1
-              MO Center= -5.2D-17,  2.8D-15, -4.8D-02, r^2= 4.6D-01
+              MO Center=  8.2D-19, -3.6D-16, -4.8D-02, r^2= 4.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.522682  1 O  s                  6      0.487485  1 O  s          
@@ -2962,7 +2960,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.025720  3 H  s          
 
  Vector    3  Occ=1.000000D+00  E=-9.910485D-01  Symmetry=b1
-              MO Center=  2.6D-16,  3.3D-17, -6.0D-02, r^2= 6.8D-01
+              MO Center=  2.5D-16, -5.5D-18, -6.0D-02, r^2= 6.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.587518  1 O  px                 7      0.300008  1 O  px         
@@ -2971,14 +2969,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.047016  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.688682D-01  Symmetry=b2
-              MO Center=  2.1D-18,  4.0D-14,  9.7D-02, r^2= 5.0D-01
+              MO Center=  9.1D-17,  2.0D-14,  9.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.728616  1 O  py                 8      0.410125  1 O  py         
     11     -0.034403  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.513253D-01  Symmetry=a1
-              MO Center=  3.5D-17, -1.8D-15,  1.9D-01, r^2= 5.9D-01
+              MO Center=  5.5D-17, -8.7D-16,  1.9D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.634592  1 O  pz                 9      0.365644  1 O  pz         
@@ -2988,7 +2986,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.046121  3 H  s                 12     -0.039611  1 O  d  0       
 
  Vector    6  Occ=0.000000D+00  E=-2.970126D-01  Symmetry=a1
-              MO Center= -7.5D-17, -1.1D-14, -5.6D-01, r^2= 2.2D+00
+              MO Center= -1.3D-16,  7.9D-16, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.866803  1 O  s                 16     -0.805516  2 H  s          
@@ -2998,7 +2996,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090484  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.185693D-01  Symmetry=b1
-              MO Center= -5.8D-16,  1.4D-20, -5.1D-01, r^2= 2.2D+00
+              MO Center= -4.6D-17,  1.8D-32, -5.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.032091  2 H  s                 18     -1.032091  3 H  s          
@@ -3006,7 +3004,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.224569  2 H  s                 17     -0.224569  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.867329D-01  Symmetry=a1
-              MO Center= -8.3D-15, -1.3D-12, -3.5D-01, r^2= 1.7D+00
+              MO Center=  1.8D-15, -6.3D-13, -3.5D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.756392  2 H  s                 17      0.756392  3 H  s          
@@ -3016,7 +3014,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.120897  1 O  s                  1      0.025329  1 O  s          
 
  Vector    9  Occ=0.000000D+00  E= 3.908795D-01  Symmetry=b1
-              MO Center=  8.2D-15,  1.4D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.4D-15, -5.1D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.875051  2 H  s                 18      0.875051  3 H  s          
@@ -3025,14 +3023,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.144347  1 O  px         
 
  Vector   10  Occ=0.000000D+00  E= 4.096972D-01  Symmetry=b2
-              MO Center=  8.5D-18,  1.6D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.2D-17,  7.7D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.079825  1 O  py                 4     -0.897309  1 O  py         
     11     -0.026439  1 O  d -1       
 
  Vector   11  Occ=0.000000D+00  E= 4.998302D-01  Symmetry=a1
-              MO Center=  2.0D-15, -2.9D-13,  3.0D-01, r^2= 1.2D+00
+              MO Center= -5.1D-16, -1.5D-13,  3.0D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.138427  1 O  pz                 5     -0.758479  1 O  pz         
@@ -3042,7 +3040,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.051463  3 H  s                  1      0.050537  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.435349D-01  Symmetry=b1
-              MO Center= -4.0D-15,  2.3D-30,  1.5D-01, r^2= 1.6D+00
+              MO Center=  6.7D-16, -1.1D-30,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.704199  1 O  px                 3     -0.913932  1 O  px         
@@ -3051,7 +3049,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.072555  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.063128D-01  Symmetry=a1
-              MO Center=  7.0D-16, -3.3D-14, -1.9D-01, r^2= 1.3D+00
+              MO Center=  5.0D-16, -1.7D-14, -1.9D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440221  1 O  s                  2     -1.574024  1 O  s          
@@ -3061,13 +3059,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.153058  3 H  s                  1      0.063487  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.231046D+00  Symmetry=a2
-              MO Center= -7.9D-17, -6.2D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.1D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.269656D+00  Symmetry=a1
-              MO Center=  2.2D-16, -2.1D-15,  1.6D-01, r^2= 6.1D-01
+              MO Center=  2.2D-16, -9.3D-16,  1.6D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.996979  1 O  d  0               6     -0.102997  1 O  s          
@@ -3076,13 +3074,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.025893  2 H  s                 18      0.025893  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.275305D+00  Symmetry=b2
-              MO Center=  6.9D-17, -4.1D-16,  1.4D-01, r^2= 6.1D-01
+              MO Center=  1.0D-16, -2.9D-16,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999058  1 O  d -1               8      0.042699  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.749998D+00  Symmetry=a1
-              MO Center= -7.0D-15,  1.2D-14,  3.4D-04, r^2= 8.5D-01
+              MO Center= -6.9D-15,  5.8D-15,  3.4D-04, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.205746  1 O  s                 14      1.062577  1 O  d  2       
@@ -3092,7 +3090,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.076920  3 H  s          
 
  Vector   18  Occ=0.000000D+00  E= 2.042816D+00  Symmetry=b1
-              MO Center=  8.3D-15,  1.5D-17,  3.1D-02, r^2= 8.9D-01
+              MO Center=  8.0D-15, -4.6D-18,  3.1D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.209237  1 O  d  1              15      0.875393  2 H  s          
@@ -3105,13 +3103,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.967572D+01  Symmetry=a1
-              MO Center= -2.3D-18, -7.0D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.7D-18,  6.3D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995216  1 O  s                  2      0.026852  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.435297D+00  Symmetry=a1
-              MO Center= -1.9D-17,  4.8D-16, -6.8D-02, r^2= 4.9D-01
+              MO Center= -5.5D-17,  7.1D-15, -6.8D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.493758  1 O  s                  6      0.489213  1 O  s          
@@ -3120,7 +3118,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.073089  1 O  pz                14      0.027139  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.698337D-01  Symmetry=b1
-              MO Center= -1.6D-17, -2.2D-20, -7.5D-02, r^2= 7.1D-01
+              MO Center=  5.7D-17,  4.0D-19, -7.5D-02, r^2= 7.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.566613  1 O  px                 7      0.294165  1 O  px         
@@ -3129,7 +3127,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.045481  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.211209D-01  Symmetry=a1
-              MO Center= -4.9D-18, -7.7D-17,  2.1D-01, r^2= 6.0D-01
+              MO Center=  7.2D-18,  2.9D-17,  2.1D-01, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.618080  1 O  pz                 9      0.371077  1 O  pz         
@@ -3139,14 +3137,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.051977  3 H  s                 12     -0.033664  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-6.025668D-01  Symmetry=b2
-              MO Center=  8.5D-18,  1.2D-13,  9.7D-02, r^2= 5.9D-01
+              MO Center=  1.1D-16,  5.7D-14,  9.7D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.651252  1 O  py                 8      0.498887  1 O  py         
     11     -0.033065  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.862057D-01  Symmetry=a1
-              MO Center=  3.3D-17, -7.5D-15, -5.6D-01, r^2= 2.2D+00
+              MO Center= -7.9D-18, -3.6D-15, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.912701  1 O  s                 16     -0.821030  2 H  s          
@@ -3156,7 +3154,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.094376  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.122029D-01  Symmetry=b1
-              MO Center=  2.9D-17, -7.5D-21, -5.1D-01, r^2= 2.3D+00
+              MO Center= -4.9D-17,  5.1D-21, -5.1D-01, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.042627  2 H  s                 18     -1.042627  3 H  s          
@@ -3164,7 +3162,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.217728  2 H  s                 17     -0.217728  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.888562D-01  Symmetry=b1
-              MO Center=  7.8D-15,  1.5D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.1D-15, -5.5D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.868808  2 H  s                 18      0.868808  3 H  s          
@@ -3173,7 +3171,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.158423  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 3.982077D-01  Symmetry=a1
-              MO Center= -8.9D-15, -1.2D-12, -3.6D-01, r^2= 1.6D+00
+              MO Center=  1.0D-15, -5.2D-13, -3.6D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.771130  2 H  s                 17      0.771130  3 H  s          
@@ -3183,13 +3181,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.139576  1 O  s                  1      0.031170  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 5.059804D-01  Symmetry=b2
-              MO Center=  7.2D-18,  1.5D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.7D-17,  5.1D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.041867  1 O  py                 4      0.954943  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.167172D-01  Symmetry=a1
-              MO Center= -3.7D-16, -3.0D-13,  2.9D-01, r^2= 1.2D+00
+              MO Center=  3.3D-16,  3.6D-14,  2.9D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.145411  1 O  pz                 5     -0.768355  1 O  pz         
@@ -3199,7 +3197,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.053483  1 O  s                 16     -0.042636  2 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.587620D-01  Symmetry=b1
-              MO Center= -1.2D-15,  1.7D-19,  1.5D-01, r^2= 1.6D+00
+              MO Center=  2.3D-16, -7.3D-19,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.694308  1 O  px                 3     -0.924162  1 O  px         
@@ -3208,7 +3206,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.068316  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.470480D-01  Symmetry=a1
-              MO Center=  5.9D-16, -6.0D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  6.0D-16, -7.9D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.430094  1 O  s                  2     -1.576724  1 O  s          
@@ -3218,13 +3216,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.160512  3 H  s                 12      0.078360  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.296993D+00  Symmetry=a2
-              MO Center= -7.9D-17, -3.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.0D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.301479D+00  Symmetry=a1
-              MO Center=  2.1D-18, -3.5D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center=  2.5D-17, -2.0D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.992550  1 O  d  0               6     -0.257982  1 O  s          
@@ -3234,13 +3232,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.031912  1 O  d  2       
 
  Vector   16  Occ=0.000000D+00  E= 1.340256D+00  Symmetry=b2
-              MO Center=  6.4D-17,  3.7D-17,  1.4D-01, r^2= 6.1D-01
+              MO Center=  9.2D-17, -2.0D-15,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999179  1 O  d -1               8      0.040898  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.806846D+00  Symmetry=a1
-              MO Center= -6.3D-15,  1.1D-14,  7.2D-03, r^2= 8.3D-01
+              MO Center= -6.3D-15,  3.9D-16,  7.2D-03, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.170179  1 O  s                 14      1.068879  1 O  d  2       
@@ -3250,7 +3248,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.076407  3 H  s                 12      0.057759  1 O  d  0       
 
  Vector   18  Occ=0.000000D+00  E= 2.053167D+00  Symmetry=b1
-              MO Center=  8.3D-15,  1.5D-17,  3.2D-02, r^2= 8.9D-01
+              MO Center=  8.0D-15, -4.9D-18,  3.2D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.210016  1 O  d  1              15      0.872211  2 H  s          
@@ -3565,7 +3563,7 @@ total DFT gradient
 
  Integral file          = ./h2o_cg_opt_ub3lyp_dat.aoints.0
  Record size in doubles =  65536        No. of integs per rec  =  43688
- Max. records in memory =      3        Max. records in file   =  74084
+ Max. records in memory =      3        Max. records in file   =  73877
  No. of bits per label  =      8        No. of bits per value  =     64
 
 
@@ -3575,7 +3573,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
  Grid_pts file          = ./h2o_cg_opt_ub3lyp_dat.gridpts.0
  Record size in doubles =  12289        No. of grid_pts per rec  =   3070
- Max. records in memory =      5        Max. recs in file   =    395087
+ Max. records in memory =      5        Max. recs in file   =    393982
 
 
               iter       energy          gnorm     gmax       time
@@ -3584,9 +3582,9 @@ File balance: exchanges=     0  moved=     0  time=   0.0
 
 
          Total DFT energy =      -75.957277358534
-      One electron energy =     -117.250578191406
-           Coulomb energy =       41.553698756254
-    Exchange-Corr. energy =       -8.933852570621
+      One electron energy =     -117.250578191422
+           Coulomb energy =       41.553698756271
+    Exchange-Corr. energy =       -8.933852570623
  Nuclear repulsion energy =        8.673454647240
 
  Numeric. integr. density =        8.999999517380
@@ -3599,13 +3597,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                     ------------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.970325D+01  Symmetry=a1
-              MO Center= -2.1D-18, -1.1D-16,  1.2D-01, r^2= 1.5D-02
+              MO Center= -1.0D-17, -5.6D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.994941  1 O  s                  2      0.028413  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.508290D+00  Symmetry=a1
-              MO Center= -5.2D-17,  2.8D-15, -4.8D-02, r^2= 4.6D-01
+              MO Center=  3.1D-18, -3.6D-16, -4.8D-02, r^2= 4.6D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.522676  1 O  s                  6      0.487479  1 O  s          
@@ -3615,7 +3613,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.025719  3 H  s          
 
  Vector    3  Occ=1.000000D+00  E=-9.911304D-01  Symmetry=b1
-              MO Center=  5.8D-17, -3.8D-32, -6.0D-02, r^2= 6.8D-01
+              MO Center=  2.5D-16, -5.5D-18, -6.0D-02, r^2= 6.8D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.587507  1 O  px                 7      0.300002  1 O  px         
@@ -3624,14 +3622,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.047015  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.689093D-01  Symmetry=b2
-              MO Center=  2.1D-18,  4.0D-14,  9.7D-02, r^2= 5.0D-01
+              MO Center=  9.1D-17,  2.0D-14,  9.7D-02, r^2= 5.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.728616  1 O  py                 8      0.410125  1 O  py         
     11     -0.034403  1 O  d -1       
 
  Vector    5  Occ=1.000000D+00  E=-8.513528D-01  Symmetry=a1
-              MO Center=  5.3D-18, -1.8D-15,  1.9D-01, r^2= 5.9D-01
+              MO Center=  5.3D-17, -8.7D-16,  1.9D-01, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.634595  1 O  pz                 9      0.365646  1 O  pz         
@@ -3641,7 +3639,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.046121  3 H  s                 12     -0.039611  1 O  d  0       
 
  Vector    6  Occ=0.000000D+00  E=-2.969898D-01  Symmetry=a1
-              MO Center= -1.6D-17, -1.1D-14, -5.6D-01, r^2= 2.2D+00
+              MO Center= -1.5D-17,  7.9D-16, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.866939  1 O  s                 16     -0.805588  2 H  s          
@@ -3651,7 +3649,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.090489  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.185330D-01  Symmetry=b1
-              MO Center=  6.8D-16,  1.3D-20, -5.1D-01, r^2= 2.2D+00
+              MO Center=  7.6D-17,  1.9D-21, -5.1D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.032243  2 H  s                 18     -1.032243  3 H  s          
@@ -3659,7 +3657,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.224527  2 H  s                 17     -0.224527  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.867399D-01  Symmetry=a1
-              MO Center= -8.4D-15, -1.3D-12, -3.5D-01, r^2= 1.7D+00
+              MO Center=  1.8D-15, -6.3D-13, -3.5D-01, r^2= 1.7D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.756428  2 H  s                 17      0.756428  3 H  s          
@@ -3669,7 +3667,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.120863  1 O  s                  1      0.025333  1 O  s          
 
  Vector    9  Occ=0.000000D+00  E= 3.909158D-01  Symmetry=b1
-              MO Center=  8.2D-15,  1.4D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.2D-15, -5.1D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.874871  2 H  s                 18      0.874871  3 H  s          
@@ -3678,14 +3676,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.144554  1 O  px         
 
  Vector   10  Occ=0.000000D+00  E= 4.096721D-01  Symmetry=b2
-              MO Center=  8.5D-18,  1.6D-12,  1.1D-01, r^2= 1.2D+00
+              MO Center=  7.2D-17,  7.7D-13,  1.1D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8      1.079825  1 O  py                 4     -0.897309  1 O  py         
     11     -0.026436  1 O  d -1       
 
  Vector   11  Occ=0.000000D+00  E= 4.997789D-01  Symmetry=a1
-              MO Center=  2.1D-15, -2.9D-13,  3.0D-01, r^2= 1.2D+00
+              MO Center= -4.9D-16, -1.5D-13,  3.0D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.138498  1 O  pz                 5     -0.758531  1 O  pz         
@@ -3695,7 +3693,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.051341  3 H  s                  1      0.050527  1 O  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.435336D-01  Symmetry=b1
-              MO Center= -3.8D-15, -1.4D-21,  1.5D-01, r^2= 1.6D+00
+              MO Center=  7.9D-16, -1.4D-30,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.704348  1 O  px                 3     -0.913945  1 O  px         
@@ -3704,7 +3702,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.072538  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.062985D-01  Symmetry=a1
-              MO Center=  6.9D-16, -3.3D-14, -1.9D-01, r^2= 1.3D+00
+              MO Center=  6.7D-16, -1.7D-14, -1.9D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.440465  1 O  s                  2     -1.574100  1 O  s          
@@ -3714,13 +3712,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.152960  3 H  s                  1      0.063489  1 O  s          
 
  Vector   14  Occ=0.000000D+00  E= 1.230991D+00  Symmetry=a2
-              MO Center= -7.9D-17, -3.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.1D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.269626D+00  Symmetry=a1
-              MO Center=  2.2D-16, -2.1D-15,  1.6D-01, r^2= 6.1D-01
+              MO Center=  2.1D-16, -9.4D-16,  1.6D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.996975  1 O  d  0               6     -0.103015  1 O  s          
@@ -3729,13 +3727,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     16      0.025896  2 H  s                 18      0.025896  3 H  s          
 
  Vector   16  Occ=0.000000D+00  E= 1.275274D+00  Symmetry=b2
-              MO Center=  6.9D-17, -4.2D-16,  1.4D-01, r^2= 6.1D-01
+              MO Center=  1.0D-16, -2.9D-16,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999058  1 O  d -1               8      0.042696  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.750102D+00  Symmetry=a1
-              MO Center= -6.9D-15,  1.2D-14,  2.9D-04, r^2= 8.5D-01
+              MO Center= -6.8D-15,  5.8D-15,  2.9D-04, r^2= 8.5D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.205952  1 O  s                 14      1.062650  1 O  d  2       
@@ -3745,7 +3743,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.076950  3 H  s          
 
  Vector   18  Occ=0.000000D+00  E= 2.042925D+00  Symmetry=b1
-              MO Center=  8.5D-15,  1.5D-17,  3.1D-02, r^2= 8.9D-01
+              MO Center=  8.2D-15, -4.6D-18,  3.1D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.209308  1 O  d  1              15      0.875565  2 H  s          
@@ -3758,13 +3756,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
                      -----------------------------------------
 
  Vector    1  Occ=1.000000D+00  E=-1.967578D+01  Symmetry=a1
-              MO Center= -2.3D-18, -7.0D-17,  1.2D-01, r^2= 1.5D-02
+              MO Center= -9.7D-18,  6.3D-17,  1.2D-01, r^2= 1.5D-02
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      1      0.995216  1 O  s                  2      0.026851  1 O  s          
 
  Vector    2  Occ=1.000000D+00  E=-1.435361D+00  Symmetry=a1
-              MO Center= -1.9D-17,  4.8D-16, -6.8D-02, r^2= 4.9D-01
+              MO Center= -5.6D-17,  7.1D-15, -6.8D-02, r^2= 4.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      2      0.493751  1 O  s                  6      0.489206  1 O  s          
@@ -3773,7 +3771,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      9     -0.073091  1 O  pz                14      0.027139  1 O  d  2       
 
  Vector    3  Occ=1.000000D+00  E=-9.699149D-01  Symmetry=b1
-              MO Center= -1.3D-17, -2.2D-20, -7.5D-02, r^2= 7.1D-01
+              MO Center=  6.2D-17, -4.5D-34, -7.5D-02, r^2= 7.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      3      0.566601  1 O  px                 7      0.294159  1 O  px         
@@ -3782,7 +3780,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     13      0.045480  1 O  d  1       
 
  Vector    4  Occ=1.000000D+00  E=-8.211471D-01  Symmetry=a1
-              MO Center= -7.4D-18, -7.7D-17,  2.1D-01, r^2= 6.0D-01
+              MO Center=  5.9D-18,  2.9D-17,  2.1D-01, r^2= 6.0D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      5      0.618084  1 O  pz                 9      0.371079  1 O  pz         
@@ -3792,14 +3790,14 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.051977  3 H  s                 12     -0.033664  1 O  d  0       
 
  Vector    5  Occ=0.000000D+00  E=-6.026059D-01  Symmetry=b2
-              MO Center=  8.5D-18,  1.2D-13,  9.7D-02, r^2= 5.9D-01
+              MO Center=  1.1D-16,  5.7D-14,  9.7D-02, r^2= 5.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      4      0.651264  1 O  py                 8      0.498874  1 O  py         
     11     -0.033066  1 O  d -1       
 
  Vector    6  Occ=0.000000D+00  E=-2.861831D-01  Symmetry=a1
-              MO Center=  3.7D-17, -7.5D-15, -5.6D-01, r^2= 2.2D+00
+              MO Center= -4.1D-17, -3.7D-15, -5.6D-01, r^2= 2.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      0.912840  1 O  s                 16     -0.821104  2 H  s          
@@ -3809,7 +3807,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1     -0.094381  1 O  s          
 
  Vector    7  Occ=0.000000D+00  E=-2.121671D-01  Symmetry=b1
-              MO Center= -7.4D-17, -8.1D-33, -5.1D-01, r^2= 2.3D+00
+              MO Center=  4.8D-17,  7.4D-21, -5.1D-01, r^2= 2.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16      1.042783  2 H  s                 18     -1.042783  3 H  s          
@@ -3817,7 +3815,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     15      0.217684  2 H  s                 17     -0.217684  3 H  s          
 
  Vector    8  Occ=0.000000D+00  E= 3.888942D-01  Symmetry=b1
-              MO Center=  8.0D-15,  1.5D-17, -2.6D-01, r^2= 2.0D+00
+              MO Center= -4.2D-15, -5.5D-17, -2.6D-01, r^2= 2.0D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     16     -0.868623  2 H  s                 18      0.868623  3 H  s          
@@ -3826,7 +3824,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      7      0.158634  1 O  px         
 
  Vector    9  Occ=0.000000D+00  E= 3.982184D-01  Symmetry=a1
-              MO Center= -8.6D-15, -1.2D-12, -3.6D-01, r^2= 1.6D+00
+              MO Center=  1.2D-15, -5.2D-13, -3.6D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     15      0.771165  2 H  s                 17      0.771165  3 H  s          
@@ -3836,13 +3834,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      2     -0.139545  1 O  s                  1      0.031174  1 O  s          
 
  Vector   10  Occ=0.000000D+00  E= 5.059530D-01  Symmetry=b2
-              MO Center=  7.2D-18,  1.5D-12,  1.1D-01, r^2= 1.1D+00
+              MO Center=  5.7D-17,  5.1D-13,  1.1D-01, r^2= 1.1D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      8     -1.041873  1 O  py                 4      0.954935  1 O  py         
 
  Vector   11  Occ=0.000000D+00  E= 5.166647D-01  Symmetry=a1
-              MO Center= -3.7D-16, -3.0D-13,  2.9D-01, r^2= 1.2D+00
+              MO Center=  3.7D-16,  3.6D-14,  2.9D-01, r^2= 1.2D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      9      1.145474  1 O  pz                 5     -0.768402  1 O  pz         
@@ -3852,7 +3850,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
      1      0.053473  1 O  s                 16     -0.042522  2 H  s          
 
  Vector   12  Occ=0.000000D+00  E= 6.587600D-01  Symmetry=b1
-              MO Center= -1.3D-15,  1.7D-19,  1.5D-01, r^2= 1.6D+00
+              MO Center=  4.0D-16, -1.8D-30,  1.5D-01, r^2= 1.6D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      7      1.694455  1 O  px                 3     -0.924176  1 O  px         
@@ -3861,7 +3859,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.068299  3 H  s          
 
  Vector   13  Occ=0.000000D+00  E= 9.470308D-01  Symmetry=a1
-              MO Center=  3.2D-16, -6.0D-14, -1.8D-01, r^2= 1.3D+00
+              MO Center=  4.1D-16, -7.9D-14, -1.8D-01, r^2= 1.3D+00
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      2.430323  1 O  s                  2     -1.576796  1 O  s          
@@ -3871,13 +3869,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     17     -0.160410  3 H  s                 12      0.078396  1 O  d  0       
 
  Vector   14  Occ=0.000000D+00  E= 1.296937D+00  Symmetry=a2
-              MO Center= -7.9D-17, -3.0D-17,  1.2D-01, r^2= 6.1D-01
+              MO Center= -2.6D-16,  6.0D-17,  1.2D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     10      1.000000  1 O  d -2       
 
  Vector   15  Occ=0.000000D+00  E= 1.301462D+00  Symmetry=a1
-              MO Center=  1.2D-17, -3.5D-15,  1.7D-01, r^2= 6.2D-01
+              MO Center=  1.7D-17, -2.0D-15,  1.7D-01, r^2= 6.2D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     12      0.992556  1 O  d  0               6     -0.258022  1 O  s          
@@ -3887,13 +3885,13 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     14     -0.031741  1 O  d  2       
 
  Vector   16  Occ=0.000000D+00  E= 1.340225D+00  Symmetry=b2
-              MO Center=  6.4D-17,  3.5D-17,  1.4D-01, r^2= 6.1D-01
+              MO Center=  9.2D-17, -2.0D-15,  1.4D-01, r^2= 6.1D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     11      0.999179  1 O  d -1               8      0.040896  1 O  py         
 
  Vector   17  Occ=0.000000D+00  E= 1.806938D+00  Symmetry=a1
-              MO Center= -6.3D-15,  1.1D-14,  7.2D-03, r^2= 8.3D-01
+              MO Center= -6.2D-15,  3.9D-16,  7.2D-03, r^2= 8.3D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
      6      1.170398  1 O  s                 14      1.068960  1 O  d  2       
@@ -3903,7 +3901,7 @@ File balance: exchanges=     0  moved=     0  time=   0.0
     18     -0.076439  3 H  s                 12      0.057564  1 O  d  0       
 
  Vector   18  Occ=0.000000D+00  E= 2.053277D+00  Symmetry=b1
-              MO Center=  8.4D-15,  1.5D-17,  3.2D-02, r^2= 8.9D-01
+              MO Center=  8.0D-15, -4.9D-18,  3.2D-02, r^2= 8.9D-01
    Bfn.  Coefficient  Atom+Function         Bfn.  Coefficient  Atom+Function  
   ----- ------------  ---------------      ----- ------------  ---------------
     13      1.210087  1 O  d  1              15      0.872383  2 H  s          
@@ -4274,7 +4272,7 @@ MA usage statistics:
 					      heap	     stack
 					      ----	     -----
 	current number of blocks	         0	         0
-	maximum number of blocks	        25	        57
+	maximum number of blocks	        25	        62
 	current total bytes		         0	         0
 	maximum total bytes		   2077352	  22510120
 	maximum total K-bytes		      2078	     22511
