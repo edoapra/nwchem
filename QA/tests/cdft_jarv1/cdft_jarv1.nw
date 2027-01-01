@@ -1,3 +1,4 @@
+echo
 title "C2F4 C2H4 with displacement: 04.00 Angstroms"
 start cdft456
 
@@ -43,7 +44,7 @@ F 04.00 -1.103866 -1.386732
 F 04.00 1.103866 -1.386732
 end
 
-basis
+basis oldlib
  * library 6-31++G*
 end
 

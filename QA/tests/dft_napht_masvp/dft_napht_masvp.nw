@@ -23,7 +23,7 @@ start
   H     -1.1805     -2.5207      0.0000
  end  
  
- basis "ao basis" spherical
+ basis "ao basis" spherical oldlib
    * library ma-svp
  end
 
