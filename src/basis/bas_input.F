@@ -1097,7 +1097,7 @@ c
 c     Open the library file and try to locate the basis
 c
 cdbg      if (filename .eq. ' ') filename = 'library'
-      write(6,*) 'open: using filestring ',filestring
+cdbg      write(6,*) 'open: using filestring ',filestring
       open(33, file=filestring, status='old', err=1000)
 cdbg      write(6,*) 'opened: using filestring ',filestring
 

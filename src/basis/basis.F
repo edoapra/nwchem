@@ -1295,7 +1295,7 @@ c
       if (.not. bas_get_old(basisin, oldlib))
      &      call errquit
      &                (' bas_get_old failed ',911, BASIS_ERR)
-      write(6,*)' basis: oldlib ',oldlib
+cdbg      write(6,*)' basis: oldlib ',oldlib
                  call bas_tag_lib(basisin,star_segment,tag_to_add, 
      &                tag_in_lib, star_bas_typ(istar), star_file(istar), 
      &                star_rel(istar),star_details, oldlib)
